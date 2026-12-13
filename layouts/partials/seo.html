@@ -20,7 +20,6 @@
   "email" $c.email
   "address" (dict "@type" "PostalAddress" "addressLocality" $c.city "addressRegion" $c.region "addressCountry" "US")
   "areaServed" $areas
-  "priceRange" "$$"
 }}
 {{ with $c.legalName }}
   {{ $biz = merge $biz (dict "legalName" .) }}

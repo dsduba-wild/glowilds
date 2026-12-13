@@ -62,32 +62,22 @@ $font-weight-base: $font-weight-normal;
 $line-height-base: 1.6;
 
 $headings-font-weight: 500;
+// Unused Bootstrap extras: colored table rows and .display-1..6 headings (the site's own .display is separate)
+$table-variants: ();
+$display-font-sizes: ();
 
 $spacer: 1rem;
-$spacers: ();
-$spacers: map-merge(
-  (
-    0: 0,
-    1: 10px,
-    2: 20px,
-    3: 30px,
-    4: 40px,
-    5: 50px,
-    6: 60px,
-    7: 70px,
-    8: 80px,
-    9: 90px,
-    10: 100px,
-    11: 110px,
-    12: 120px,
-    13: 130px,
-    14: 140px,
-    15: 150px,
-    16: 160px,
-    17: 170px,
-    18: 180px,
-    19: 190px,
-    20: 200px,
-  ),
-  $spacers
+// Only the sizes the templates use (each one becomes pt-/pb-/mt-/mb- classes, some per screen width, inlined in every page).
+// Using a new size in a template? Add it here, or the class does nothing.
+$spacers: (
+  0: 0,
+  1: 10px,
+  2: 20px,
+  3: 30px,
+  4: 40px,
+  6: 60px,
+  8: 80px,
+  10: 100px,
+  14: 140px,
+  17: 170px,
 );

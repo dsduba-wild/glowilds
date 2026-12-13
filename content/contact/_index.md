@@ -3,7 +3,7 @@ title: 'Contact'
 seoTitle: 'Contact Us: Free Business Check-Up in Parker, CO'
 date: 2026-10-21
 heroHeading: 'Book a Free Check-Up'
-heroSubHeading: 'Find wasted time, missed opportunities and operational problems in your business. Start with a free check-up; Sergei calls you back personally.'
+heroSubHeading: 'Tell us about your business. Sergei calls you back personally, and you get a plain-English list of what to fix first. Free, with no obligation.'
 heroBackground: 'images/hero-contact.svg'
 ---
 

@@ -1,6 +1,6 @@
 ---
-title: 'Operations Automation'
-seoTitle: 'Booking, Reminder & Receipt Automation, Parker, CO'
+title: 'Admin Automation'
+seoTitle: 'Booking, Reminder & Receipt Automation, Parker'
 date: 2026-10-26
 featured: true
 pillar: 'Automation' # its step in the homepage's "One Connected System"

@@ -19,22 +19,22 @@ Every call you miss on a ladder is a job that goes to whoever answers first, and
 
 <!--more-->
 
-## Get found: [Digital Entity]({{< relref "/services/digital-entity" >}})
+## Get found: [Websites & Google Profiles]({{< relref "/services/digital-entity" >}})
 
 - A website with a project gallery, service area and a quote form that asks for photos up front
 - A Google Business Profile that shows up when people nearby search for your trade, in every neighborhood you serve
 
-## Answer first: [AI Integration]({{< relref "/services/ai-integration" >}})
+## Answer first: [AI Assistants]({{< relref "/services/ai-integration" >}})
 
 - Instant text-back for every missed call
 - An AI assistant that answers "Do you bring supplies?" or "Can you haul a couch today?" and books estimates or pickups
 
-## Less admin: [Operations Automation]({{< relref "/services/operations-automation" >}})
+## Less admin: [Admin Automation]({{< relref "/services/operations-automation" >}})
 
 - "Send a photo, get a price range" quotes, online booking and automatic reminders that cut no-shows
 - Receipts and payments logged by photo or text
 
-## Keep growing: [Development Management]({{< relref "/services/development-management" >}})
+## Keep growing: [Reviews & Growth]({{< relref "/services/development-management" >}})
 
 - Review requests when each job wraps up, and repeat-service reminders for cleaning and maintenance clients
 

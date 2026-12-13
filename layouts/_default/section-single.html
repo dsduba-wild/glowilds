@@ -3,24 +3,20 @@
 {{ define "header_classes" }}{{ end }}
 
 {{ define "main" }}
-{{ partial "hero-image-setheight.html" (dict "background" .Params.heroBackground "heading" .Params.heroHeading "subheading" .Params.heroSubHeading "section" (cond (ne .Title .Params.heroHeading) .Title .CurrentSection.Title) "content" .)}}
-{{/* Label above the heading: the brand name (e.g. "Digital Entity") when the heading spells the service out in plain words */}}
+{{ partial "hero-image-setheight.html" (dict "background" .Params.heroBackground "heading" .Params.heroHeading "subheading" .Params.heroSubHeading "section" (.Params.pillar | default (cond (ne .Title .Params.heroHeading) .Title .CurrentSection.Title)) "content" .)}}
+{{/* Label above the heading: a service's pillar ("Visibility"), else the page name when the heading spells it out differently */}}
 <div class="container pt-4 pt-md-10 pb-4 pb-md-10">
   <div class="row justify-content-start">
     <div class="col-12 col-md-8">
       {{ $kind := .Section | singularize }}
       <div class="{{ $kind }} {{ $kind }}-single">
         <div class="content">{{.Content}}</div>
-        {{/* Where we work, the price ranges (the same numbers as this page's structured data) and where to go next */}}
+        {{/* Where we work and where to go next */}}
         {{ $c := hugo.Data.contact }}
         <div class="page-more">
           <p>Based in {{ $c.address }}, serving {{ delimit $c.areaServed ", " " and " }}.</p>
           {{ if eq .Section "services" }}
-          {{ $pr := partial "service-prices.html" . }}
-          {{ $parts := slice }}
-          {{ with $pr.setup }}{{ $parts = $parts | append (printf "setup %s" (partial "price.html" .)) }}{{ end }}
-          {{ with $pr.monthly }}{{ $parts = $parts | append (printf "ongoing service %s a month" (partial "price.html" .)) }}{{ end }}
-          {{ with $parts }}<p>{{ delimit . "; " | strings.FirstUpper }}. <a href="{{ "#pricing" | relURL }}">See pricing</a> or a <a href="{{ "sample-check-up/" | relURL }}">sample check-up report</a>.</p>{{ end }}
+          <p>See a <a href="{{ "sample-check-up/" | relURL }}">sample check-up report</a>.</p>
           <p>Who this helps: {{ range $i, $w := (site.GetPage "/work").Pages.ByWeight }}{{ if $i }}, {{ end }}<a href="{{ $w.RelPermalink }}">{{ $w.Title }}</a>{{ end }}.</p>
           {{ else }}
           <p>How we help: {{ range $i, $s := (site.GetPage "/services").Pages.ByWeight }}{{ if $i }}, {{ end }}<a class="wild-{{ mod (sub $s.Weight 1) 4 }}" href="{{ $s.RelPermalink }}">{{ $s.Title }}</a>{{ end }}.</p>

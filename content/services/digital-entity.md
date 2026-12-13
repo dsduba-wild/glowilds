@@ -1,5 +1,5 @@
 ---
-title: 'Digital Entity'
+title: 'Websites & Google Profiles'
 seoTitle: 'Websites & Google Business Profiles, Parker, CO'
 date: 2026-10-26
 featured: true
@@ -8,12 +8,12 @@ draft: false
 weight: 1
 description: 'Custom websites, Google Business Profiles, directory listings and social accounts for Parker, CO businesses, built as one clear presence that you own.'
 heroHeading: 'Websites & Google Business Profiles in Parker, CO'
-heroSubHeading: 'One clear, well-structured online presence that Google, maps and AI assistants all understand.'
+heroSubHeading: 'Be easy to find: a fast website, a complete Google profile and the same details everywhere people look.'
 heroBackground: 'services/digital-entity.webp'
 aliases: ['/services/websites/', '/services/local-search/', '/services/ai-visibility/']
 ---
 
-Your business needs to exist online as one clear, consistent "entity": the same name, services, area and reputation everywhere customers and AI assistants look. We build that for you, starting with a fast, custom website and connecting everything to it.
+When someone nearby searches for what you do, they should find you, with the right phone number, hours and reviews, on Google, maps and AI assistants alike. We build that for you: a fast, custom website at the center, with your Google profile, listings and social accounts all telling the same story.
 
 ## What you get
 
@@ -32,9 +32,9 @@ We can upgrade what you have instead of starting over: speed it up, fix the stru
 
 ## Common questions
 
-### What is a "digital entity"?
+### Why does it matter that my details match everywhere?
 
-It's how Google, maps and AI assistants understand your business: one name, one set of services, one area and one reputation. When those details match everywhere, they can describe and show your business correctly.
+Google, maps and AI assistants piece your business together from every place it's listed. When your name, services, area and phone number match everywhere, they show and describe you correctly. When they don't, customers get a wrong number or never find you.
 
 ### Who owns the website and accounts?
 

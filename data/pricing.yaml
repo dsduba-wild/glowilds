@@ -1,6 +1,0 @@
-# Price ranges in US dollars, [low, high], for the homepage, the FAQ, service pages, Google's data and llms.txt.
-# Edit here and every place updates; a service can set its own in its front matter (see layouts/partials/service-prices.html).
-# Update asOf when prices change.
-asOf: 'November 2026'
-setup: [899, 4999]
-monthly: [99, 499]

@@ -1,5 +1,5 @@
 ---
-title: 'Our Difference'
+title: 'Local. Plain English. Yours to keep.'
 weight: 2
 background: ''
 button: 'About Us'

@@ -65,15 +65,14 @@
 @each $i, $c in (0: $wild-green, 1: $wild-pink, 2: $wild-blue, 3: $wild-purple) {
   .strip.bg-cover.bg-overlay.wild-#{$i}:not(.bg-primary) { h1, h2, h3 { color: $c !important; } }
 }
-.bg-primary {
-  background: linear-gradient(120deg, $wild-green-deep 0%, $wild-blue-deep 40%, $wild-purple-deep 70%, $wild-pink-deep 100%) !important;
-}
-// Every button: the WILD gradient with white text
-.button:not(.button-white) { background: $wild-gradient; color: #fff; border: 0; }
-.button:hover { filter: brightness(1.1); }
+.bg-primary { background: $wild-stripe top / 100% 3px no-repeat, $deep !important; }
+// Buttons: solid WILD blue, crisp corners, sentence case; white on the dark sections
+.button { padding: 14px 24px; border: 0; border-radius: 2px; background: $primary; color: #fff; font-size: 15px; font-weight: 500; text-transform: none; letter-spacing: 0; }
+.button:hover { background: darken($primary, 8%); }
+.button-white, .button-white:hover { background: #fff; color: $ink; }
 // A thin stripe of the four letter colors under the header and above the footer
-.header { background: $wild-stripe bottom / 100% 3px no-repeat, #fff; }
-.footer { background: $wild-stripe top / 100% 3px no-repeat, $secondary; }
+.header { background: $wild-stripe bottom / 100% 2px no-repeat, $fog; box-shadow: none; }
+.footer { background: $wild-stripe top / 100% 3px no-repeat, $deep; }
 // The footer links wrap onto more lines on narrow screens instead of running off the edge
 .footer .footer-menu { flex-wrap: wrap; justify-content: center; row-gap: 4px; }
 // Show the glow backgrounds as-is instead of tinting them with the primary color
@@ -94,10 +93,7 @@
 }
 // Contact form, testimonials, hours table
 .contact-lead { font-size: 1.1rem; margin-bottom: 24px; }
-.contact-card {
-  background: #fff; border: 1px solid #e3e5f2; border-radius: 16px; padding: 28px;
-  box-shadow: 0 15px 35px rgba(50, 50, 93, 0.08), 0 5px 15px rgba(0, 0, 0, 0.04);
-}
+.contact-card { background: #fff; border: 1px solid $line; border-radius: 4px; padding: 32px; }
 .contact-form {
   .contact-required-note, .contact-privacy-note { font-size: 0.85rem; color: #6b6f86; margin-bottom: 8px; }
   .contact-privacy-note { margin: 14px 0 0; a { text-decoration: underline; } }
@@ -106,20 +102,20 @@
   @media (max-width: 575.98px) { .contact-grid { grid-template-columns: 1fr; } }
   label { display: block; margin: 14px 0 6px; font-weight: 600; font-size: 0.9rem; }
   input, select, textarea {
-    width: 100%; padding: 11px 14px; font: inherit; color: inherit; background: #f7f8fc;
-    border: 1px solid #d5d8ea; border-radius: 10px; transition: border-color 0.15s, box-shadow 0.15s, background 0.15s;
+    width: 100%; padding: 11px 14px; font: inherit; color: inherit; background: $fog;
+    border: 1px solid $line; border-radius: 2px; transition: border-color 0.15s, box-shadow 0.15s, background 0.15s;
   }
   textarea { resize: vertical; }
   input:focus, select:focus, textarea:focus {
     outline: 2px solid transparent; background: #fff; border-color: $primary; box-shadow: 0 0 0 4px rgba($primary, 0.18);
   }
   .contact-submit {
-    margin-top: 22px; border: 0; cursor: pointer; border-radius: 999px; padding: 13px 30px;
+    margin-top: 22px; cursor: pointer;
   }
   @media (max-width: 575.98px) { .contact-submit { width: 100%; } }
 }
 .contact-info {
-  background: linear-gradient(160deg, $wild-blue-deep 0%, $wild-purple-deep 100%); border: 0; color: #fff;
+  background: $deep; border: 0; color: #fff;
   h2 { color: #fff; }
   a { color: #fff; text-decoration: underline; }
   .contact-list { list-style: none; padding: 0; margin: 0; }
@@ -129,7 +125,7 @@
   .opening-hours-table th, .opening-hours-table td { border-color: rgba(255, 255, 255, 0.18); }
 }
 .testimonial {
-  margin: 0; padding: 20px; height: 100%; border-left: 4px solid $primary; background: #f5f6fb;
+  margin: 0; padding: 28px; height: 100%; border: 1px solid $line; border-radius: 4px; background: #fff;
   footer { font-weight: 600; font-size: 0.9rem; }
 }
 .opening-hours-table th { text-align: left; }
@@ -185,51 +181,99 @@
 @each $i, $c in (0: $wild-green-deep, 1: $wild-pink-deep, 2: $wild-blue-deep, 3: $wild-purple-deep) {
   .system-flow .wild-#{$i} { color: $c !important; }
 }
-// Homepage service cards: filled with the service's WILD color and glowing in its bright twin
-@each $i, $deep, $bright in (0 $wild-green-deep $wild-green, 1 $wild-pink-deep $wild-pink, 2 $wild-blue-deep $wild-blue, 3 $wild-purple-deep $wild-purple) {
-  .price-card.wild-#{$i} {
-    background: $deep; border-top-color: $bright; color: #fff;
-    box-shadow: 0 0 24px rgba($bright, .55), 0 0 4px rgba($bright, .9);
-    h3 a, .service-pillar, p, a { color: #fff !important; }
-  }
+// Services page: one numbered row per service, hairline between, its name and label in its WILD color
+@each $i, $c in (0: $wild-green-deep, 1: $wild-pink-deep, 2: $wild-blue-deep, 3: $wild-purple-deep) {
+  .service-detail.wild-#{$i} { .service-pillar, h2 a { color: $c !important; } }
 }
-// Services page: dark like Who We Help, each service's name and border in its bright WILD color
-.page-services-list .wrapper { background: #060818; }
-.page-services-list :is(.service-detail, .content) {
-  color: #e8e9f5;
-  h2, h3, h4 { color: #fff; }
-  a:not(.button) { color: #fff; }
-  p, li, td, th { color: #e8e9f5; }
-  th, td { border-bottom-color: #2a2e4a; }
-}
-@each $i, $c in (0: $wild-green, 1: $wild-pink, 2: $wild-blue, 3: $wild-purple) {
-  .service-detail.wild-#{$i} { border-left: 4px solid $c; .service-pillar, h2 a { color: $c !important; } }
-}
-// Services page: one block per service
 .service-detail {
-  padding: 4px 0 4px 20px; margin-bottom: 40px;
-  h2 { font-size: 1.75rem; margin-bottom: 4px; }
-  .service-detail-sub { display: block; font-size: 1rem; font-weight: 400; color: #b9bcd6; margin-top: 4px; }
-  .service-detail-lead { font-weight: 600; }
+  position: relative; padding: 32px 0 32px 56px; border-top: 1px solid $line;
+  &:last-child { border-bottom: 1px solid $line; margin-bottom: 40px; }
+  .service-row-num { position: absolute; left: 0; top: 36px; }
+  h2 { font-size: clamp(1.6rem, 3vw, 2.25rem); margin-bottom: 6px; a { text-decoration: none; } }
+  .service-detail-lead { font-weight: 500; }
+  p { color: $muted; max-width: 720px; }
 }
-// Homepage system and pricing cards: each service's top border and labels in its WILD color (the free check-up card in the brand blue)
-.price-card {
-  height: 100%; padding: 24px; background: #f5f6fb; border-radius: 0 0 12px 12px; border-top: 4px solid $primary;
-  .service-pillar { color: $primary; }
-  a { text-decoration: underline; }
-}
-#pricing .price { font-size: 1.25rem; font-weight: 700; }
+#pricing .price { font-size: 1.25rem; font-weight: 600; color: $ink; margin-bottom: 6px; }
 // Markdown tables (services explainer, sample check-up)
 .content table { width: 100%; margin: 16px 0 24px; border-collapse: collapse; font-size: .95rem; }
-.content th, .content td { text-align: left; vertical-align: top; padding: 10px 12px; border-bottom: 1px solid #d5d8ea; }
+.content th, .content td { text-align: left; vertical-align: top; padding: 12px; border-bottom: 1px solid $line; }
 .content thead th { border-bottom: 2px solid $primary; }
 // Who We Help list: the whole page dark, like its banner and drawings
 .page-work-list .wrapper { background: #060818; }
 // Phones: links at least 44px tall to tap (footer, cards, "See what's included", phone and email)
 @media (max-width: 767.98px) {
-  .footer-menu a, .sub-footer a, .price-card a, .service-detail > a, .contact-list a { display: inline-block; padding: 11px 0; }
+  .footer-menu a, .sub-footer a, .service-row a, .service-detail > a, .contact-list a { display: inline-block; padding: 11px 0; }
 }
 .contact-status:empty { display: none; }
 .contact-status { margin-top: 12px; font-weight: 700; }
-// Service and industry pages: towns, prices and links onward, under the page text
-.page-more { margin-top: 32px; padding-top: 20px; border-top: 1px solid #d5d8ea; a { text-decoration: underline; } }
+// Service and industry pages: towns and links onward, under the page text
+.page-more { margin-top: 32px; padding-top: 20px; border-top: 1px solid $line; a { text-decoration: underline; } }
+
+// ---- Studio look: light page, big tight headlines, small labels, numbered rows, hairlines ----
+body { background: $fog; color: $ink; -webkit-font-smoothing: antialiased; }
+h1, h2, h3, h4 { font-family: $font-family-base; font-weight: 500; letter-spacing: -0.025em; line-height: 1.1; }
+.content p, .content li { color: $muted; }
+.content h1, .content h2 { color: $ink; font-weight: 500; }
+.content h3 { color: $ink; font-weight: 500; letter-spacing: -0.01em; }
+// Room between sections
+.section { padding-top: 96px; padding-bottom: 96px; @include media-breakpoint-up(md) { padding-top: 140px; padding-bottom: 140px; } }
+// Small label above a section: a square, then the words
+.kicker {
+  font-size: .8rem; font-weight: 500; letter-spacing: .02em; color: $ink; margin-bottom: 20px;
+  &::before { content: ""; display: inline-block; width: 7px; height: 7px; margin-right: 10px; background: currentColor; vertical-align: 1px; }
+}
+// Display headline: very large, tight, the last word in WILD blue
+.display { font-size: clamp(2.75rem, 8vw, 6.5rem); line-height: .95; letter-spacing: -0.045em; margin-bottom: 28px; }
+.display-accent { color: $primary; }
+.section-lead { font-size: 1.15rem; color: $muted; max-width: 620px; margin: 0 auto 56px; }
+.system-flow { font-size: 1.1rem; font-weight: 500; margin-bottom: 12px; }
+.service-pillar { font-size: .72rem !important; font-weight: 600; letter-spacing: .12em; }
+.link-arrow { color: $ink; text-decoration: none; border-bottom: 1px solid $ink; padding-bottom: 2px; &:hover { color: $primary; border-color: $primary; text-decoration: none; } }
+
+// Homepage services: one numbered row each, hairline between; title in its WILD color
+.service-row {
+  display: grid; grid-template-columns: 40px 1fr; gap: 6px 16px; padding: 32px 0; border-top: 1px solid $line; text-align: left;
+  &:last-child { border-bottom: 1px solid $line; }
+  @include media-breakpoint-up(md) { grid-template-columns: 64px 5fr 6fr; gap: 24px; padding: 40px 0; }
+  h3 { font-size: clamp(1.6rem, 3.2vw, 2.4rem); margin: 4px 0 0; a { color: inherit; text-decoration: none; &:hover { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 6px; } } }
+  .service-row-text { grid-column: 2; @include media-breakpoint-up(md) { grid-column: 3; } p { color: $muted; margin-bottom: 10px; } }
+}
+.service-row-num { font-size: .8rem; color: $muted; padding-top: 6px; font-variant-numeric: tabular-nums; }
+.service-row-start { .service-pillar, h3 { color: $primary; } }
+@each $i, $c in (0: $wild-green-deep, 1: $wild-pink-deep, 2: $wild-blue-deep, 3: $wild-purple-deep) {
+  .service-row.wild-#{$i} { h3, .service-pillar { color: $c; } }
+}
+
+// Hero over the mountain photo: label, then a very large headline
+.hero-image .hero-text {
+  .kicker { color: #fff; opacity: .9; font-size: .85rem; line-height: 1.4; width: auto; }
+  h1 { font-size: clamp(2.6rem, 7vw, 5.75rem); line-height: .98; letter-spacing: -0.045em; @include media-breakpoint-up(md) { width: 85%; } }
+  p:not(.kicker) { font-size: clamp(1.1rem, 1.6vw, 1.35rem); line-height: 1.45; }
+}
+.hero-image-fullscreen .hero-text h1 { margin-bottom: 24px; }
+// Inner-page banners are a fixed height, so their (often long, keyword-rich) headlines stay a size smaller
+.hero-image-setheight .hero-text h1 { font-size: clamp(2.2rem, 4.6vw, 4.25rem); }
+// Page intros (FAQ, legal pages): big ink headline
+.intro h1 { color: $ink; font-size: clamp(2.4rem, 5vw, 4rem); letter-spacing: -0.04em; }
+.intro p { color: $muted; }
+
+// Menu: ink words, sentence case, an underline for hover and the current page
+.main-menu > ul > li {
+  font-size: .95rem;
+  > a { color: $ink; text-transform: none; padding: 10px 12px; &:hover { background: none; color: $ink; text-decoration: underline; text-underline-offset: 6px; } }
+  &.active > a, &.active > a:hover { background: none; color: $primary; text-decoration: underline; text-underline-offset: 6px; text-decoration-thickness: 2px; }
+}
+
+// Dark sections: big white headline
+.strip h2.display { color: #fff; }
+.strip.bg-cover.bg-overlay:not(.bg-primary) h2 { font-size: clamp(2rem, 4.5vw, 3.5rem); letter-spacing: -0.035em; }
+
+// Footer: the links, then a giant "Glow Wild" across the bottom in the neon WILD colors
+.footer { padding-top: 48px; padding-bottom: 0; overflow: hidden; }
+.footer ul li a, .footer ul li.copyright { color: #c9cbe0; }
+.wordmark {
+  margin: 40px 0 0; padding-bottom: .08em; font-size: clamp(4rem, 17vw, 15rem); font-weight: 600; line-height: 1; letter-spacing: -0.06em; white-space: nowrap; text-align: center;
+  background: linear-gradient(90deg, $wild-green, $wild-blue 40%, $wild-purple 70%, $wild-pink); -webkit-background-clip: text; background-clip: text; color: transparent;
+}
+.sub-footer { background: $deep; border-top: 1px solid rgba(255, 255, 255, .12); }
+.sub-footer .sub-footer-inner ul li, .sub-footer .sub-footer-inner ul li a { color: #c9cbe0; }

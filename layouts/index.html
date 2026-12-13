@@ -9,36 +9,35 @@
 
 {{ $services := sort (where (where .Site.RegularPages "Type" "services") ".Params.featured" true) ".Params.weight" }}
 {{ with $services }}
-{{/* The services as one system, each with its price from data/pricing.yaml. /#pricing links land here */}}
-<div id="pricing" class="container pt-8 pb-8 pb-md-14 pt-md-14">
+{{/* The services as one system. Old /#pricing links still land here */}}
+<div id="pricing" class="container section">
   <div class="row">
-    <div class="col-12 text-center mb-3">
-      <h2>One Connected System</h2>
+    <div class="col-12 text-center">
+      <p class="kicker">Services</p>
+      <h2 class="display">One connected <span class="display-accent">system.</span></h2>
       <p class="system-flow">{{ range $i, $s := . }}{{ if $i }}<span aria-hidden="true"> → </span>{{ end }}<span class="wild-{{ mod (sub $s.Weight 1) 4 }}">{{ $s.Params.pillar }}</span>{{ end }}</p>
-      <p>Customers find you, smart tools answer them, the admin runs itself, and we keep improving what works.</p>
+      <p class="section-lead">Customers find you, smart tools answer them, the admin runs itself, and we keep improving what works.</p>
     </div>
-    <div class="col-12 mb-3">
-      <div class="price-card">
-        <p class="service-pillar">Start here</p>
-        <h3 class="h4">Business Check-Up</h3>
-        <p class="price">Free</p>
-        <p>Your website, Google listing, reviews and daily work, checked, with a plain-English list of what to fix, in order. No obligation.</p>
-        <a href="{{ "sample-check-up/" | relURL }}">See a sample report</a>
+    <div class="col-12">
+      <div class="service-row service-row-start">
+        <span class="service-row-num">00</span>
+        <div class="service-row-title"><p class="service-pillar">Start here</p><h3>Business Check-Up</h3></div>
+        <div class="service-row-text">
+          <p class="price">Free</p>
+          <p>Your website, Google listing, reviews and daily work, checked, with a plain-English list of what to fix, in order. No obligation.</p>
+          <a class="link-arrow" href="{{ "sample-check-up/" | relURL }}">See a sample report →</a>
+        </div>
       </div>
-    </div>
-    {{ range . }}
-    <div class="col-12 col-md-6 mb-3">
-      <div class="price-card wild-{{ mod (sub .Weight 1) 4 }}">
-        {{ with .Params.pillar }}<p class="service-pillar">{{ . }}</p>{{ end }}
-        <h3 class="h4"><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
-        <p>{{ .Params.heroSubHeading }}</p>
+      {{ range $i, $s := . }}
+      <div class="service-row wild-{{ mod (sub .Weight 1) 4 }}">
+        <span class="service-row-num">0{{ add $i 1 }}</span>
+        <div class="service-row-title">{{ with .Params.pillar }}<p class="service-pillar">{{ . }}</p>{{ end }}<h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3></div>
+        <div class="service-row-text"><p>{{ .Params.heroSubHeading }}</p></div>
       </div>
+      {{ end }}
     </div>
-    {{ end }}
-    <div class="col-12 text-center mt-3">
-      {{ with hugo.Data.pricing }}<h3 class="h4">Pricing</h3>
-      <p class="price">Setup: {{ partial "price.html" .setup }}. Ongoing service: {{ partial "price.html" .monthly }} a month.</p>{{ end }}
-      <p>Your exact price comes from your free check-up: what it finds on your website and listings, and how many competitors you face around Denver. Prices as of {{ hugo.Data.pricing.asOf }}.</p>
+    <div class="col-12 text-center mt-6">
+      <p>Every business is different, so Sergei goes over pricing with you after your free check-up.</p>
       {{ partial "cta.html" "mt-2" }}
     </div>
   </div>
@@ -64,10 +63,10 @@
 {{ $headless := .Site.GetPage "/homepage" }}
 {{ range sort ($headless.Resources.ByType "page") ".Params.weight" }}
 <div class="strip bg-primary bg-cover bg-position-top bg-overlay"{{ with .Params.background }} style='background-image: url("{{ . | relURL }}");'{{ end }}>
-  <div class="container pt-8 pb-8 pb-md-12 pt-md-12">
+  <div class="container section">
     <div class="row justify-content-center">
       <div class="col-12 col-md-8 text-center text-white">
-        <h2>{{ .Title }}</h2>
+        <h2 class="display">{{ .Title }}</h2>
         {{ .Content }}
         {{ if .Params.button }}
           <a class="button button-white" href="{{ .Params.buttonLink | relURL }}">{{ .Params.button }}</a>

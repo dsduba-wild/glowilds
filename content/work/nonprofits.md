@@ -18,22 +18,22 @@ Nonprofits run on small teams and volunteers who already give more than they hav
 
 <!--more-->
 
-## Get found: [Digital Entity]({{< relref "/services/digital-entity" >}})
+## Get found: [Websites & Google Profiles]({{< relref "/services/digital-entity" >}})
 
 - A clear website with your mission, programs, events and easy donate, volunteer or join buttons
 - Accurate Google and map listings, so people and AI assistants find your hours and locations
 
-## Answer first: [AI Integration]({{< relref "/services/ai-integration" >}})
+## Answer first: [AI Assistants]({{< relref "/services/ai-integration" >}})
 
 - An AI assistant that answers "When is the pantry open?", "Where do I drop off donations?" or "How do I join the chamber?" any time
 - Volunteer and member sign-ups collected and sent to the right person
 
-## Less admin: [Operations Automation]({{< relref "/services/operations-automation" >}})
+## Less admin: [Admin Automation]({{< relref "/services/operations-automation" >}})
 
 - Volunteer scheduling, event registration and reminders that send themselves
 - Donations, membership renewals and receipts logged and organized
 
-## Keep growing: [Development Management]({{< relref "/services/development-management" >}})
+## Keep growing: [Reviews & Growth]({{< relref "/services/development-management" >}})
 
 - Event and campaign posts, reviews and member stories that build trust
 - Simple numbers on reach, sign-ups and donations for your board and grant reports

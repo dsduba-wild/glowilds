@@ -86,16 +86,8 @@
   "url" .Permalink
   "provider" (dict "@id" $bizId "@type" "ProfessionalService" "name" site.Title "url" site.BaseURL)
   "areaServed" $areas }}
-{{/* Service pages: their price ranges, the same numbers the page shows (layouts/partials/service-prices.html) */}}
-{{ if eq .Section "services" }}
-  {{ $pr := partial "service-prices.html" . }}
-  {{ $offers := slice }}
-  {{ with $pr.setup }}{{ $offers = $offers | append (dict "@type" "Offer" "name" "One-time setup" "priceSpecification" (dict "@type" "PriceSpecification" "minPrice" (index . 0) "maxPrice" (index . 1) "priceCurrency" "USD")) }}{{ end }}
-  {{ with $pr.monthly }}{{ $offers = $offers | append (dict "@type" "Offer" "name" "Ongoing service" "priceSpecification" (dict "@type" "UnitPriceSpecification" "minPrice" (index . 0) "maxPrice" (index . 1) "priceCurrency" "USD" "unitCode" "MON")) }}{{ end }}
-  {{ with $offers }}{{ $svc = merge $svc (dict "offers" .) }}{{ end }}
-{{ end }}
 {{ if eq .Section "work" }}
-  {{ $svc = merge $svc (dict "name" (printf "Websites, AI and automation for %s" .Title) "serviceType" "Websites, AI integration and business automation" "audience" (dict "@type" "BusinessAudience" "name" .Title)) }}
+  {{ $svc = merge $svc (dict "name" (printf "Websites, AI and automation for %s" .Title) "serviceType" "Websites, AI assistants and business automation" "audience" (dict "@type" "BusinessAudience" "name" .Title)) }}
 {{ end }}
 <script type="application/ld+json">{{ $svc | jsonify | safeJS }}</script>
 {{ end }}

@@ -1,14 +1,14 @@
 ---
-title: 'AI Integration'
-seoTitle: 'AI Receptionist & AI Integration, Parker, CO'
+title: 'AI Assistants'
+seoTitle: 'AI Receptionist & AI Assistants, Parker, CO'
 date: 2026-10-26
 featured: true
 pillar: 'Intelligence' # its step in the homepage's "One Connected System"
 draft: false
 weight: 2
 description: 'AI for Parker, CO businesses: assistants that answer calls and texts, book appointments, draft replies and know your prices. You set the rules.'
-heroHeading: 'AI Receptionist & AI Integration'
-heroSubHeading: 'AI built around your business: for your customers, your team and the work in between.'
+heroHeading: 'AI Receptionist & AI Assistants in Parker, CO'
+heroSubHeading: 'AI that answers your customers, drafts the busywork and knows your business, working by your rules.'
 heroBackground: 'services/ai-integration.webp'
 aliases: ['/services/ai-front-desk/', '/services/ai-tools/']
 ---

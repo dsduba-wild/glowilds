@@ -11,8 +11,7 @@
   <link rel="icon" href="{{ "favicon.png" | relURL }}" type="image/png">
   <link rel="apple-touch-icon" href="{{ "favicon.png" | relURL }}">
   {{ with .Params.heroBackground }}{{ if not (strings.HasSuffix . ".svg") }}<link rel="preload" href="{{ . | relURL }}" as="image" fetchpriority="high">{{ end }}{{ end }}
-  <link rel="preload" href="{{ "fonts/lato-400-latin.woff2" | relURL }}" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="{{ "fonts/open-sans-latin.woff2" | relURL }}" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="{{ "fonts/geist-latin.woff2" | relURL }}" as="font" type="font/woff2" crossorigin>
 
   {{/* Bootstrap still uses Sass syntax Dart Sass 3 will drop; silenced so real warnings stay visible. Pinned Dart Sass 1.x builds it fine. */}}
   {{/* CSS is small (~60 KB, ~12 KB gzipped), so it is inlined: no render-blocking request. */}}

@@ -14,7 +14,7 @@ phoneBackground: 'images/work-local-shops-phone.svg'
 align: left
 ---
 
-Your shop wins on community and personality, but the work doesn't stop at closing: answering questions, posting online, sorting sales. We take that load off, so more neighbors walk through your door and you get your weekends back.
+Your shop stands out through community and personality, but the work doesn't stop at closing time: answering questions, posting online, tracking sales. We take that workload off your hands, so more neighbors walk through your door and you get your weekends back.
 
 <!--more-->
 

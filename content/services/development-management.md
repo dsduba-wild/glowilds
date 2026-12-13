@@ -13,12 +13,12 @@ heroBackground: 'services/development-management.webp'
 aliases: ['/services/reviews/']
 ---
 
-Getting set up is the start. Growth comes from what happens every month after: new reviews coming in, social media that stays active, numbers you can actually read, and steady improvements. We stay on as your growth partner and handle that for you, adjusting as customers and AI keep changing.
+Setup is only the beginning. Growth comes from what happens every month after: a steady flow of new reviews, active social media, clear reporting and continuous improvement. We stay on as your growth partner and manage it for you, adjusting as customer behavior and AI evolve.
 
 ## Why it keeps paying off
 
 - **Reviews:** customers and Google trust recent reviews more than old ones, so new ones need to keep coming in.
-- **Social media:** an account that stopped posting months ago looks like a business that closed. Regular posts show you're open and busy.
+- **Social media:** an account that stopped posting months ago can look like a business that has closed. Regular posts show you're open and active.
 - **Reporting:** each month you see what brought in calls and bookings, so you spend time and money on what works.
 - **Improvements:** small fixes add up month after month, and new tools get added when they're worth it.
 

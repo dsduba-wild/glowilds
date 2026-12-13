@@ -9,7 +9,7 @@ cascade:
 date: 2026-10-21
 description: 'Websites, AI assistants, admin automation and monthly reviews and growth for local businesses in Parker, CO. Start with a free business check-up.'
 heroHeading: 'Services for Parker Businesses'
-heroSubHeading: 'Everything a local business needs to be seen and run smarter in the AI era.'
+heroSubHeading: 'Everything a local business needs to be found online and run more efficiently.'
 heroBackground: 'images/hero-services.svg'
 ---
 

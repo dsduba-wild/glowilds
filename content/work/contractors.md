@@ -15,7 +15,7 @@ align: right
 aliases: ['/work/junk-removal/', '/work/cleaning/']
 ---
 
-Every call you miss on a ladder is a job that goes to whoever answers first, and every quote you write at 10 p.m. is time taken from your family. We catch the calls, speed up the quotes and clear the paperwork, so you win more jobs and get your evenings back.
+Every call you miss while on a job site can go to the competitor who answers first, and every quote written late at night is time taken from your family. We make sure calls are answered, quotes go out faster and paperwork is handled, so you win more jobs and keep your evenings free.
 
 <!--more-->
 
@@ -27,7 +27,7 @@ Every call you miss on a ladder is a job that goes to whoever answers first, and
 ## Answer first: [AI Assistants]({{< relref "/services/ai-integration" >}})
 
 - Instant text-back for every missed call
-- An AI assistant that answers "Do you bring supplies?" or "Can you haul a couch today?" and books estimates or pickups
+- An AI assistant that answers common questions, such as "Do you bring supplies?" or "Can you come out today?", and books estimates or pickups
 
 ## Less admin: [Admin Automation]({{< relref "/services/operations-automation" >}})
 
@@ -46,7 +46,7 @@ No. We can start with your Google Business Profile and missed-call text-back, an
 
 ### What happens when I miss a call on a job?
 
-The caller gets a text right away and can describe the job and send photos. You see the details when you're off the ladder, and the lead doesn't move on to the next contractor.
+The caller gets a text right away and can describe the job and send photos. You see the details when you're free, and the lead doesn't move on to the next contractor.
 
 ### Who sets the prices in my quotes?
 
@@ -54,4 +54,4 @@ You do. Quotes are built from your prices and wait for your OK before they go to
 
 ## The goal
 
-More jobs won, fewer leads lost while your hands are full, and evenings that belong to you again.
+More jobs won, fewer leads lost while you're busy on site, and evenings that belong to you again.

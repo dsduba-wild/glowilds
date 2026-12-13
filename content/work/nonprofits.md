@@ -14,7 +14,7 @@ phoneBackground: 'images/work-nonprofits-phone.svg'
 align: left
 ---
 
-Nonprofits run on small teams and volunteers who already give more than they have. We make it easy for people to find your hours, events and how to help, and we take the phone calls and spreadsheets off your plate, so your people spend their time on the mission instead of burning out.
+Nonprofits run on small teams and volunteers who already give a great deal. We make it easy for people to find your hours, events and ways to help, and we take routine phone calls and spreadsheets off your plate, so your team can focus on the mission without burning out.
 
 <!--more-->
 

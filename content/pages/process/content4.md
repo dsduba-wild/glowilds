@@ -7,4 +7,4 @@ phoneBackground: 'images/process-4-phone.svg'
 align: left
 ---
 
-We keep an eye on things, tune what's working and add new tools as AI keeps changing the game — so your business keeps glowing.
+We monitor results, refine what's working and add new tools as AI evolves, so your business keeps growing.

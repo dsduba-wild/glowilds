@@ -29,7 +29,7 @@ date: 2026-11-01
 
 ## What to fix first
 
-1. **Make the phone number and hours the same everywhere.** Start with Google, then Apple Maps, Yelp and the website. Small job, biggest effect.
+1. **Make the phone number and hours the same everywhere.** Start with Google, then Apple Maps, Yelp and the website. Quick to fix, with the biggest impact.
 2. **Text back missed calls.** A missed call gets a text within seconds and can book a pickup time.
 3. **Ask for reviews after each custom order,** and reply to every review.
 4. **Speed up the website and add the menu.**

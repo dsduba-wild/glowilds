@@ -7,4 +7,4 @@ phoneBackground: 'images/process-3-phone.svg'
 align: right
 ---
 
-We launch it, then walk you and your team through how it works in person or on a quick call. No manuals — just the few things you actually need to know.
+We launch it, then walk you and your team through how it works, in person or on a short call. No thick manuals, just what you need to know to use it with confidence.

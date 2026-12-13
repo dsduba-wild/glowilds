@@ -6,4 +6,4 @@ button: 'About Us'
 buttonLink: 'about/'
 ---
 
-We're based in Parker, we speak plain English, and we do it for you. No confusing software to learn, no long contracts — you own your website, your accounts and your data. We set it up, show you how it works, and stick around to keep it growing.
+We're based in Parker. We do the work for you and explain it in plain English. There's no complicated software to learn and no long-term contract, and you own your website, accounts and data. We set everything up, train you and your team, and stay involved as your business grows.

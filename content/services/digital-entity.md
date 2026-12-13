@@ -17,9 +17,9 @@ When someone nearby searches for what you do, they should find you, with the rig
 
 ## What you get
 
-1. A fast, mobile-first website designed around your business, not copied and pasted from someone else's, with your services, service area, photos and reviews
+1. A fast, mobile-first website designed around your business, not a generic template, with your services, service area, photos and reviews
 2. The right structure: clear pages, headings and behind-the-scenes business data (schema) that search engines and AI can read
-3. SEO basics done right: titles, descriptions, speed, sitemap and a secure connection
+3. Search engine essentials: page titles, descriptions, speed, a sitemap and a secure connection
 4. Your Google Business Profile created or claimed, verified and filled in properly
 5. Matching name, address and phone across Apple Maps, Bing, Yelp and other directories
 6. Business accounts on Instagram, TikTok, Facebook and other platforms, created or cleaned up and connected to your website, with the same name, logo and look
@@ -28,7 +28,7 @@ When someone nearby searches for what you do, they should find you, with the rig
 
 ## Already have a site?
 
-We can upgrade what you have instead of starting over: speed it up, fix the structure and mobile layout, and connect it to your listings.
+We can improve your current site instead of starting over: make it faster, fix the structure and mobile layout, and connect it to your listings.
 
 ## Common questions
 

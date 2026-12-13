@@ -13,7 +13,7 @@ heroBackground: 'services/ai-integration.webp'
 aliases: ['/services/ai-front-desk/', '/services/ai-tools/']
 ---
 
-If a task repeats, takes your time or slips through the cracks, AI can probably help. We build AI tools around how your business runs: proven helpers for the common jobs, or something custom for the one only you have.
+If a task is repetitive, time-consuming or easy to miss, it's often a good fit for AI. We build AI tools around how your business runs: proven assistants for common tasks, or a custom solution for the work that's unique to you.
 
 ## Talk to customers
 
@@ -35,7 +35,7 @@ If a task repeats, takes your time or slips through the cracks, AI can probably 
 
 ## Built for your idea
 
-Have an idea, even a wild one? A price calculator for your website. A training assistant for new hires. A tool that sorts your inbox or checks a job against your checklist. Tell us about it, and Sergei will talk it through with you and work out how to bring it to life.
+Have an idea of your own? A price calculator for your website, a training assistant for new hires, or a tool that sorts your inbox or checks a job against your checklist. Tell us about it, and Sergei will review it with you and outline how to build it.
 
 You decide what the AI is allowed to say and do, and you can step in any time.
 

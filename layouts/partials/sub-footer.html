@@ -15,6 +15,10 @@
             {{ with hugo.Data.contact.areaServed }}
             <li><strong>Serving: </strong>{{ delimit . ", " " and " }}</li>
             {{ end }}
+            {{/* Shows once data/contact.yaml has the Google Business Profile link, where customers read and leave reviews */}}
+            {{ with hugo.Data.contact.googleProfile }}
+            <li><a href="{{ . }}" rel="noopener">Google reviews</a></li>
+            {{ end }}
           </ul>
           <ul>
             <li class="zerostatic">© WILD LLC. All rights reserved.</li>

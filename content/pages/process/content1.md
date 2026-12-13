@@ -2,6 +2,7 @@
 title: '1. Business Check-Up'
 date: 2026-10-21
 weight: 1
+summary: 'A free look at your website, listings, reviews and daily admin, with a plain-English list of what to fix first.' # the homepage's How It Works band
 background: 'images/process-1.svg'
 phoneBackground: 'images/process-1-phone.svg'
 align: right

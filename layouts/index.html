@@ -39,7 +39,28 @@
     <div class="col-12 text-center mt-6">
       <p>Every business is different, so Sergei goes over pricing with you after your free check-up.</p>
       {{ partial "cta.html" "mt-2" }}
+      {{ with hugo.Data.contact.areaServed }}<p class="service-area">Serving {{ delimit . ", " " and " }}.</p>{{ end }}
     </div>
+  </div>
+</div>
+{{ end }}
+
+{{/* The four How It Works steps in brief, from the same files as /process/ (the fifth file there is its FAQ) */}}
+{{ with site.GetPage "/pages/process" }}
+<div class="steps-band">
+  <div class="container section">
+    <p class="kicker">How it works</p>
+    <h2 class="display">From check-up <span class="display-accent">to growth.</span></h2>
+    <div class="steps">
+      {{ range first 4 (sort (.Resources.ByType "page") ".Params.weight") }}
+      <div class="step">
+        <span class="service-row-num">0{{ .Params.weight }}</span>
+        <h3>{{ replaceRE `^\d+\.\s*` "" .Title }}</h3>
+        <p>{{ .Params.summary }}</p>
+      </div>
+      {{ end }}
+    </div>
+    <a class="link-arrow" href="{{ .RelPermalink }}">See how it works →</a>
   </div>
 </div>
 {{ end }}

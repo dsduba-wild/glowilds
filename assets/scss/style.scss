@@ -267,3 +267,16 @@ h1, h2, h3, h4 { font-family: $font-family-base; font-weight: 500; letter-spacin
 }
 .sub-footer { background: $deep; border-top: 1px solid rgba(255, 255, 255, .12); }
 .sub-footer .sub-footer-inner ul li, .sub-footer .sub-footer-inner ul li a { color: #c9cbe0; }
+// Booking button with the tap-to-call link beside it (wraps under it on narrow screens); inline so centered sections stay centered
+.cta { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 8px 20px; }
+.cta-call { color: inherit; text-decoration: underline; text-underline-offset: 4px; padding: 11px 0; &:hover { color: inherit; opacity: .8; } }
+.hero-image .cta-call, .strip .cta-call { color: #fff; }
+// Homepage: the towns served, under the booking button
+.service-area { margin-top: 20px; color: $muted; font-size: .95rem; }
+// Homepage How It Works band: four steps side by side on desktop, hairline above each
+.steps-band { background: #fff; border-top: 1px solid $line; }
+.steps { display: grid; gap: 32px; margin: 24px 0 40px; @include media-breakpoint-up(md) { grid-template-columns: repeat(4, 1fr); } }
+.step { border-top: 1px solid $line; padding-top: 20px; h3 { font-size: 1.4rem; margin: 10px 0; } p { color: $muted; margin: 0; } }
+.text-center .cta { justify-content: center; }
+// Contact page intro: show the numbers on "What happens next" (the theme's reset hides list markers outside .content)
+.contact-lead ol { list-style: decimal; padding-left: 1.3em; li { margin-bottom: 4px; padding-left: 4px; } }

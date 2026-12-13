@@ -6,16 +6,16 @@ background: ''
 align: left
 ---
 
-Hi, I’m Sergei Dubovik, founder of Glow Wild.
+I’m Sergei Dubovik, founder of Glow Wild.
 
-I’ve spent 10 years learning how businesses really work, from hands-on operations to executive leadership, and how small problems turn into expensive ones.
+I joined a sports academy at 12 and earned my first paycheck playing soccer that same year. Academy training taught me what I still rely on today: discipline, teamwork and accountability. You show up, you put in the work, and the results speak for themselves. I bring that same approach to every business I work with.
 
-I formed WILD LLC to acquire a business. Just before closing, I uncovered a serious risk and walked away. It wasn’t popular, and it cost us money, but it protected our investors from a much bigger loss. It taught me that **doing the homework matters more than making the sale.**
+I formed WILD LLC to acquire a business. During due diligence, just before closing, I identified a serious risk and recommended walking away. The decision was unpopular and cost us money, but it protected our investors from a much larger loss. It still shapes how I work: **thorough research comes before any recommendation.**
 
-I kept WILD LLC and built Wild Alice, my eBay store with 99.4% positive feedback, and now Glow Wild, helping businesses here in Parker, Colorado, make better use of websites, AI, and technology.
+I went on to build Wild Alice, an online store on eBay with 99.4% positive customer feedback, and then Glow Wild, which helps businesses in Parker, Colorado, put websites, AI and automation to practical use.
 
-I designed the logo myself: a glowing triangle shaped into a “G.” Its three sides stand for **stability, quality, and support.** **And the glow? That’s the goal:** helping local businesses stand out and stay competitive.
+I designed the Glow Wild mark: a triangle shaped into a “G.” Its three sides stand for stability, quality and support. The glow stands for the goal: helping local businesses stand out and stay competitive.
 
-I start with your business, not the technology. I do the research, explain things in plain English, build what fits, and stick around to make sure it keeps working.
+Every engagement starts with your business, not the technology. I research how you operate, explain the options in plain English, build what fits and stay involved to make sure it keeps working.
 
-**No unnecessary complexity. Just practical solutions and someone who stands behind the work.**
+**Practical solutions, no unnecessary complexity, and one accountable person behind the work.**

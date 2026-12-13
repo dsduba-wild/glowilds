@@ -8,4 +8,4 @@ button: 'Book a Free Check-Up'
 buttonLink: 'contact/'
 ---
 
-Let’s find the wasted time, missed opportunities and operational problems in your business. Book a free check-up, and I’ll call you back personally.
+Book a free business check-up. I’ll call you back personally, review how your business runs and give you a clear, prioritized list of where to save time and win more customers. No obligation.

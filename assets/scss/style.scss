@@ -147,17 +147,6 @@
 // Phones and tablets (too narrow for text beside the art) show the calm left part behind the heading instead.
 .hero-image[style*=".svg"] { background-size: auto 100%; background-position: right center; background-color: #05061a; }
 @media (max-width: 991.98px) { .hero-image[style*=".svg"] { background-position: 15% center; } }
-// About banner: the founder photo, full height and centered on every screen (the face sits just right of center, under the text's edge)
-.hero-image[style*="hero-about-sergei"] { background-size: auto 100%; background-position: center; }
-// Phones: the heading sits over the face, so a light dim (an overlay under the text) and a text shadow
-@media (max-width: 767.98px) {
-  .hero-image[style*="hero-about-sergei"] {
-    background-position: calc(50% - 100px) center;
-    &::before { content: ""; position: absolute; inset: 0; background: rgba(6, 8, 24, .25); }
-    .container { position: relative; }
-    .hero-text { text-shadow: 0 1px 8px rgba(0, 0, 0, .9); }
-  }
-}
 // Desktop: the art fills the right side, so the heading and subline wrap before they reach it
 @media (min-width: 992px) { .hero-image[style*=".svg"] .hero-text { h1, p { width: 55%; } } }
 // Tablets and small desktops: a smaller heading, so long service names fit the banner height
@@ -252,6 +241,8 @@ h1, h2, h3, h4 { font-family: $font-family-base; font-weight: 500; letter-spacin
 }
 .hero-image-fullscreen .hero-text h1 { margin-bottom: 24px; }
 // Inner-page banners are a fixed height, so their (often long, keyword-rich) headlines stay a size smaller
+// About banner reuses the homepage mountain photo: show the peaks and town lights, not the empty sky above them
+.hero-image-setheight[style*="images/hero.webp"] { background-position: center 62%; }
 .hero-image-setheight .hero-text h1 { font-size: clamp(2.2rem, 4.6vw, 4.25rem); }
 // Page intros (FAQ, legal pages): big ink headline
 .intro h1 { color: $ink; font-size: clamp(2.4rem, 5vw, 4rem); letter-spacing: -0.04em; }

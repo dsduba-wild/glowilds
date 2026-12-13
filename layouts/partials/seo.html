@@ -68,8 +68,6 @@
 {{ $person := dict "@type" "Person" "@id" $founderId "name" . "jobTitle" "Founder" "url" $.Permalink
     "worksFor" (dict "@id" $bizId "@type" "ProfessionalService" "name" site.Title)
     "homeLocation" (dict "@type" "Place" "name" (printf "%s, %s" $c.city $c.region)) }}
-{{/* Square face crop made by design/about_banner.py; not shown on the page */}}
-{{ if fileExists "static/images/founder.jpg" }}{{ $person = merge $person (dict "image" ("images/founder.jpg" | absURL)) }}{{ end }}
 <script type="application/ld+json">{{ dict "@context" "https://schema.org" "@type" "AboutPage" "url" $.Permalink "mainEntity" $person | jsonify | safeJS }}</script>
 {{ end }}{{ end }}
 {{/* Service and industry pages: a breadcrumb trail, then what the service is, who provides it and where (industry pages: for whom) */}}

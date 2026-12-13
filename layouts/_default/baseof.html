@@ -5,7 +5,7 @@
   <meta charset="utf-8">
   <title>{{ block "title" . }}{{ .Params.seoTitle | default .Title }} - {{ .Site.Title }}{{ end }}</title>
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#060818">
+  <meta name="theme-color" content="#f6f6f6">
   {{ partial "seo.html" . }}
   {{ block "meta_tags" . }}{{ partial "meta-default.html" . }}{{ end }}
   <link rel="icon" href="{{ "favicon.png" | relURL }}" type="image/png">

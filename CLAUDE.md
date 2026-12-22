@@ -9,7 +9,7 @@ Marketing site for Glow Wild (glowilds.com), built with Hugo on the vendored Hug
 - `hugo server`: local dev at http://localhost:1313. In server mode the CSS is linked with source maps; in production builds it's inlined.
 - `hugo --minify`: production build, the same command CI runs. A clean build with no `ERROR` lines is the only automated check.
 - `hugo --minify -d <tmpdir>`: build somewhere else for inspection. `public/` is gitignored and often stale; old dev builds there contain `localhost` URLs.
-- Requires Hugo **extended**, 0.158 or newer, and Dart Sass (`sass` on PATH). CI pins `HUGO_VERSION` and `DART_SASS_VERSION` in `.github/workflows/hugo.yml`. Hugo caches compiled CSS in `resources/_gen`, so set `HUGO_RESOURCEDIR=<empty tmpdir>` when you need to prove the Sass step really runs.
+- Requires Hugo **extended**, 0.169 or newer, and Dart Sass (`sass` on PATH). CI pins `HUGO_VERSION` and `DART_SASS_VERSION` in `.github/workflows/hugo.yml`. Hugo caches compiled CSS in `resources/_gen`, so set `HUGO_RESOURCEDIR=<empty tmpdir>` when you need to prove the Sass step really runs.
 
 ## Deploy
 

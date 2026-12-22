@@ -33,30 +33,12 @@
 @import 'pages/services/page-services-single';
 @import 'pages/work/page-work-single';
 
-// Display breakpoints for DEV
-// body:after {
-//   color: #000000;
-//   font-size: 12px;
-//   padding: 5px;
-//   font-weight: bold;
-//   right: 10px;
-//   position: fixed;
-//   text-align: center;
-//   text-transform: uppercase;
-//   bottom: 10px;
-//   width: 200px;
-//   z-index: 9999;
-//   border: solid 1px #000000;
-//   @each $name, $value in $grid-breakpoints {
-//     @include media-breakpoint-up($name) {
-//       content: "#{$name} - min-width: #{$value}";
-//     }
-//   }
-// }
 // ---- Glow Wild overrides: light text on the dark glow backgrounds ----
+// The glow backgrounds show as-is instead of tinted with the primary color
 .strip.bg-cover.bg-overlay:not(.bg-primary) {
-  background-color: #060818;
+  background-color: $night; background-blend-mode: normal;
   h1, h2, h3 { color: $wild-pink !important; }
+  h2 { font-size: clamp(2rem, 4.5vw, 3.5rem); letter-spacing: -0.035em; }
   p, li, .content { color: #e8e9f5; }
   a:not(.button) { color: #fff; text-decoration: underline; }
 }
@@ -71,12 +53,9 @@
 .button-white, .button-white:hover { background: #fff; color: $ink; }
 // A thin stripe of the four letter colors under the header and above the footer
 .header { background: $wild-stripe bottom / 100% 2px no-repeat, $fog; box-shadow: none; }
-.footer { background: $wild-stripe top / 100% 3px no-repeat, $deep; }
 // The footer links wrap onto more lines on narrow screens instead of running off the edge
 .footer .footer-menu { flex-wrap: wrap; justify-content: center; row-gap: 4px; }
-// Show the glow backgrounds as-is instead of tinting them with the primary color
-.hero-image { background-blend-mode: normal; background-color: #060818; }
-.strip.bg-cover.bg-overlay:not(.bg-primary) { background-blend-mode: normal; }
+.hero-image { background-blend-mode: normal; background-color: $night; }
 // A picture with its own phone crop is a composed graphic, not a photo: fit it whole, left-aligned, instead of cropping it to cover
 .strip.bg-cover.bg-overlay[style*="--bg-phone"] { background-size: contain; background-position: left center; background-color: #000; }
 // ...and on the right when the text is on the left (phones keep the picture on top, below)
@@ -128,10 +107,6 @@
   footer { font-weight: 600; font-size: 0.9rem; }
 }
 .opening-hours-table th { text-align: left; }
-// Service cards and links to a service take a WILD letter color by weight: 1 green, 2 pink, 3 blue, 4 purple
-@each $i, $c in (0: $wild-green-deep, 1: $wild-pink-deep, 2: $wild-blue-deep, 3: $wild-purple-deep) {
-  .content a.wild-#{$i} { color: $c; }
-}
 // Keyboard users: hidden until focused with Tab, then shown at the top left
 .skip-link {
   position: absolute; left: 12px; top: -60px; z-index: 1000; padding: 10px 16px;
@@ -151,28 +126,12 @@
 // Tablets and small desktops: a smaller heading, so long service names fit the banner height
 @media (min-width: 768px) and (max-width: 1199.98px) { .hero-image[style*=".svg"] .hero-text h1 { font-size: 3.25rem; } }
 @media (min-width: 992px) and (max-width: 1199.98px) { .hero-image[style*=".svg"] .hero-text { h1, p { width: 46%; } } }
-// Homepage: the subline right under the headline, set apart from the intro below it
 // Logo: the "Glow Wild" sign at its full drawn size (theme had 120px); phones show the whole sign too, not just the mark
 .logo { display: block; width: 170px; @include media-breakpoint-up(sm) { width: 210px; } }
 .logo-mobile { display: none; }
-// Phones: larger body and card text (theme set much of it at 14-15px)
-@media (max-width: 767.98px) {
-  body { font-size: 1.0625rem; }
-  .footer ul li, .sub-footer .sub-footer-inner ul li { font-size: 1rem; }
-  .button { font-size: 16px; }
-}
 .visually-hidden { @include visually-hidden(); }
 .nowrap { white-space: nowrap; }
-// Service step label ("Visibility", ...) and the homepage line joining them, in each service's WILD color
-.service-pillar { text-transform: uppercase; letter-spacing: .1em; font-size: .8rem !important; font-weight: 700; margin-bottom: 0; }
-.system-flow { font-size: 1.25rem; font-weight: 700; }
-@each $i, $c in (0: $wild-green-deep, 1: $wild-pink-deep, 2: $wild-blue-deep, 3: $wild-purple-deep) {
-  .system-flow .wild-#{$i} { color: $c !important; }
-}
-// Services page: one numbered row per service, hairline between, its name and label in its WILD color
-@each $i, $c in (0: $wild-green-deep, 1: $wild-pink-deep, 2: $wild-blue-deep, 3: $wild-purple-deep) {
-  .service-detail.wild-#{$i} { .service-pillar, h2 a { color: $c !important; } }
-}
+// Services page: one numbered row per service, hairline between
 .service-detail {
   position: relative; padding: 32px 0 32px 56px; border-top: 1px solid $line;
   &:last-child { border-bottom: 1px solid $line; margin-bottom: 40px; }
@@ -187,9 +146,12 @@
 .content th, .content td { text-align: left; vertical-align: top; padding: 12px; border-bottom: 1px solid $line; }
 .content thead th { border-bottom: 2px solid $primary; }
 // Who We Help list: the whole page dark, like its banner and drawings
-.page-work-list .wrapper { background: #060818; }
-// Phones: links at least 44px tall to tap (footer, cards, "See what's included", phone and email)
+.page-work-list .wrapper { background: $night; }
+// Phones: larger body and card text (theme set much of it at 14-15px), and links at least 44px tall to tap
 @media (max-width: 767.98px) {
+  body { font-size: 1.0625rem; }
+  .footer ul li, .sub-footer .sub-footer-inner ul li { font-size: 1rem; }
+  .button { font-size: 16px; }
   .footer-menu a, .sub-footer a, .service-row a, .service-detail > a, .contact-list a { display: inline-block; padding: 11px 0; }
 }
 .contact-status:empty { display: none; }
@@ -214,8 +176,9 @@ h1, h2, h3, h4 { font-family: $font-family-base; font-weight: 500; letter-spacin
 .display { font-size: clamp(2.75rem, 8vw, 6.5rem); line-height: .95; letter-spacing: -0.045em; margin-bottom: 28px; }
 .display-accent { color: $primary; }
 .section-lead { font-size: 1.15rem; color: $muted; max-width: 620px; margin: 0 auto 56px; }
+// Service step label ("Visibility", ...) and the homepage line joining them
 .system-flow { font-size: 1.1rem; font-weight: 500; margin-bottom: 12px; }
-.service-pillar { font-size: .72rem !important; font-weight: 600; letter-spacing: .12em; }
+.service-pillar { text-transform: uppercase; letter-spacing: .12em; font-size: .72rem !important; font-weight: 600; margin-bottom: 0; }
 .link-arrow { color: $ink; text-decoration: none; border-bottom: 1px solid $ink; padding-bottom: 2px; &:hover { color: $primary; border-color: $primary; text-decoration: none; } }
 
 // Homepage services: one numbered row each, hairline between; title in its WILD color
@@ -228,8 +191,12 @@ h1, h2, h3, h4 { font-family: $font-family-base; font-weight: 500; letter-spacin
 }
 .service-row-num { font-size: .8rem; color: $muted; padding-top: 6px; font-variant-numeric: tabular-nums; }
 .service-row-start { .service-pillar, h3 { color: $primary; } }
+// Each service, and links to it, take a WILD letter color by weight: 1 green, 2 pink, 3 blue, 4 purple
 @each $i, $c in (0: $wild-green-deep, 1: $wild-pink-deep, 2: $wild-blue-deep, 3: $wild-purple-deep) {
+  .content a.wild-#{$i} { color: $c; }
   .service-row.wild-#{$i} { h3, .service-pillar { color: $c; } }
+  .system-flow .wild-#{$i} { color: $c !important; }
+  .service-detail.wild-#{$i} { .service-pillar, h2 a { color: $c !important; } }
 }
 
 // Hero over the mountain photo: label, then a very large headline
@@ -239,9 +206,9 @@ h1, h2, h3, h4 { font-family: $font-family-base; font-weight: 500; letter-spacin
   p:not(.kicker) { font-size: clamp(1.1rem, 1.6vw, 1.35rem); line-height: 1.45; }
 }
 .hero-image-fullscreen .hero-text h1 { margin-bottom: 24px; }
-// Inner-page banners are a fixed height, so their (often long, keyword-rich) headlines stay a size smaller
 // About banner reuses the homepage mountain photo: show the peaks and town lights, not the empty sky above them
 .hero-image-setheight[style*="images/hero.webp"] { background-position: center 62%; }
+// Inner-page banners are a fixed height, so their (often long, keyword-rich) headlines stay a size smaller
 .hero-image-setheight .hero-text h1 { font-size: clamp(2.2rem, 4.6vw, 4.25rem); }
 // Page intros (FAQ, legal pages): big ink headline
 .intro h1 { color: $ink; font-size: clamp(2.4rem, 5vw, 4rem); letter-spacing: -0.04em; }
@@ -256,17 +223,15 @@ h1, h2, h3, h4 { font-family: $font-family-base; font-weight: 500; letter-spacin
 
 // Dark sections: big white headline
 .strip h2.display { color: #fff; }
-.strip.bg-cover.bg-overlay:not(.bg-primary) h2 { font-size: clamp(2rem, 4.5vw, 3.5rem); letter-spacing: -0.035em; }
 
 // Footer: the links, then a giant "Glow Wild" across the bottom in the neon WILD colors
-.footer { padding-top: 48px; padding-bottom: 0; overflow: hidden; }
-.footer ul li a, .footer ul li.copyright { color: #c9cbe0; }
+.footer { background: $wild-stripe top / 100% 3px no-repeat, $deep; padding-top: 48px; padding-bottom: 0; overflow: hidden; }
 .wordmark {
   margin: 40px 0 0; padding-bottom: .08em; font-size: clamp(4rem, 17vw, 15rem); font-weight: 600; line-height: 1; letter-spacing: -0.06em; white-space: nowrap; text-align: center;
   background: linear-gradient(90deg, $wild-green, $wild-blue 40%, $wild-purple 70%, $wild-pink); -webkit-background-clip: text; background-clip: text; color: transparent;
 }
 .sub-footer { background: $deep; border-top: 1px solid rgba(255, 255, 255, .12); }
-.sub-footer .sub-footer-inner ul li, .sub-footer .sub-footer-inner ul li a { color: #c9cbe0; }
+.footer ul li a, .footer ul li.copyright, .sub-footer .sub-footer-inner ul li, .sub-footer .sub-footer-inner ul li a { color: #c9cbe0; }
 // Booking button with the tap-to-call link beside it (wraps under it on narrow screens); inline so centered sections stay centered
 .cta { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 8px 20px; }
 .cta-call { color: inherit; text-decoration: underline; text-underline-offset: 4px; padding: 11px 0; &:hover { color: inherit; opacity: .8; } }

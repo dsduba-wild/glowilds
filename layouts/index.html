@@ -7,7 +7,7 @@
 
 {{ partial "hero-image-fullscreen.html" (dict "background" .Params.heroBackground "heading" .Params.heroHeading "subheading" .Params.heroSubHeading "content" .)}}
 
-{{ $services := sort (where (where .Site.RegularPages "Type" "services") ".Params.featured" true) ".Params.weight" }}
+{{ $services := sort (where (where .Site.RegularPages "Type" "services") ".Params.featured" true) ".Weight" }}
 {{ with $services }}
 {{/* The services as one system. Old /#pricing links still land here */}}
 <div id="pricing" class="container section">
@@ -52,11 +52,11 @@
     <p class="kicker">How it works</p>
     <h2 class="display">From check-up <span class="display-accent">to growth.</span></h2>
     <div class="steps">
-      {{ range first 4 (sort (.Resources.ByType "page") ".Params.weight") }}
+      {{ range first 4 (sort (.Resources.ByType "page") ".Weight") }}
       <div class="step">
-        <span class="service-row-num">0{{ .Params.weight }}</span>
+        <span class="service-row-num">0{{ .Weight }}</span>
         <h3>{{ replaceRE `^\d+\.\s*` "" .Title }}</h3>
-        <p>{{ .Params.summary }}</p>
+        <p>{{ .RawSummary }}</p>
       </div>
       {{ end }}
     </div>
@@ -82,7 +82,7 @@
 {{ end }}
 
 {{ $headless := .Site.GetPage "/homepage" }}
-{{ range sort ($headless.Resources.ByType "page") ".Params.weight" }}
+{{ range sort ($headless.Resources.ByType "page") ".Weight" }}
 <div class="strip bg-primary bg-cover bg-position-top bg-overlay"{{ with .Params.background }} style='background-image: url("{{ . | relURL }}");'{{ end }}>
   <div class="container section">
     <div class="row justify-content-center">

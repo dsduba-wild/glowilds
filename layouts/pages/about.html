@@ -7,7 +7,7 @@
 
 {{ $headless := . }}
 {{ $subpages := $headless.Resources.ByType "page" }}
-{{ $subpages := sort $subpages ".Params.weight" }}
+{{ $subpages := sort $subpages ".Weight" }}
 {{ range $i, $_ := $subpages }}
 {{ partial "strip.html" (dict "p" . "i" $i "body" .Content "button" .Params.button "link" .Params.buttonLink) }}
 {{ end }}

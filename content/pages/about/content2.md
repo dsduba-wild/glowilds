@@ -1,21 +1,17 @@
 ---
-title: 'Meet the Founder'
+title: 'Who We Are'
 date: 2026-11-02
 weight: 2
 background: ''
 align: left
 ---
 
-I’m Sergei Dubovik, founder of Glow Wild.
+Glow Wild helps local businesses in and around Parker, Colorado, put websites, AI and automation to practical use: getting found online, answering every call and spending less time on admin.
 
-I joined a sports academy at 12 and earned my first paycheck playing soccer that same year. Academy training taught me what I still rely on today: discipline, teamwork and accountability. You show up, you put in the work, and the results speak for themselves. I bring that same approach to every business I work with.
+Every project starts with your business, not the technology. We learn how you operate, explain the options in plain English, build what fits and stay involved to make sure it keeps working. **Thorough research comes before any recommendation.**
 
-I formed WILD LLC to acquire a business. During due diligence, just before closing, I identified a serious risk and recommended walking away. The decision was unpopular and cost us money, but it protected our investors from a much larger loss. It still shapes how I work: **thorough research comes before any recommendation.**
+We do the setup and train you and your team. There’s no complicated software to learn and no long-term contract, and you own your website, accounts and data.
 
-I went on to build Wild Alice, an online store on eBay with 99.4% positive customer feedback, and then Glow Wild, which helps businesses in Parker, Colorado, put websites, AI and automation to practical use.
-
-I designed the Glow Wild mark: a triangle shaped into a “G.” Its three sides stand for stability, quality and support. The glow stands for the goal: helping local businesses stand out and stay competitive.
-
-Every engagement starts with your business, not the technology. I research how you operate, explain the options in plain English, build what fits and stay involved to make sure it keeps working.
+Glow Wild was founded by Sergei Dubovik, who works with you directly from the first call.
 
 **Practical solutions, no unnecessary complexity, and one accountable person behind the work.**

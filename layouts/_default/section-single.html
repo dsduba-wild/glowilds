@@ -8,7 +8,7 @@
     <div class="col-12 col-md-8">
       {{ $kind := .Section | singularize }}
       <div class="{{ $kind }} {{ $kind }}-single">
-        <div class="content">{{.Content}}</div>
+        <div class="content{{ if .Params.colorful }} colorful{{ end }}">{{.Content}}</div>
         {{/* Where we work and where to go next */}}
         {{ $c := hugo.Data.contact }}
         <div class="page-more">

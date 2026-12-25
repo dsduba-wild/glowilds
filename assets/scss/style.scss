@@ -199,6 +199,18 @@ h1, h2, h3, h4 { font-family: $font-family-base; font-weight: 500; letter-spacin
   .service-detail.wild-#{$i} { .service-pillar, h2 a { color: $c !important; } }
 }
 
+// Pages with `colorful: true`: headings, bullets and numbers take the WILD colors in turn; bullet points become tinted cards
+.colorful {
+  h3 { color: $wild-purple-deep; }
+  &.content ul { list-style: none; }
+  ul li { margin: 0 0 12px; padding: 14px 18px; border-left: 4px solid; border-radius: 4px; }
+  ol li::marker { font-weight: 700; }
+  @each $i, $c in (1: $wild-green-deep, 2: $wild-pink-deep, 3: $wild-blue-deep, 4: $wild-purple-deep) {
+    h2:nth-of-type(4n + #{$i}), li:nth-child(4n + #{$i}) strong, li:nth-child(4n + #{$i})::marker { color: $c; }
+    ul li:nth-child(4n + #{$i}) { border-color: $c; background: rgba($c, .07); }
+  }
+}
+
 // Hero over the mountain photo: label, then a very large headline
 .hero-image .hero-text {
   .kicker { color: #fff; opacity: .9; font-size: .85rem; line-height: 1.4; width: auto; }

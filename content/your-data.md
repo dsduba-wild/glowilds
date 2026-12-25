@@ -31,4 +31,4 @@ Your website, accounts and data stay yours.
 
 How we handle information sent through glowilds.com, such as the contact form, is in our [Privacy Policy](/privacy/).
 
-Questions? Email [hello@glowilds.com](mailto:hello@glowilds.com).
+Questions? Email {{< contact "email" >}}.

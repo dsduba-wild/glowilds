@@ -20,11 +20,9 @@
 @import 'components/social';
 @import 'components/hamburger';
 @import 'components/buttons';
-@import 'components/title';
 @import 'components/content';
 @import 'components/intro';
 @import 'components/strip';
-@import 'components/whitebox';
 @import 'components/hero-image';
 @import 'components/bg';
 
@@ -145,6 +143,8 @@
 .content table { width: 100%; margin: 16px 0 24px; border-collapse: collapse; font-size: .95rem; }
 .content th, .content td { text-align: left; vertical-align: top; padding: 12px; border-bottom: 1px solid $line; }
 .content thead th { border-bottom: 2px solid $primary; }
+// Smallest phones: the three-column table fits without sliding the page sideways
+@media (max-width: 359.98px) { .content th, .content td { padding: 12px 6px; } }
 // Who We Help list: the whole page dark, like its banner and drawings
 .page-work-list .wrapper { background: $night; }
 // Phones: larger body and card text (theme set much of it at 14-15px), and links at least 44px tall to tap

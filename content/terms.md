@@ -50,5 +50,5 @@ We may update these terms from time to time. The new version applies once it is 
 
 WILD LLC (Glow Wild)\
 Parker, Colorado\
-Email: [hello@glowilds.com](mailto:hello@glowilds.com)\
-Phone: [(720) 574-2175](tel:7205742175)
+Email: {{< contact "email" >}}\
+Phone: {{< contact "phone" >}}

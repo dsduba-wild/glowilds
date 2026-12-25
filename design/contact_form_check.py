@@ -2,7 +2,8 @@
 
 Usage: hugo server, then  python3 design/contact_form_check.py [contact page URL]   (needs: pip install playwright)
 A fake Formspree first accepts (the page must thank the visitor and clear the form), then refuses
-(the form must fall back to a normal post, so the request still goes through).
+(the form must fall back to a normal post, so the request still goes through). Last, the connection drops
+(the page must stay put, keep the answers and say so).
 """
 import shutil
 import sys
@@ -38,4 +39,18 @@ with sync_playwright() as pw:
             assert seen == ["fetch", "document"], seen
             assert page.url.startswith("https://formspree.io/"), page.url
         print(f"Formspree {status}: ok")
+
+    # No connection: stay on the page, keep what was typed, say so
+    page = browser.new_page()
+    page.goto(URL)
+    for field, value in FIELDS.items():
+        page.fill(field, value)
+    page.context.set_offline(True)
+    page.click(".contact-submit")
+    page.wait_for_timeout(1500)
+    assert page.url == URL, page.url
+    assert "offline" in page.inner_text(".contact-status"), "no offline line"
+    assert page.input_value("#cf-name") == "Test", "form lost what was typed"
+    assert page.is_enabled(".contact-submit"), "button still disabled"
+    print("Offline: ok")
     browser.close()

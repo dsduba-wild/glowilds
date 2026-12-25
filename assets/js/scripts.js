@@ -24,7 +24,7 @@ document.addEventListener('keydown', function(e) {
 })
 
 // Contact form: send to Formspree in the background and say so on this page.
-// If that fails (no connection, spam check, any error), post the form the normal way so the request is never lost.
+// If that fails (spam check, any error), post the form the normal way so the request is never lost. Offline, stay here and say so.
 // After changing this, run `python3 design/contact_form_check.py` (needs Playwright) against `hugo server`.
 var contactForm = document.querySelector('.contact-form')
 if (contactForm && window.fetch) {
@@ -41,6 +41,14 @@ if (contactForm && window.fetch) {
                 button.disabled = false
                 contactForm.querySelector('.contact-status').textContent = 'Thank you! Your request was sent. Sergei will call you back personally.'
             })
-            .catch(function() { contactForm.submit() })
+            .catch(function() {
+                // Offline, a normal post would only swap this page for the browser's error page and lose what was typed
+                if (!navigator.onLine) {
+                    button.disabled = false
+                    contactForm.querySelector('.contact-status').textContent = 'You’re offline, so your request wasn’t sent. Try again when you’re connected, or call us.'
+                    return
+                }
+                contactForm.submit()
+            })
     })
 }

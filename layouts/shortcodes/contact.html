@@ -1,0 +1,5 @@
+{{- /* The email or phone from data/contact.yaml as a link; the parameter is "email" or "phone" */ -}}
+{{- $v := index hugo.Data.contact (.Get 0) -}}
+{{- if eq (.Get 0) "phone" -}}<a href="tel:{{ replaceRE `[^0-9+]` "" $v }}">{{ $v }}</a>
+{{- else -}}<a href="mailto:{{ $v }}">{{ $v }}</a>
+{{- end -}}

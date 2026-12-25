@@ -43,7 +43,7 @@ We keep contact requests and business correspondence for as long as we need them
 
 ## Your choices
 
-You can ask us to show you, correct or delete the personal information we hold about you. You can also ask us to stop contacting you. Email us at [hello@glowilds.com](mailto:hello@glowilds.com) and we will respond within 30 days.
+You can ask us to show you, correct or delete the personal information we hold about you. You can also ask us to stop contacting you. Email us at {{< contact "email" >}} and we will respond within 30 days.
 
 ## Security
 
@@ -61,5 +61,5 @@ If we change this policy, we will post the new version on this page and update t
 
 WILD LLC (Glow Wild)\
 Parker, Colorado\
-Email: [hello@glowilds.com](mailto:hello@glowilds.com)\
-Phone: [(720) 574-2175](tel:7205742175)
+Email: {{< contact "email" >}}\
+Phone: {{< contact "phone" >}}

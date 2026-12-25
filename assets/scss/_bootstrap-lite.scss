@@ -11,8 +11,8 @@ $gutters: ();  // no .g-* gutter classes (unused)
 @import "bootstrap/utilities";
 
 $utilities: map-get-multiple($utilities, (
-  "display", "justify-content", "align-items", "margin-top", "margin-bottom",
-  "padding-top", "padding-bottom", "text-align", "text-transform", "font-weight", "color", "background-color"
+  "justify-content", "margin-top", "margin-bottom",
+  "padding-top", "padding-bottom", "text-align", "text-transform", "color", "background-color"
 ));
 // Margins are only used without breakpoints (mb-2, mt-4...), so skip the -sm/-md/-lg/-xl copies.
 @each $u in ("margin-top", "margin-bottom") {

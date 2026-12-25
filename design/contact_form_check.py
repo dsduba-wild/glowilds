@@ -2,8 +2,8 @@
 
 Usage: hugo server, then  python3 design/contact_form_check.py [contact page URL]   (needs: pip install playwright)
 A fake Formspree first accepts (the page must thank the visitor and clear the form), then refuses
-(the form must fall back to a normal post, so the request still goes through). Last, the connection drops
-(the page must stay put, keep the answers and say so).
+(the form must fall back to a normal post, so the request still goes through). Last, the connection fails, both with the
+browser offline and while it still says it is online (the page must stay put, keep the answers and say so).
 """
 import shutil
 import sys
@@ -41,16 +41,18 @@ with sync_playwright() as pw:
         print(f"Formspree {status}: ok")
 
     # No connection: stay on the page, keep what was typed, say so
-    page = browser.new_page()
-    page.goto(URL)
-    for field, value in FIELDS.items():
-        page.fill(field, value)
-    page.context.set_offline(True)
-    page.click(".contact-submit")
-    page.wait_for_timeout(1500)
-    assert page.url == URL, page.url
-    assert "offline" in page.inner_text(".contact-status"), "no offline line"
-    assert page.input_value("#cf-name") == "Test", "form lost what was typed"
-    assert page.is_enabled(".contact-submit"), "button still disabled"
-    print("Offline: ok")
+    for case in ("Offline", "Dropped connection"):
+        page = browser.new_page()
+        page.route("https://formspree.io/**", lambda route: route.abort("connectionreset"))
+        page.goto(URL)
+        for field, value in FIELDS.items():
+            page.fill(field, value)
+        page.context.set_offline(case == "Offline")
+        page.click(".contact-submit")
+        page.wait_for_timeout(1500)
+        assert page.url == URL, page.url
+        assert "try again" in page.inner_text(".contact-status"), "no try-again line"
+        assert page.input_value("#cf-name") == "Test", "form lost what was typed"
+        assert page.is_enabled(".contact-submit"), "button still disabled"
+        print(f"{case}: ok")
     browser.close()

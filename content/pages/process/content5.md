@@ -10,7 +10,7 @@ buttonLink: 'contact/'
 
 ### Is the check-up a separate charge?
 
-No. It's included in every project, and the list of findings is yours to keep.
+No. It's included in every project except single repairs, and the list of findings is yours to keep.
 
 ### Who will I work with?
 

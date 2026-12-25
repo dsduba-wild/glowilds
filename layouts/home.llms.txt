@@ -24,7 +24,7 @@ Every new client starts with a conversation{{ with $c.owner }}: {{ . }} calls yo
 {{ end }}{{ end }}
 ## Pricing
 
-- Business check-up: included in every project
+- Business check-up: included in every project except single repairs
 - Every project is priced per business, and pricing is discussed personally.
 
 

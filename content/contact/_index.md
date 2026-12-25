@@ -13,4 +13,4 @@ Tell us about your business, what you need help with, or an idea you want to bri
 
 1. You send the form below.
 2. Sergei calls you back personally to learn about your business.
-3. You talk through what to build first and go over pricing. The business check-up is included in every project.
+3. You talk through what to build first and go over pricing. The business check-up is included in every project except single repairs.

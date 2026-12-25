@@ -1,7 +1,7 @@
 ---
 title: 'Sample Business Check-Up'
 seoTitle: 'Sample Business Check-Up Report'
-description: 'An example of the business check-up report included in every GloWILD project: what we check, what we found and what to fix first.'
+description: 'An example of the business check-up report included in every GloWILD project except single repairs: what we check, what we found and what to fix first.'
 date: 2026-11-01
 ---
 
@@ -37,4 +37,4 @@ date: 2026-11-01
 
 ## What happens next
 
-This report is part of every project. Sergei goes through it with you on a call, answers your questions and explains which fixes you can do yourself and which ones we can do for you.
+This report is part of every project except single repairs. Sergei goes through it with you on a call, answers your questions and explains which fixes you can do yourself and which ones we can do for you.

@@ -163,8 +163,8 @@
 body { background: $fog; color: $ink; -webkit-font-smoothing: antialiased; }
 h1, h2, h3, h4 { font-family: $font-family-base; font-weight: 500; letter-spacing: -0.025em; line-height: 1.1; }
 .content p, .content li { color: $muted; }
-.content h1, .content h2 { color: $ink; font-weight: 500; }
-.content h3 { color: $ink; font-weight: 500; letter-spacing: -0.01em; }
+.content h2 { font-weight: 500; }
+.content h3 { color: $wild-purple-deep; font-weight: 500; letter-spacing: -0.01em; }
 // Room between sections
 .section { padding-top: 96px; padding-bottom: 96px; @include media-breakpoint-up(md) { padding-top: 140px; padding-bottom: 140px; } }
 // Small label above a section: a square, then the words
@@ -199,10 +199,8 @@ h1, h2, h3, h4 { font-family: $font-family-base; font-weight: 500; letter-spacin
   .service-detail.wild-#{$i} { .service-pillar, h2 a { color: $c !important; } }
 }
 
-// Pages with `colorful: true`: headings, bullets and numbers take the WILD colors in turn; bullet points become tinted cards
-.colorful {
-  h3 { color: $wild-purple-deep; }
-  &.content ul { list-style: none; }
+// Page text: headings and numbers take the WILD colors in turn; bullet points become tinted cards
+.content, .contact-lead {
   ul li { margin: 0 0 12px; padding: 14px 18px; border-left: 4px solid; border-radius: 4px; }
   ol li::marker { font-weight: 700; }
   @each $i, $c in (1: $wild-green-deep, 2: $wild-pink-deep, 3: $wild-blue-deep, 4: $wild-purple-deep) {
@@ -255,8 +253,7 @@ h1, h2, h3, h4 { font-family: $font-family-base; font-weight: 500; letter-spacin
 .steps { display: grid; gap: 32px; margin: 24px 0 40px; @include media-breakpoint-up(md) { grid-template-columns: repeat(4, 1fr); } }
 .step { border-top: 1px solid $line; padding-top: 20px; h3 { font-size: 1.4rem; margin: 10px 0; } p { color: $muted; margin: 0; } }
 .text-center .cta { justify-content: center; }
-// The theme's reset hides list markers: show bullets and numbers in page text
-.content ul { list-style: disc; }
+// The theme's reset hides list markers: show numbers in page text
 .content ol { list-style: decimal; }
 // Contact page intro: the same for "What happens next"
 .contact-lead ol { list-style: decimal; padding-left: 1.3em; li { margin-bottom: 4px; padding-left: 4px; } }

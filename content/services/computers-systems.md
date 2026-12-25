@@ -36,3 +36,7 @@ Yes. We're based in Parker, so Sergei can meet you at your business.
 ### Do I need to be a website customer?
 
 No. You can ask for help with your equipment on its own, or together with any of our other services.
+
+### Does a repair include the business check-up?
+
+No. The check-up comes with our website, assistant, automation and growth projects, not with a single repair.

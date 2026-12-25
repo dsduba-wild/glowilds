@@ -29,11 +29,15 @@ document.addEventListener('keydown', function(e) {
 var contactForm = document.querySelector('.contact-form')
 if (contactForm && window.fetch) {
     // Back from Formspree's page restores this page as it was: let the visitor send again
-    addEventListener('pageshow', function() { contactForm.querySelector('[type=submit]').disabled = false })
+    addEventListener('pageshow', function() {
+        contactForm.querySelector('[type=submit]').disabled = false
+        contactForm.querySelector('.contact-status').textContent = ''
+    })
     contactForm.addEventListener('submit', function(e) {
         e.preventDefault()
         var button = contactForm.querySelector('[type=submit]')
         button.disabled = true
+        contactForm.querySelector('.contact-status').textContent = 'Sending…'
         fetch(contactForm.action, { method: 'POST', body: new FormData(contactForm), headers: { Accept: 'application/json' } })
             .then(function(r) {
                 if (!r.ok) throw r

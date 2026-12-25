@@ -55,6 +55,16 @@ jobs:
           HUGO_ENVIRONMENT: production
         run: |
           hugo --minify
+      # Tests the built site; a failure stops the deploy. Uses a fake Formspree, so nothing is sent
+      - name: Check the contact form
+        run: |
+          python3 -m venv ${{ runner.temp }}/venv
+          source ${{ runner.temp }}/venv/bin/activate
+          pip install -q playwright==1.66.0
+          playwright install --with-deps chromium
+          python3 -m http.server 1313 -d public >/dev/null 2>&1 &
+          curl -s -o /dev/null --retry 10 --retry-delay 1 --retry-connrefused http://localhost:1313/contact/
+          timeout 120 python3 design/contact_form_check.py
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v5
         with:

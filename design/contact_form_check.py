@@ -1,7 +1,7 @@
 """Check the contact form script (assets/js/scripts.js) without sending anything to Formspree.
 
 Usage: hugo server, then  python3 design/contact_form_check.py [contact page URL]   (needs: pip install playwright)
-A fake Formspree first accepts (the page must thank the visitor and clear the form), then refuses
+A fake Formspree first accepts (the page must say it is sending, then thank the visitor and clear the form), then refuses
 (the form must fall back to a normal post, so the request still goes through). Last, the connection fails, both with the
 browser offline and while it still says it is online (the page must stay put, keep the answers and say so).
 """
@@ -17,11 +17,12 @@ with sync_playwright() as pw:
     for status in (200, 403):
         page = browser.new_page()
         seen = []
+        held = []
 
-        def fake_formspree(route, req, status=status):
+        def fake_formspree(route, req, seen=seen, held=held):
             seen.append(req.resource_type)
             if req.resource_type == "fetch":
-                route.fulfill(status=status, content_type="application/json", body="{}")
+                held.append(route)  # answered below, after checking the "Sending…" line
             else:
                 route.fulfill(status=200, content_type="text/html", body="formspree page")
 
@@ -30,6 +31,9 @@ with sync_playwright() as pw:
         for field, value in FIELDS.items():
             page.fill(field, value)
         page.click(".contact-submit")
+        page.wait_for_timeout(500)
+        assert "Sending" in page.inner_text(".contact-status"), "no sending line"
+        held[0].fulfill(status=status, content_type="application/json", body="{}")
         page.wait_for_timeout(1500)
         if status == 200:
             assert seen == ["fetch"], seen

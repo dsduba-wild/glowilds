@@ -1,4 +1,4 @@
-{{/* Description for every page that doesn't set its own meta tags (the home page does). */}}
+{{/* Description for every page that doesn't set its own meta tags (the 404 page does). */}}
 {{ $desc := .Description | default .Params.heroSubHeading | default (.Summary | plainify | htmlUnescape | truncate 155) | default site.Home.Description }}
 {{/* Social previews use a JPG copy when one exists: some platforms skip WebP, and none show SVG. */}}
 {{ $img := .Params.heroBackground | default "images/hero.jpg" }}

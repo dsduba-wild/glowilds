@@ -2,13 +2,11 @@
 
 {{ define "main" }}
 {{ $c := hugo.Data.contact }}
-{{/* Fill {towns} from data/contact.yaml */}}
-{{ $fill := dict "{towns}" (delimit $c.areaServed ", " " and ") }}
 {{ $items := slice }}
 {{ $schema := slice }}
 {{ range hugo.Data.faq }}
-  {{ $a := .a }}
-  {{ range $k, $v := $fill }}{{ $a = replace $a $k $v }}{{ end }}
+  {{/* Fill {towns} from data/contact.yaml */}}
+  {{ $a := replace .a "{towns}" (delimit $c.areaServed ", " " and ") }}
   {{ $items = $items | append (dict "q" .q "a" $a) }}
   {{ $schema = $schema | append (dict "@type" "Question" "name" .q "acceptedAnswer" (dict "@type" "Answer" "text" ($a | markdownify | plainify | htmlUnescape | strings.TrimSpace))) }}
 {{ end }}

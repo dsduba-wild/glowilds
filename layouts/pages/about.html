@@ -2,6 +2,7 @@
 
 {{ define "main" }}
 {{ partial "hero-image-setheight.html" (dict "background" .Params.heroBackground "heading" .Params.heroHeading "subheading" .Params.heroSubHeading "cta" true "content" .)}}
+{{ if eq .RelPermalink "/about/" }}{{ partial "founder.html" false }}{{ end }}
 
 {{ $headless := . }}
 {{ $subpages := $headless.Resources.ByType "page" }}

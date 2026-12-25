@@ -245,3 +245,12 @@ h1, h2, h3, h4 { font-family: $font-family-base; font-weight: 500; letter-spacin
 .text-center .cta { justify-content: center; }
 // Contact page intro: show the numbers on "What happens next" (the theme's reset hides list markers outside .content)
 .contact-lead ol { list-style: decimal; padding-left: 1.3em; li { margin-bottom: 4px; padding-left: 4px; } }
+// Founder: photo beside a short line about who you work with (homepage and About)
+.founder { padding: 56px 0; border-bottom: 1px solid $line; }
+.founder-inner {
+  display: flex; align-items: center; gap: 20px; @include media-breakpoint-up(md) { gap: 48px; }
+  img { width: 128px; height: auto; flex: none; border-radius: 12px; @include media-breakpoint-up(md) { width: 240px; } }
+  .kicker { margin-bottom: 10px; }
+  h2 { font-size: clamp(1.6rem, 3.2vw, 2.4rem); margin-bottom: 8px; }
+  p:not(.kicker) { color: $muted; max-width: 480px; margin-bottom: 10px; }
+}

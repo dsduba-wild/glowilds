@@ -5,6 +5,8 @@
 
 {{ partial "hero-image-fullscreen.html" (dict "background" .Params.heroBackground "heading" .Params.heroHeading "subheading" .Params.heroSubHeading "content" .)}}
 
+{{ partial "founder.html" true }}
+
 {{ $services := sort (where (where .Site.RegularPages "Type" "services") ".Params.featured" true) ".Weight" }}
 {{ with $services }}
 {{/* The services as one system. Old /#pricing links still land here */}}

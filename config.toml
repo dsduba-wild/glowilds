@@ -4,7 +4,7 @@ enableRobotsTXT = true
 # shortcut: sitemap dates come from each page's own file; the homepage, About, How It Works and Contact pull text from other files, so edit their own file too if their date should move
 enableGitInfo = true
 disableKinds = ["taxonomy", "term", "rss"]
-title = "Glow Wild"
+title = "GloWILD"
 theme = "hugo-hero-theme"
 
 # A page's own lastmod wins over its git date, so a code-only edit does not move the "Last updated" date on the legal pages
@@ -27,18 +27,13 @@ theme = "hugo-hero-theme"
     desktop = "images/logo.svg"
     desktop_height = "36px"
     desktop_width = "210px"
-    alt = "Glow Wild"
+    alt = "GloWILD"
 
 
 [[menu.main]]
-  name = "Services"
+  name = "What We Do"
   url = "/services/"
   weight = 1
-
-[[menu.main]]
-  name = "Who We Help"
-  url = "/work/"
-  weight = 2
 
 [[menu.main]]
   name = "How It Works"

@@ -17,7 +17,7 @@ Most small business owners lose hours every week to admin, and their financial p
 
 ## What we automate
 
-1. Money tracking: take a photo of a receipt or text "sold $240 cash", and the AI logs it as income or expense
+1. Money tracking: take a photo of a receipt or text "sold $240 cash", and it's logged as income or expense
 2. A weekly cash-flow summary: what came in, what went out, what's left
 3. Scheduling, reminders and follow-up texts that send themselves
 4. Quotes and invoices created from job details, ready for you to approve

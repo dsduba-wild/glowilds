@@ -1,11 +1,11 @@
 ---
 title: 'Terms of Use'
-description: 'The terms that apply when you use glowilds.com, the website of Glow Wild, a WILD LLC company.'
+description: 'The terms that apply when you use glowilds.com, the website of GloWILD, a WILD LLC company.'
 date: 2026-10-29
 lastmod: 2026-12-24 # shown as "Last updated": change it when the wording changes
 ---
 
-These terms apply to your use of glowilds.com (the "site"), run by WILD LLC, doing business as Glow Wild, in Parker, Colorado ("we", "us"). By using the site, you agree to these terms. If you do not agree, please do not use the site.
+These terms apply to your use of glowilds.com (the "site"), run by WILD LLC in Parker, Colorado ("we", "us"). By using the site, you agree to these terms. If you do not agree, please do not use the site.
 
 ## Information on the site
 
@@ -25,7 +25,7 @@ When you use the contact form, you agree to give accurate information and not to
 
 ## Our content
 
-The text, graphics, logos and design of the site belong to WILD LLC or are used with permission. You may view and share pages for personal or business reference. You may not copy, sell or republish site content without our written permission. "Glow Wild" and our logo are our trademarks.
+The text, graphics, logos and design of the site belong to WILD LLC or are used with permission. You may view and share pages for personal or business reference. You may not copy, sell or republish site content without our written permission. Please do not use the GloWILD name or our logo without our written permission.
 
 ## Links to other sites
 
@@ -49,7 +49,7 @@ We may update these terms from time to time. The new version applies once it is 
 
 ## Contact us
 
-WILD LLC (Glow Wild)\
+WILD LLC (GloWILD)\
 Parker, Colorado\
 Email: {{< contact "email" >}}\
 Phone: {{< contact "phone" >}}

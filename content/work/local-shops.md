@@ -1,10 +1,10 @@
 ---
 title: 'Local Shops & Studios'
-seoTitle: 'Websites & AI for Local Shops, Parker, CO'
+seoTitle: 'Websites & Smart Tools for Local Shops, Parker, CO'
 date: 2026-10-26
 draft: false
 weight: 2
-description: 'Websites, Google and Apple Maps listings, AI answers and simple sales tracking for shops, salons and studios in Parker, CO, so more neighbors walk in.'
+description: 'Websites, Google and Apple Maps listings, smart answers and simple sales tracking for shops, salons and studios in Parker, CO, so more neighbors walk in.'
 linkTitle: 'Local Shops' # short name for the footer
 heroHeading: 'Local Shops & Studios'
 heroSubHeading: 'Retail shops, salons, hobby stores, studios and neighborhood favorites.'
@@ -23,9 +23,9 @@ Your shop stands out through community and personality, but the work doesn't sto
 - A website that shows off your store, events and what makes you different
 - Google and Apple Maps listings with up-to-date hours, photos and products
 
-## Answer first: [AI Assistants]({{< relref "/services/ai-integration" >}})
+## Answer first: [Smart Assistants]({{< relref "/services/ai-integration" >}})
 
-- An AI assistant that answers "Are you open Sunday?" and "Do you carry this?" day and night
+- A smart assistant that answers "Are you open Sunday?" and "Do you carry this?" day and night
 
 ## Less admin: [Admin Automation]({{< relref "/services/operations-automation" >}})
 
@@ -41,7 +41,7 @@ Your shop stands out through community and personality, but the work doesn't sto
 
 We make your hours, photos and events match across Google, Apple Maps, social media and your website, and we can take regular posting off your hands if you want.
 
-### Can the AI assistant tell customers what's in stock?
+### Can the assistant tell customers what's in stock?
 
 It answers only from the information you give it, and you decide what it may say. For things that change daily, like stock, it can take the question and pass it to you instead of guessing.
 

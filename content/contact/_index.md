@@ -1,6 +1,6 @@
 ---
 title: 'Contact'
-seoTitle: 'Contact Us: Websites & AI in Parker, CO'
+seoTitle: 'Contact Us: Websites & Smart Tools in Parker, CO'
 date: 2026-10-21
 heroHeading: 'Let’s Build What’s Next'
 heroSubHeading: 'Tell us about your business. Sergei calls you back personally to talk through what you need and what it could become.'

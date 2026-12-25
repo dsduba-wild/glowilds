@@ -17,8 +17,21 @@
   {{ end }}
 </div>
 
+{{/* Who We Help: each industry as a strip, its first paragraph beside its drawing, then a link to the full page */}}
+{{ with site.GetPage "/work" }}
+<div id="who-we-help" class="who-we-help">
+  <div class="container pt-6 pt-md-10">
+    <h2 class="display">Who we <span class="display-accent">help.</span></h2>
+    <p class="who-we-help-lead">{{ .Params.heroSubHeading }}</p>
+  </div>
+  {{ range $i, $_ := .Pages.ByWeight }}
+  {{ partial "strip.html" (dict "p" . "i" $i "body" .Summary "button" "See How We Help" "link" .RelPermalink) }}
+  {{ end }}
+</div>
+{{ end }}
+
 {{ with .Content }}
-<div class="container pb-6 pb-md-10">
+<div class="container pt-6 pt-md-10 pb-6 pb-md-10">
   <div class="row">
     <div class="col-12 col-lg-9">
       <div class="content">{{ . }}</div>

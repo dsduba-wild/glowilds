@@ -1,10 +1,10 @@
 ---
 title: 'Professional & Care Services'
-seoTitle: 'Websites & AI for Clinics & Firms, Parker, CO'
+seoTitle: 'Websites & Smart Tools for Clinics & Firms, Parker, CO'
 date: 2026-10-26
 draft: false
 weight: 3
-description: 'Websites, Google profiles, AI intake and appointment reminders for law firms, clinics, counselors and care providers in Parker, CO. More time for clients.'
+description: 'Websites, Google profiles, smart intake and appointment reminders for law firms, clinics, counselors and care providers in Parker, CO. More time for clients.'
 linkTitle: 'Professional & Care' # short name for the footer
 heroHeading: 'Professional & Care Services'
 heroSubHeading: 'Law firms, counseling and therapy, health and wellness clinics, home and senior care, accountants and more.'
@@ -21,11 +21,11 @@ People choose a lawyer, counselor or care provider on trust, and they check you 
 ## Get found: [Websites & Google Profiles]({{< relref "/services/digital-entity" >}})
 
 - A clear, professional website: your practice areas or services, your team and how to get started
-- Accurate profiles on Google and the directories your clients use, so AI assistants describe you correctly
+- Accurate profiles on Google and the directories your clients use, so chat assistants describe you correctly
 
-## Answer first: [AI Assistants]({{< relref "/services/ai-integration" >}})
+## Answer first: [Smart Assistants]({{< relref "/services/ai-integration" >}})
 
-- An AI assistant that answers general questions (hours, location, services, insurance or fee basics) and books consultations
+- A smart assistant that answers general questions (hours, location, services, insurance or fee basics) and books consultations
 - Set up to collect only the intake details you choose, and never to give legal, medical or counseling advice
 
 ## Less admin: [Admin Automation]({{< relref "/services/operations-automation" >}})
@@ -39,7 +39,7 @@ People choose a lawyer, counselor or care provider on trust, and they check you 
 
 ## Common questions
 
-### Will the AI give advice to my clients?
+### Will the assistant give advice to my clients?
 
 No. It answers general questions such as hours, location, services and how to get started, and books consultations. It never gives legal, medical or counseling advice.
 

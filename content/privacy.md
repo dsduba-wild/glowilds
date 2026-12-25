@@ -1,11 +1,11 @@
 ---
 title: 'Privacy Policy'
-description: 'How Glow Wild, a WILD LLC company, collects and uses information from glowilds.com.'
+description: 'How GloWILD, a WILD LLC company, collects and uses information from glowilds.com.'
 date: 2026-10-29
 lastmod: 2026-12-24 # shown as "Last updated": change it when the wording changes
 ---
 
-Glow Wild is a WILD LLC company based in Parker, Colorado ("we", "us"). This policy explains what information we collect through glowilds.com (the "site") and what we do with it.
+GloWILD is a WILD LLC company based in Parker, Colorado ("we", "us"). This policy explains what information we collect through glowilds.com (the "site") and what we do with it.
 
 ## What we collect
 
@@ -60,7 +60,7 @@ If we change this policy, we will post the new version on this page and update t
 
 ## Contact us
 
-WILD LLC (Glow Wild)\
+WILD LLC (GloWILD)\
 Parker, Colorado\
 Email: {{< contact "email" >}}\
 Phone: {{< contact "phone" >}}

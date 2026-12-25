@@ -1,10 +1,10 @@
 ---
 title: 'Nonprofits & Community Organizations'
-seoTitle: 'Websites & AI for Nonprofits, Parker, CO'
+seoTitle: 'Websites & Smart Tools for Nonprofits, Parker, CO'
 date: 2026-10-26
 draft: false
 weight: 4
-description: 'Websites, AI answers, volunteer sign-ups and event reminders for nonprofits, chambers and community groups in Parker, CO. More time for the mission.'
+description: 'Websites, smart answers, volunteer sign-ups and event reminders for nonprofits, chambers and community groups in Parker, CO. More time for the mission.'
 linkTitle: 'Nonprofits' # short name for the footer
 heroHeading: 'Nonprofits & Community Organizations'
 heroSubHeading: 'Chambers of commerce, food banks, charities, community centers, faith groups and associations.'
@@ -21,11 +21,11 @@ Nonprofits run on small teams and volunteers who already give a great deal. We m
 ## Get found: [Websites & Google Profiles]({{< relref "/services/digital-entity" >}})
 
 - A clear website with your mission, programs, events and easy donate, volunteer or join buttons
-- Accurate Google and map listings, so people and AI assistants find your hours and locations
+- Accurate Google and map listings, so people and chat assistants find your hours and locations
 
-## Answer first: [AI Assistants]({{< relref "/services/ai-integration" >}})
+## Answer first: [Smart Assistants]({{< relref "/services/ai-integration" >}})
 
-- An AI assistant that answers "When is the pantry open?", "Where do I drop off donations?" or "How do I join the chamber?" any time
+- A smart assistant that answers "When is the pantry open?", "Where do I drop off donations?" or "How do I join the chamber?" any time
 - Volunteer and member sign-ups collected and sent to the right person
 
 ## Less admin: [Admin Automation]({{< relref "/services/operations-automation" >}})

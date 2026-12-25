@@ -2,10 +2,10 @@
 title: '4. Grow'
 date: 2026-10-21
 weight: 4
-summary: 'We monitor results, refine what works and add new tools as AI evolves.' # the homepage's How It Works band
+summary: 'We monitor results, refine what works and add new tools as technology evolves.' # the homepage's How It Works band
 background: 'images/process-4.svg'
 phoneBackground: 'images/process-4-phone.svg'
 align: left
 ---
 
-We monitor results, refine what's working and add new tools as AI evolves, so your business keeps growing.
+We monitor results, refine what's working and add new tools as technology evolves, so your business keeps growing.

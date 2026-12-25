@@ -6,14 +6,14 @@ featured: true
 pillar: 'Improvement' # its step in the homepage's "One Connected System"
 draft: false
 weight: 4
-description: 'Monthly growth for Parker, CO businesses: review requests, AI-drafted replies, social posting, simple reports and steady improvements, managed for you.'
+description: 'Monthly growth for Parker, CO businesses: review requests, drafted replies, social posting, simple reports and steady improvements, managed for you.'
 heroHeading: 'Google Reviews & Local Growth'
 heroSubHeading: 'Ongoing growth: more reviews, active social media, better numbers and a plan for what comes next.'
 heroBackground: 'services/development-management.webp'
 aliases: ['/services/reviews/']
 ---
 
-Setup is only the beginning. Growth comes from what happens every month after: a steady flow of new reviews, active social media, clear reporting and continuous improvement. We stay on as your growth partner and manage it for you, adjusting as customer behavior and AI evolve.
+Setup is only the beginning. Growth comes from what happens every month after: a steady flow of new reviews, active social media, clear reporting and continuous improvement. We stay on as your growth partner and manage it for you, adjusting as customer behavior and technology evolve.
 
 ## Why it keeps paying off
 
@@ -25,7 +25,7 @@ Setup is only the beginning. Growth comes from what happens every month after: a
 ## What we manage
 
 1. Automatic review requests after each job, with one-tap links to your Google review page
-2. AI-drafted replies to reviews in your voice that you approve before posting
+2. Replies to reviews drafted in your voice that you approve before posting
 3. Monthly check-ins on calls, direction requests, website clicks and bookings
 4. Posting managed on Instagram, TikTok, Facebook and your Google profile, so your business and brand look consistent and professional everywhere
 5. A simple plan for the next step: new services, new areas or new tools

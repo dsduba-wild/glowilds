@@ -12,6 +12,7 @@
           {{ end }}
           <ul class="footer-menu">
             <li><a href="{{ .Site.BaseURL }}">Home</a></li>
+            <li><a href="{{ .Site.BaseURL }}services/">What We Do</a></li>
             {{/* The Who We Help industries, by their short linkTitle */}}
             {{ range (site.GetPage "/work").Pages.ByWeight }}<li><a href="{{ .Permalink }}">{{ .LinkTitle }}</a></li>{{ end }}
             <li><a href="{{ .Site.BaseURL }}contact/">Contact</a></li>
@@ -23,7 +24,7 @@
           </ul>
         </div>
         {{/* The big sign across the bottom; decorative, the logo already names the site */}}
-        <p class="wordmark" aria-hidden="true">Glow Wild</p>
+        <p class="wordmark" aria-hidden="true">GloWILD</p>
       </div>
     </div>
   </div>

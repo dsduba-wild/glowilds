@@ -31,7 +31,7 @@
 @import 'pages/services/page-services-single';
 @import 'pages/work/page-work-single';
 
-// ---- Glow Wild overrides: light text on the dark glow backgrounds ----
+// ---- GloWILD overrides: light text on the dark glow backgrounds ----
 // The glow backgrounds show as-is instead of tinted with the primary color
 .strip.bg-cover.bg-overlay:not(.bg-primary) {
   background-color: $night; background-blend-mode: normal;
@@ -124,7 +124,7 @@
 // Tablets and small desktops: a smaller heading, so long service names fit the banner height
 @media (min-width: 768px) and (max-width: 1199.98px) { .hero-image[style*=".svg"] .hero-text h1 { font-size: 3.25rem; } }
 @media (min-width: 992px) and (max-width: 1199.98px) { .hero-image[style*=".svg"] .hero-text { h1, p { width: 46%; } } }
-// Logo: the "Glow Wild" sign at its full drawn size (theme had 120px); phones show the whole sign too, not just the mark
+// Logo: the "GloWILD" sign at its full drawn size (theme had 120px); phones show the whole sign too, not just the mark
 .logo { display: block; width: 170px; @include media-breakpoint-up(sm) { width: 210px; } }
 .logo-mobile { display: none; }
 .visually-hidden { @include visually-hidden(); }
@@ -145,8 +145,8 @@
 .content thead th { border-bottom: 2px solid $primary; }
 // Smallest phones: the three-column table fits without sliding the page sideways
 @media (max-width: 359.98px) { .content th, .content td { padding: 12px 6px; } }
-// Who We Help list: the whole page dark, like its banner and drawings
-.page-work-list .wrapper { background: $night; }
+// Who We Help, on the What We Do page: dark, like its drawings
+.who-we-help { background: #000; h2.display { color: #fff; } .display-accent { color: $wild-blue; } .who-we-help-lead { color: #fff; font-size: 1.15rem; max-width: 620px; } }
 // Phones: larger body and card text (theme set much of it at 14-15px), and links at least 44px tall to tap
 @media (max-width: 767.98px) {
   body { font-size: 1.0625rem; }
@@ -224,7 +224,7 @@ h1, h2, h3, h4 { font-family: $font-family-base; font-weight: 500; letter-spacin
 // Dark sections: big white headline
 .strip h2.display { color: #fff; }
 
-// Footer: the links, then a giant "Glow Wild" across the bottom in the neon WILD colors
+// Footer: the links, then a giant "GloWILD" across the bottom in the neon WILD colors
 .footer { background: $wild-stripe top / 100% 3px no-repeat, $deep; padding-top: 48px; padding-bottom: 0; overflow: hidden; }
 .wordmark {
   margin: 40px 0 0; padding-bottom: .08em; font-size: clamp(4rem, 17vw, 15rem); font-weight: 600; line-height: 1; letter-spacing: -0.06em; white-space: nowrap; text-align: center;

@@ -1,4 +1,4 @@
-# Glow Wild — glowilds.com
+# GloWILD — glowilds.com
 
 Hugo site built on the Hugo Hero theme (included in `themes/hugo-hero-theme`).
 

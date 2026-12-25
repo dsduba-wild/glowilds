@@ -11,7 +11,7 @@
 <div id="pricing" class="container section">
   <div class="row">
     <div class="col-12 text-center">
-      <p class="kicker">Services</p>
+      <p class="kicker">What we do</p>
       <h2 class="display">One connected <span class="display-accent">system.</span></h2>
       <p class="system-flow">{{ range $i, $s := . }}{{ if $i }}<span aria-hidden="true"> → </span>{{ end }}<span class="wild-{{ mod (sub $s.Weight 1) 4 }}">{{ $s.Params.pillar }}</span>{{ end }}</p>
       <p class="section-lead">Customers find you, smart tools answer them, the admin runs itself, and we keep improving what works.</p>
@@ -37,6 +37,7 @@
     <div class="col-12 text-center mt-6">
       <p>Every business is different, so Sergei goes over pricing with you personally.</p>
       {{ partial "cta.html" "mt-2" }}
+      {{ with site.GetPage "/work" }}<p class="service-area">Who we help: {{ range $i, $w := .Pages.ByWeight }}{{ if $i }}, {{ end }}<a href="{{ $w.RelPermalink }}">{{ $w.LinkTitle }}</a>{{ end }}.</p>{{ end }}
       {{ with hugo.Data.contact.areaServed }}<p class="service-area">Serving {{ delimit . ", " " and " }}.</p>{{ end }}
     </div>
   </div>

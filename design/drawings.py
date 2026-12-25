@@ -85,7 +85,7 @@ def step1():
 
 
 def step2():
-    """Build: a blueprint of the website, AI helper and automations being put together."""
+    """Build: a blueprint of the website, assistant and automations being put together."""
     s = []
     # browser wireframe
     s.append(f'<rect x="170" y="90" width="420" height="300" rx="14" fill="none" stroke="{B}" stroke-width="3"/>')
@@ -104,9 +104,9 @@ def step2():
     # blueprint dimension line
     s.append(f'<path d="M170 435 H590 M170 425 V445 M590 425 V445" stroke="{FAINT}" stroke-width="2"/>')
     s.append(label(380, 470, "YOUR WEBSITE", B))
-    # AI helper and automation gears, wired in
+    # assistant and automation gears, wired in
     s.append(f'<path d="M660 250 C720 250 720 150 770 150 M660 330 C720 330 720 360 770 360" fill="none" stroke="{FAINT}" stroke-width="3"/>')
-    s.append(tool(805, 150, P, CHAT, "AI HELPER", 60))
+    s.append(tool(805, 150, P, CHAT, "ASSISTANT", 60))
     s.append(f'<g transform="translate(805,360)" fill="none" stroke-width="3">'
              f'<g stroke="{U}"><circle r="28"/><circle r="10"/>'
              + "".join(f'<path d="M0 -28 V-38" transform="rotate({a})"/>' for a in range(0, 360, 45))

@@ -1,19 +1,19 @@
 ---
-title: 'AI Assistants'
-seoTitle: 'AI Receptionist & AI Assistants, Parker, CO'
+title: 'Smart Assistants'
+seoTitle: 'Smart Assistants & Call Answering, Parker, CO'
 date: 2026-10-26
 featured: true
 pillar: 'Intelligence' # its step in the homepage's "One Connected System"
 draft: false
 weight: 2
-description: 'AI for Parker, CO businesses: assistants that answer calls and texts, book appointments, draft replies and know your prices. You set the rules.'
-heroHeading: 'AI Receptionist & AI Assistants in Parker, CO'
-heroSubHeading: 'AI that answers your customers, drafts the busywork and knows your business, working by your rules.'
+description: 'Automated assistants for Parker, CO businesses that answer calls and texts, book appointments, draft replies and know your prices. You set the rules.'
+heroHeading: 'Smart Assistants & Call Answering in Parker, CO'
+heroSubHeading: 'Automated helpers that answer your customers, draft the busywork and know your business, working by your rules.'
 heroBackground: 'services/ai-integration.webp'
 aliases: ['/services/ai-front-desk/', '/services/ai-tools/']
 ---
 
-If a task is repetitive, time-consuming or easy to miss, it's often a good fit for AI. We build AI tools around how your business runs: proven assistants for common tasks, or a custom solution for the work that's unique to you.
+If a task is repetitive, time-consuming or easy to miss, a smart assistant can often take it on. We build these tools around how your business runs: proven assistants for common tasks, or a custom solution for the work that's unique to you.
 
 ## Talk to customers
 
@@ -37,11 +37,11 @@ If a task is repetitive, time-consuming or easy to miss, it's often a good fit f
 
 Have an idea of your own? A price calculator for your website, a training assistant for new hires, or a tool that sorts your inbox or checks a job against your checklist. Tell us about it, and Sergei will review it with you and outline how to build it.
 
-You decide what the AI is allowed to say and do, and you can step in any time.
+You decide what the assistant is allowed to say and do, and you can step in any time.
 
 ## Common questions
 
-### What if the AI doesn't know the answer?
+### What if the assistant doesn't know the answer?
 
 It's set up to take a message and pass it to you instead of guessing.
 

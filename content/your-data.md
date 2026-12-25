@@ -1,12 +1,12 @@
 ---
 title: 'How We Handle Your Data'
 seoTitle: 'How We Handle Your Business Data'
-description: 'In plain English: what business data Glow Wild uses when we work for you, and what stays yours.'
+description: 'In plain English: what business data GloWILD uses when we work for you, and what stays yours.'
 date: 2026-11-01
-lastmod: 2026-11-02 # shown as "Last updated": change it when the wording changes
+lastmod: 2026-12-24 # shown as "Last updated": change it when the wording changes
 ---
 
-When we set up a website, an AI helper or an automation for you, we work with your business information: customer messages, bookings, receipts and account logins. Here's how we treat it.
+When we set up a website, a smart assistant or an automation for you, we work with your business information: customer messages, bookings, receipts and account logins. Here's how we treat it.
 
 ## It stays yours
 
@@ -16,9 +16,9 @@ You own your website, your accounts and your data. We set things up in your name
 
 We use your data to do the work you hired us for, and nothing else. We don't sell it, rent it or share it for advertising.
 
-## AI that follows your rules
+## Assistants that follow your rules
 
-You decide what an AI helper may say and do, and you can step in at any time.
+You decide what an assistant may say and do, and you can step in at any time.
 
 ## Money and records
 

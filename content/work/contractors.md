@@ -1,12 +1,12 @@
 ---
 title: 'Contractors & Home Services'
-seoTitle: 'Websites & AI for Contractors, Parker, CO'
+seoTitle: 'Websites & Smart Tools for Contractors, Parker, CO'
 date: 2026-10-26
 draft: false
 weight: 1
 description: 'Missed-call text-back, photo quotes, Google profiles and online booking for contractors and home services in Parker, CO. Win more jobs, do less paperwork.'
 linkTitle: 'Contractors' # short name for the footer
-heroHeading: 'Websites & AI for Contractors in Parker, CO'
+heroHeading: 'Websites & Smart Tools for Contractors in Parker, CO'
 heroSubHeading: 'Construction, remodeling, painting, roofing, landscaping, junk removal, cleaning and more.'
 heroBackground: 'work/contractors.webp'
 background: 'images/work-contractors.svg'
@@ -24,10 +24,10 @@ Every call you miss while on a job site can go to the competitor who answers fir
 - A website with a project gallery, service area and a quote form that asks for photos up front
 - A Google Business Profile that shows up when people nearby search for your trade, in every neighborhood you serve
 
-## Answer first: [AI Assistants]({{< relref "/services/ai-integration" >}})
+## Answer first: [Smart Assistants]({{< relref "/services/ai-integration" >}})
 
 - Instant text-back for every missed call
-- An AI assistant that answers common questions, such as "Do you bring supplies?" or "Can you come out today?", and books estimates or pickups
+- A smart assistant that answers common questions, such as "Do you bring supplies?" or "Can you come out today?", and books estimates or pickups
 
 ## Less admin: [Admin Automation]({{< relref "/services/operations-automation" >}})
 

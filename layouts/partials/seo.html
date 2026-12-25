@@ -79,7 +79,8 @@
 {{ end }}{{ end }}
 {{/* Service and industry pages: a breadcrumb trail, then what the service is, who provides it and where (industry pages: for whom) */}}
 {{ if and .IsPage (in (slice "services" "work") .Section) }}
-{{ $section := .CurrentSection }}
+{{/* The industries are listed on the What We Do page */}}
+{{ $section := site.GetPage "/services" }}
 <script type="application/ld+json">{{ dict "@context" "https://schema.org" "@type" "BreadcrumbList" "itemListElement" (slice
   (dict "@type" "ListItem" "position" 1 "name" "Home" "item" site.BaseURL)
   (dict "@type" "ListItem" "position" 2 "name" $section.Title "item" $section.Permalink)
@@ -92,7 +93,7 @@
   "provider" (dict "@id" $bizId "@type" "ProfessionalService" "name" site.Title "url" site.BaseURL)
   "areaServed" $areas }}
 {{ if eq .Section "work" }}
-  {{ $svc = merge $svc (dict "name" (printf "Websites, AI and automation for %s" .Title) "serviceType" "Websites, AI assistants and business automation" "audience" (dict "@type" "BusinessAudience" "name" .Title)) }}
+  {{ $svc = merge $svc (dict "name" (printf "Websites, smart assistants and automation for %s" .Title) "serviceType" "Websites, smart assistants and business automation" "audience" (dict "@type" "BusinessAudience" "name" .Title)) }}
 {{ end }}
 <script type="application/ld+json">{{ $svc | jsonify | safeJS }}</script>
 {{ end }}

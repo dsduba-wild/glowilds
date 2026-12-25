@@ -1,14 +1,15 @@
 ---
-title: 'Services'
-seoTitle: 'Websites, AI & Automation Services, Parker, CO'
+title: 'What We Do'
+seoTitle: 'What We Do & Who We Help, Parker, CO'
 # The single pages share layouts/_default/section-single.html; this list page keeps its own layout
 cascade:
   - layout: section-single
     target:
       kind: page
 date: 2026-10-21
-description: 'Websites, AI assistants, admin automation and monthly reviews and growth for local businesses in Parker, CO. Let’s build what’s next for your business.'
-heroHeading: 'Services for Parker Businesses'
+description: 'Websites, smart assistants, admin automation and monthly growth for contractors, shops, professionals and nonprofits in Parker, CO. Let’s build what’s next for your business.'
+heroHeading: 'What We Do & Who We Help'
+aliases: ['/work/'] # the old Who We Help page, now a part of this one
 heroSubHeading: 'Everything a local business needs to be found online and run more efficiently.'
 heroBackground: 'images/hero-services.svg'
 ---
@@ -22,7 +23,7 @@ Most work starts with a **one-time setup**: we build it, connect it, show you ho
 | Compare | One-time setup | Ongoing management |
 |---|---|---|
 | What it is | We build it and hand it over | We keep it working and growing |
-| Examples | Website, Google profile, AI receptionist, booking and reminder texts | Reviews, social posts, monthly reports, new tools |
+| Examples | Website, Google profile, call-answering assistant, booking and reminder texts | Reviews, social posts, monthly reports, new tools |
 | Who runs it after | You, with the tools we set up | Us, with you approving the important parts |
 
 You can start with a setup and add ongoing management later, or stop it any time. Sergei goes over pricing with you personally.

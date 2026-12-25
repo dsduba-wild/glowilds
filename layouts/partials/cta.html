@@ -1,5 +1,5 @@
 {{/* Booking button, plus a tap-to-call link while data/contact.yaml has a phone (many local customers would rather call); the argument is its spacing class. */}}
 <div class="cta {{ . }}">
-  <a class="button" href="{{ "contact/" | relURL }}">Book a Free Check-Up</a>
+  <a class="button" href="{{ "contact/" | relURL }}">Build What’s Next</a>
   {{ with hugo.Data.contact.phone }}<a class="cta-call" href="tel:{{ replaceRE `[^0-9+]` "" . }}">or call {{ . }}</a>{{ end }}
 </div>

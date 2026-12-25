@@ -30,7 +30,7 @@
 {{ with $c.owner }}
   {{ $biz = merge $biz (dict "founder" (dict "@type" "Person" "@id" $founderId "name" .)) }}
 {{ end }}
-{{/* The services, by name and page (no prices: those come after the free check-up) */}}
+{{/* The services, by name and page (no prices: Sergei goes over those personally) */}}
 {{ $offers := slice }}
 {{ range (where site.RegularPages "Section" "services").ByWeight }}
   {{ $offers = $offers | append (dict "@type" "Offer" "itemOffered" (dict "@type" "Service" "name" .Title "url" .Permalink)) }}

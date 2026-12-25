@@ -4,8 +4,8 @@ weight: 3
 date: 2026-10-21
 background: ''
 align: left
-button: 'Book a Free Check-Up'
+button: 'Build What’s Next'
 buttonLink: 'contact/'
 ---
 
-Book a free business check-up. We’ll call you back, review how your business runs and give you a clear, prioritized list of where to save time and win more customers. No obligation.
+Tell us where you want your business to go. Sergei will call you back personally to talk through what to build first and how it can save you time and win more customers.

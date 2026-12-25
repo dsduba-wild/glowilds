@@ -5,7 +5,7 @@
 
 {{ $c.businessName }}, based in {{ $c.city }}, {{ $c.region }}. Serving {{ delimit $c.areaServed ", " " and " }}.
 {{- with $c.owner }} Run by {{ . }}.{{ end }}
-Every new client starts with a free business check-up{{ with $c.owner }}, and {{ . }} calls you back personally{{ end }}.
+Every new client starts with a conversation{{ with $c.owner }}: {{ . }} calls you back personally{{ end }}.
 
 - Email: {{ $c.email }}
 {{- with $c.phone }}
@@ -14,7 +14,7 @@ Every new client starts with a free business check-up{{ with $c.owner }}, and {{
 {{- with $c.hours }}
 - Hours: {{ range $i, $h := . }}{{ if $i }}; {{ end }}{{ $h.day }} {{ $h.open }}{{ with $h.close }}–{{ . }}{{ end }}{{ end }}
 {{- end }}
-- Book a free check-up: {{ "contact/" | absURL }}
+- Start a project: {{ "contact/" | absURL }}
 {{ range slice "/services" "/work" }}{{ with site.GetPage . }}
 ## {{ .Title }}
 
@@ -24,8 +24,8 @@ Every new client starts with a free business check-up{{ with $c.owner }}, and {{
 {{ end }}{{ end }}
 ## Pricing
 
-- Business check-up: free, no obligation
-- Everything else is priced per business after the free check-up.
+- Business check-up: included in every project
+- Every project is priced per business, and pricing is discussed personally.
 
 
 ## More

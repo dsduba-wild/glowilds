@@ -2,7 +2,7 @@
 title: 'Terms of Use'
 description: 'The terms that apply when you use glowilds.com, the website of Glow Wild, a WILD LLC company.'
 date: 2026-10-29
-lastmod: 2026-10-29 # shown as "Last updated": change it when the wording changes
+lastmod: 2026-12-24 # shown as "Last updated": change it when the wording changes
 ---
 
 These terms apply to your use of glowilds.com (the "site"), run by WILD LLC, doing business as Glow Wild, in Parker, Colorado ("we", "us"). By using the site, you agree to these terms. If you do not agree, please do not use the site.
@@ -13,7 +13,7 @@ The site gives general information about our services. It is not professional, l
 
 ## Our services
 
-Any work we do for you, including the free business check-up, is covered by what we agree with you in writing (for example a proposal, quote or service agreement). If that agreement differs from these terms, the agreement controls. Prices and services described on the site may change, and nothing on the site is a binding offer.
+Any work we do for you, including the business check-up, is covered by what we agree with you in writing (for example a proposal, quote or service agreement). If that agreement differs from these terms, the agreement controls. Prices and services described on the site may change, and nothing on the site is a binding offer.
 
 ## Results
 

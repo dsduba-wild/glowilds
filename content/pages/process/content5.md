@@ -4,13 +4,13 @@ date: 2026-11-02
 weight: 5
 background: ''
 align: left
-button: 'Book a Free Check-Up'
+button: 'Build What’s Next'
 buttonLink: 'contact/'
 ---
 
-### Does the check-up cost anything or commit me to anything?
+### Is the check-up a separate charge?
 
-No. It's free, with no obligation, and the list of findings is yours to keep either way.
+No. It's included in every project, and the list of findings is yours to keep.
 
 ### Who will I work with?
 

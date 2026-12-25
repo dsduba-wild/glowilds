@@ -1,7 +1,7 @@
 ---
 title: 'Sample Business Check-Up'
-seoTitle: 'Sample Free Business Check-Up Report'
-description: 'An example of the free business check-up report every new Glow Wild client gets: what we check, what we found and what to fix first.'
+seoTitle: 'Sample Business Check-Up Report'
+description: 'An example of the business check-up report included in every Glow Wild project: what we check, what we found and what to fix first.'
 date: 2026-11-01
 ---
 
@@ -37,4 +37,4 @@ date: 2026-11-01
 
 ## What happens next
 
-You get this report for free. Sergei goes through it with you on a call, answers your questions and explains which fixes you can do yourself. If you want help with the rest, he tells you what it would cost. There's no pressure to sign up.
+This report is part of every project. Sergei goes through it with you on a call, answers your questions and explains which fixes you can do yourself and which ones we can do for you.

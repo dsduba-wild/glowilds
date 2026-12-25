@@ -27,3 +27,14 @@ Pushing to `main` builds the site and publishes it to GitHub Pages (the custom d
 - **Images:** pages load `.webp` from `static/`. The `og:image` swaps `.webp` for `.jpg` when a JPG copy exists, so a hero image should ship as both `.webp` and `.jpg`. With only a `.webp`, the preview falls back to the WebP.
 - **Styles:** `assets/scss/style.scss` imports a trimmed Bootstrap (`_bootstrap-lite.scss`). Brand overrides are at the bottom of `style.scss`, and `$primary` is in `_bootstrap-variables.scss`. The look is a light "studio" style: `$fog` page, `$ink` text, `$line` hairlines, `$deep` for the dark sections and footer, one self-hosted font (Geist, `_fonts.scss`), big tight `.display` headlines, `.kicker` labels and numbered `.service-row` rows (homepage) / `.service-detail` (Services page). `$spacers` in `_bootstrap-variables.scss` lists only the spacing sizes the templates use (each becomes inlined pt-/pb-/mt-/mb- classes): add a size there before using a new one. WILD colors are accents only; no scroll animations, to keep Lighthouse high. Sass is compiled with Dart Sass (set in `baseof.html`); Bootstrap's old-syntax deprecation warnings are silenced there on purpose.
 - **Page URLs:** `[permalinks] pages = "/:filename/"` makes `content/pages/about/` serve at `/about/`.
+
+## Website review and improvement rules
+
+- Treat this repository as the source of truth for site changes. Before editing, compare relevant live copy with local content and templates, and report any mismatch that could change the published offer.
+- Do not invent customer testimonials, case studies, results, credentials, guarantees, or business facts. Use only claims supported by project content or information I provide.
+- Do not change pricing or other date-sensitive claims unless the intended wording and figures are clear in the repository or I confirm them.
+- Preserve the existing Hugo architecture, visual style, accessibility, and responsive behavior. Follow the theme override guidance above; do not edit vendored theme files.
+- When improving conversion, make the offer and next step clear, keep forms concise, and explain what happens after submission. Do not remove useful contact options or privacy information.
+- Keep copy plain, specific, and natural. Avoid unsupported promises, generic marketing filler, and unexplained technical terms.
+- Before finishing, summarize the files changed, the user-facing changes, and any unresolved copy or factual decisions.
+- Build only when asked to verify or test. If asked, use the Hugo commands documented above and report the result.

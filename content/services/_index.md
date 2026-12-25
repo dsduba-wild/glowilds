@@ -7,10 +7,10 @@ cascade:
     target:
       kind: page
 date: 2026-10-21
-description: 'Websites, smart assistants, admin automation and monthly growth for contractors, shops, professionals and nonprofits in Parker, CO. Let’s build what’s next for your business.'
+description: 'Websites, smart assistants, automation, monthly growth and computer help for contractors, shops, professionals and nonprofits in Parker, CO. Let’s build what’s next for your business.'
 heroHeading: 'What We Do & Who We Help'
 aliases: ['/work/'] # the old Who We Help page, now a part of this one
-heroSubHeading: 'Everything a local business needs to be found online and run more efficiently.'
+heroSubHeading: 'All your business tech in one place, from the website to the computers in your office.'
 heroBackground: 'images/hero-services.svg'
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: 'Terms of Use'
-description: 'The terms that apply when you use glowilds.com, the website of GloWILD, a WILD LLC company.'
+description: 'The terms that apply when you use glowilds.com, a website operated by WILD LLC.'
 date: 2026-10-29
 lastmod: 2026-12-24 # shown as "Last updated": change it when the wording changes
 ---

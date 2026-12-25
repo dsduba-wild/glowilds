@@ -271,24 +271,6 @@ def hero_services():
     return hero_canvas(a, ((1750, 250, 380, G), (2150, 650, 420, U), (1950, 420, 300, B)))
 
 
-def hero_who():
-    """A neon main street under the mountains."""
-    a = f'<path d="M0 470 L130 330 L230 420 L360 250 L500 400 L610 300 L760 430 L850 380" stroke="{FAINT}" stroke-width="4"/>'
-    # house
-    a += f'<path d="M40 640 V520 L120 450 L200 520 V640" stroke="{G}"/><rect x="95" y="570" width="50" height="70" stroke="{G}" stroke-width="4"/>'
-    # shop with awning
-    a += f'<rect x="230" y="500" width="180" height="140" stroke="{P}"/><path d="M220 500 H420" stroke="{P}"/>' + "".join(
-        f'<path d="M{230 + i * 45} 500 v22 a22.5 22.5 0 0 0 45 0 v-22" stroke="{P}" stroke-width="4"/>' for i in range(4))
-    a += f'<rect x="255" y="560" width="70" height="50" stroke="{P}" stroke-width="4"/><path d="M355 640 V560 H390 V640" stroke="{P}" stroke-width="4"/>'
-    # office tower
-    a += f'<rect x="440" y="360" width="140" height="280" stroke="{B}"/>' + "".join(
-        f'<rect x="{462 + c * 36}" y="{390 + r * 50}" width="24" height="28" stroke="{B}" stroke-width="3"/>' for r in range(4) for c in range(3))
-    # community hall
-    a += f'<path d="M610 640 V510 L700 450 L790 510 V640" stroke="{U}"/><path d="M700 450 V400 M686 415 H714" stroke="{U}"/><path d="M675 640 V575 a25 25 0 0 1 50 0 V640" stroke="{U}" stroke-width="4"/>'
-    a += f'<path d="M10 650 H840" stroke="{FAINT}" stroke-width="4"/>'
-    return hero_canvas(a, ((1700, 600, 360, G), (2050, 300, 380, B), (2250, 620, 340, U)))
-
-
 def hero_how():
     """A path through four steps up to a flag."""
     a = f'<path d="M60 640 C220 640 200 520 330 500 S470 420 520 360 S640 250 760 230" stroke="{FAINT}" stroke-width="18"/>'
@@ -311,7 +293,7 @@ def hero_contact():
     return hero_canvas(a, ((1800, 300, 340, P), (2150, 560, 380, G), (1650, 600, 320, U)))
 
 
-HEROES = {"services": hero_services, "who-we-help": hero_who, "how-it-works": hero_how, "contact": hero_contact}
+HEROES = {"services": hero_services, "how-it-works": hero_how, "contact": hero_contact}
 
 # picture name -> (drawing, content file whose `align:` decides the side)
 SCENES = {f"process-{n}": (f, f"content/pages/process/content{n}.md") for n, f in ((1, step1), (2, step2), (3, step3), (4, step4))}

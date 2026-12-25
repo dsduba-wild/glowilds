@@ -20,10 +20,10 @@ Push to `main`. GitHub Actions (`.github/workflows/hugo.yml`) builds the site an
 | Sample check-up report | `content/sample-check-up.md` |
 | How We Handle Your Data | `content/your-data.md` |
 | Services page "one-time vs ongoing" | `content/services/_index.md` |
-| Services (4) | `content/services/*.md` |
+| Services (5) | `content/services/*.md` |
 | Who We Help (industries) | `content/work/*.md` |
 | How It Works (4 steps) | `content/pages/process/content1-4.md` |
-| About | `content/pages/about/content2.md` (Who We Are), `content3.md` (Let’s Talk) |
+| About | `content/pages/about/content2.md` (Who We Are), `content1.md` (Built Right the First Time), `content3.md` (Let’s Talk) |
 | FAQ (questions and answers) | `data/faq.yaml` |
 | Privacy Policy, Terms of Use | `content/privacy.md`, `content/terms.md` |
 | Phone, email, hours | `data/contact.yaml` |
@@ -34,5 +34,5 @@ Push to `main`. GitHub Actions (`.github/workflows/hugo.yml`) builds the site an
 ## Still to fill in
 - Social links in `data/social.json` (empty for now): each entry needs `name`, `link` and `image` (an SVG you add under `static/social/`)
 - Customer quotes in `data/testimonials.yaml` (real ones only; the homepage section is hidden until there's one)
-- Photos of real people for the service pages (they all use the same drawn banner now)
+- Photos of real people for the service pages (their banners are generated pictures now)
 - Swap the generated background images in `static/` for real photos whenever you have them

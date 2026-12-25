@@ -3,6 +3,7 @@ title: 'How We Handle Your Data'
 seoTitle: 'How We Handle Your Business Data'
 description: 'In plain English: what business data Glow Wild uses when we work for you, and what stays yours.'
 date: 2026-11-01
+lastmod: 2026-11-02 # shown as "Last updated": change it when the wording changes
 ---
 
 When we set up a website, an AI helper or an automation for you, we work with your business information: customer messages, bookings, receipts and account logins. Here's how we treat it.

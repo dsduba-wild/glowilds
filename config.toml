@@ -7,6 +7,10 @@ disableKinds = ["taxonomy", "term", "rss"]
 title = "Glow Wild"
 theme = "hugo-hero-theme"
 
+# A page's own lastmod wins over its git date, so a code-only edit does not move the "Last updated" date on the legal pages
+[frontmatter]
+  lastmod = ["lastmod", ":git", "date"]
+
 [module]
   [module.hugoVersion]
     extended = true

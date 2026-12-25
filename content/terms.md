@@ -2,6 +2,7 @@
 title: 'Terms of Use'
 description: 'The terms that apply when you use glowilds.com, the website of Glow Wild, a WILD LLC company.'
 date: 2026-10-29
+lastmod: 2026-10-29 # shown as "Last updated": change it when the wording changes
 ---
 
 These terms apply to your use of glowilds.com (the "site"), run by WILD LLC, doing business as Glow Wild, in Parker, Colorado ("we", "us"). By using the site, you agree to these terms. If you do not agree, please do not use the site.

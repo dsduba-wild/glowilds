@@ -32,7 +32,6 @@ Push to `main`. GitHub Actions (`.github/workflows/hugo.yml`) builds the site an
 | Logo | `static/images/logo.svg` (phones show it too) |
 
 ## Still to fill in
-- Google Business Profile link in `data/contact.yaml` (`googleProfile`): it goes into the business data Google reads
 - Social links in `data/social.json` (empty for now): each entry needs `name`, `link` and `image` (an SVG you add under `static/social/`)
 - Customer quotes in `data/testimonials.yaml` (real ones only; the homepage section is hidden until there's one)
 - Photos of real people for the service pages (they all use the same drawn banner now)

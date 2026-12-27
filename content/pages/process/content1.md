@@ -8,4 +8,4 @@ phoneBackground: 'images/process-1-phone.svg'
 align: right
 ---
 
-We start with a conversation and a look at how your business runs, online and day to day: your website, Google listing, social media, reviews, what chat assistants say about you, and where the hours go. You'll get a plain-English list of where you can save time, get more customers and work smarter. See a [sample check-up report](/sample-check-up/).
+First, a conversation. Then we look at what your customers see (your website, Google listing, social media, reviews and what chat assistants say about you) and at where your own hours go. You get a list of what to fix, most useful first. Here's a [sample report](/sample-check-up/).

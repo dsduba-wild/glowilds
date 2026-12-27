@@ -8,4 +8,4 @@ phoneBackground: 'images/process-2-phone.svg'
 align: left
 ---
 
-We build only what you need: a website and Google profile, a smart assistant, admin automation, or all of it. You see and approve everything before it goes live.
+You choose from the list. It might be a website and Google profile, a smart assistant, some admin automation, or all of it. You see everything before your customers do, and it goes live when you approve it.

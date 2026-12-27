@@ -13,29 +13,26 @@ heroBackground: 'services/development-management.webp'
 aliases: ['/services/reviews/']
 ---
 
-Setup is only the beginning. Growth comes from what happens every month after: a steady flow of new reviews, active social media, clear reporting and continuous improvement. We stay on as your growth partner and manage it for you, adjusting as customer behavior and technology evolve.
+A new website or Google profile is at its best the day it launches. Then the newest review gets older, the posts stop and nobody checks the numbers. This service is the monthly work that keeps that from happening.
 
-## Why it keeps paying off
+## What we do each month
 
-- **Reviews:** customers and Google trust recent reviews more than old ones, so new ones need to keep coming in.
-- **Social media:** an account that stopped posting months ago can look like a business that has closed. Regular posts show you're open and active.
-- **Reporting:** each month you see what brought in calls and bookings, so you spend time and money on what works.
-- **Improvements:** small fixes add up month after month, and new tools get added when they're worth it.
+1. **Ask for reviews.** After each job, your customer gets a request with a one-tap link to your Google review page.
+2. **Draft the replies.** We write them the way you'd say it, and you approve each one before it's posted.
+3. **Post for you.** Instagram, TikTok, Facebook and your Google profile stay active, with one consistent look.
+4. **Check the numbers.** Calls, direction requests, website clicks and bookings, in a simple report.
+5. **Pick the next step.** A fix, a new service or area to promote, or a new tool if it's worth it.
 
-## What we manage
+## Why every month?
 
-1. Automatic review requests after each job, with one-tap links to your Google review page
-2. Replies to reviews drafted in your voice that you approve before posting
-3. Monthly check-ins on calls, direction requests, website clicks and bookings
-4. Posting managed on Instagram, TikTok, Facebook and your Google profile, so your business and brand look consistent and professional everywhere
-5. A simple plan for the next step: new services, new areas or new tools
+Customers and Google give recent reviews more weight than old ones. An account that went quiet months ago can make an open business look closed. And the report only helps if someone acts on it: it shows what brought in calls and bookings, so you know where to put your time and money.
 
 ## Common questions
 
 ### Can I stop ongoing management?
 
-Yes, any time. Your website, accounts and reviews stay yours.
+Yes, whenever you want. Your website, accounts and reviews stay with you.
 
 ### Do I have to approve every review reply?
 
-Yes. Replies are drafted in your voice and wait for your approval before they're posted.
+Yes. No reply is posted until you've said OK.

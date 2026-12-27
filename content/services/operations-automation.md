@@ -13,17 +13,17 @@ heroBackground: 'services/operations-automation.webp'
 aliases: ['/services/ai-bookkeeping/']
 ---
 
-Most small business owners lose hours every week to admin, and their financial picture is spread across the register, the bank, Venmo and paper receipts. We automate the repetitive parts so you can focus on running your business.
+A receipt in the truck, a cash sale nobody wrote down, a reminder you meant to send. Each one takes a minute, and together they take hours every week. We set up automations that catch these small jobs as they happen.
 
-## What we automate
+## What it looks like in use
 
-1. Money tracking: take a photo of a receipt or text "sold $240 cash", and it's logged as income or expense
-2. A weekly cash-flow summary: what came in, what went out, what's left
-3. Scheduling, reminders and follow-up texts that send themselves
-4. Quotes and invoices created from job details, ready for you to approve
-5. Clean records for your bookkeeper or accountant at tax time
+- You photograph a receipt or text "sold $240 cash", and it's logged as income or expense
+- Once a week you get a cash-flow summary: money in, money out, what's left
+- Appointments are scheduled, and reminders and follow-up texts go out on time
+- Job details become a quote or an invoice, ready for you to check
+- At tax time, your bookkeeper or accountant gets clean records
 
-No new software to learn: you use the phone you already carry.
+It all works from the phone you already carry.
 
 ## Who does what
 
@@ -44,14 +44,12 @@ No new software to learn: you use the phone you already carry.
 - Your prices, discounts and refunds
 - Your taxes and your final books
 
-This is admin help, not accounting or tax advice. The summaries help you see where your money goes; your bookkeeper or accountant still keeps your books and handles your taxes.
-
 ## Common questions
 
 ### Will anything go to a customer without me seeing it?
 
-Quotes, invoices and new message templates wait for your OK. Only the reminders and follow-ups you've already approved send on their own.
+Only reminders and follow-ups whose wording you've already approved. Quotes, invoices and new messages wait for you.
 
 ### Do I still need a bookkeeper?
 
-Yes. This gives you clean records and a clear weekly picture; your bookkeeper or accountant still keeps your books and handles your taxes.
+Yes. This is admin help, not accounting or tax advice. It shows you where your money goes and keeps the records tidy; your bookkeeper or accountant still keeps your books and handles your taxes.

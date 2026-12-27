@@ -14,41 +14,36 @@ phoneBackground: 'images/work-local-shops-phone.svg'
 align: left
 ---
 
-Your shop stands out through community and personality, but the work doesn't stop at closing time: answering questions, posting online, tracking sales. We take that workload off your hands, so more neighbors walk through your door and you get your weekends back.
+"Are you open Sunday?" "Do you carry this?" "Is the class still on?" Shops and studios answer questions like these all day, often with a customer at the counter. We make the answers easy to find online, so you can look after the people in the room.
 
 <!--more-->
 
-## Get found: [Websites & Google Profiles]({{< relref "/services/digital-entity" >}})
+## Before they visit
 
-- A website that shows off your store, events and what makes you different
-- Google and Apple Maps listings with up-to-date hours, photos and products
+Your hours, photos and products are current on [Google and Apple Maps]({{< relref "/services/digital-entity" >}}), and your website shows the store, your events and what makes the place yours.
 
-## Answer first: [Smart Assistants]({{< relref "/services/ai-integration" >}})
+## When they have a question
 
-- A smart assistant that answers "Are you open Sunday?" and "Do you carry this?" day and night
+A [smart assistant]({{< relref "/services/ai-integration" >}}) replies using the information you gave it, even after you've locked up.
 
-## Less admin: [Admin Automation]({{< relref "/services/operations-automation" >}})
+## After you close
 
-- Cash and card sales logged by photo or text, with a weekly cash-flow picture
+Log cash and card sales [by photo or text]({{< relref "/services/operations-automation" >}}), and see the week's cash flow in one summary. Your register stays as it is.
 
-## Keep growing: [Reviews & Growth]({{< relref "/services/development-management" >}})
+## Between visits
 
-- Event and new-arrival posts that keep regulars coming back, plus a steady flow of fresh reviews
+[Posts about events and new arrivals]({{< relref "/services/development-management" >}}) give regulars a reason to come back, and review requests keep fresh reviews coming in.
 
 ## Common questions
 
 ### I already post on Facebook. What would change?
 
-We make your hours, photos and events match across Google, Apple Maps, social media and your website, and we can take regular posting off your hands if you want.
+Your posts can stay just as they are. We'd make your hours, photos and events match on Google, Apple Maps, social media and your website, and take over regular posting if you'd like a break from it.
 
 ### Can the assistant tell customers what's in stock?
 
-It answers only from the information you give it, and you decide what it may say. For things that change daily, like stock, it can take the question and pass it to you instead of guessing.
+Only if you've told it. Stock changes daily, so it can take the question and pass it to you.
 
 ### Do I need a new register or point-of-sale system?
 
-No. You log sales by photo or text from the phone you already carry. There's no new software to learn.
-
-## The goal
-
-More walk-ins from nearby searches, a clear view of where your money goes, and weekends that are yours again.
+No. The phone in your pocket is enough to log sales.

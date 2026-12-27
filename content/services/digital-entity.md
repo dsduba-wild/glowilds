@@ -13,29 +13,35 @@ heroBackground: 'services/digital-entity.webp'
 aliases: ['/services/websites/', '/services/local-search/', '/services/ai-visibility/']
 ---
 
-When someone nearby searches for what you do, they should find you, with the right phone number, hours and reviews, on Google, maps and chat assistants alike. We build that for you: a fast, custom website at the center, with your Google profile, listings and social accounts all telling the same story.
+Search for your own business on your phone. Is the number right? Are the hours? Does the website open quickly, and does it say what you do and where? That's what a new customer sees before they ever talk to you, and it's what we put in order.
 
-## What you get
+## Your website
 
-1. A fast, mobile-first website designed around your business, not a generic template, with your services, service area, photos and reviews
-2. The right structure: clear pages, headings and behind-the-scenes business data (schema) that search engines and chat assistants can read
-3. Search engine essentials: page titles, descriptions, speed, a sitemap and a secure connection
-4. Your Google Business Profile created or claimed, verified and filled in properly
-5. Matching name, address and phone across Apple Maps, Bing, Yelp and other directories
-6. Business accounts on Instagram, TikTok, Facebook and other platforms, created or cleaned up and connected to your website, with the same name, logo and look
-7. Periodic checks of how chat assistants such as ChatGPT describe your business, and fixes when they get it wrong
-8. Your own domain and accounts: you own everything
+- Designed around your business instead of a stock template, and built for phones first
+- Your services, service area, photos and reviews, each easy to find
+- Clear pages and headings, plus behind-the-scenes business data (schema) that search engines and chat assistants can read
+- Page titles, descriptions, a sitemap, a secure connection and fast loading, all included
+
+## Your Google profile
+
+We create or claim your Google Business Profile, get it verified and fill it in properly.
+
+## Everywhere else you're listed
+
+- The same name, address and phone on Apple Maps, Bing, Yelp and other directories
+- Business accounts on Instagram, TikTok, Facebook and other platforms, created or cleaned up, with one name, logo and look, and linked to your website
+- Periodic checks of what ChatGPT and other chat assistants say about you, with fixes when they get it wrong
 
 ## Already have a site?
 
-We can improve your current site instead of starting over: make it faster, fix the structure and mobile layout, and connect it to your listings.
+Then we may not need to start over. We can speed it up, repair the structure and phone layout, and connect it to your listings.
 
 ## Common questions
 
 ### Why does it matter that my details match everywhere?
 
-Google, maps and chat assistants piece your business together from every place it's listed. When your name, services, area and phone number match everywhere, they show and describe you correctly. When they don't, customers get a wrong number or never find you.
+Google, maps and chat assistants compare every place your business is listed. If an old listing has an old phone number, some customers will call it. Matching details help them show the right one.
 
 ### Who owns the website and accounts?
 
-You do. Your domain, website, Google profile and social accounts are set up in your name, not ours.
+You do. The domain, website, Google profile and social accounts are all registered in your name.

@@ -13,38 +13,38 @@ heroBackground: 'services/ai-integration.webp'
 aliases: ['/services/ai-front-desk/', '/services/ai-tools/']
 ---
 
-If a task is repetitive, time-consuming or easy to miss, a smart assistant can often take it on. We build these tools around how your business runs: proven assistants for common tasks, or a custom solution for the work that's unique to you.
+You're with a customer and the phone rings. Usually that call goes to voicemail. With a smart assistant, the caller gets a text within seconds, an answer to a simple question and, if they want one, a time on your calendar.
+
+Answering customers is the most common job for an assistant. It can also write, look things up and take on work that's particular to your business.
 
 ## Talk to customers
 
-- Answer questions on your website chat, texts and missed calls, day and night
-- Text back missed calls within seconds and book appointments into your calendar
-- Collect job details and photos so you can quote faster
+- Reply on website chat, by text and after missed calls, including at night
+- Book appointments straight into your calendar
+- Ask for the job details and photos you need for a quote
 
 ## Write and create
 
-- Emails and review replies drafted in your voice, ready for you to send
-- Job photos turned into social posts, listings and before-and-after stories
+- First drafts of emails and review replies that sound like you; you press send
+- Social posts, listings and before-and-after stories made from your job photos
 - Flyers, newsletters, product descriptions and menu updates
 
 ## Know your business
 
-- A private assistant that knows your prices, policies and past jobs, so your team gets answers without calling you
-- Ask about your sales, bookings or reviews in plain words and get a straight answer
-- Short summaries of calls, meetings and customer feedback
+- Your team asks it about prices, policies or past jobs instead of calling you
+- You ask it about sales, bookings or reviews and get a straight answer
+- Calls, meetings and customer feedback come back as short summaries
 
 ## Built for your idea
 
-Have an idea of your own? A price calculator for your website, a training assistant for new hires, or a tool that sorts your inbox or checks a job against your checklist. Tell us about it, and Sergei will review it with you and outline how to build it.
-
-You decide what the assistant is allowed to say and do, and you can step in any time.
+Some ideas don't fit a list: a price calculator for your website, a trainer for new hires, a tool that sorts your inbox or checks a job against your checklist. Describe yours, and Sergei will review it with you and outline how to build it.
 
 ## Common questions
 
 ### What if the assistant doesn't know the answer?
 
-It's set up to take a message and pass it to you instead of guessing.
+It takes a message and passes it to you. It's set up not to guess.
 
 ### Can I control what it says to customers?
 
-Yes. You decide what it may say and do, and you can step in at any time.
+Yes. You set the limits on what it may say and do, and you can take over a conversation whenever you like.

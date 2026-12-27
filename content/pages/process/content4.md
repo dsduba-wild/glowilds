@@ -8,4 +8,4 @@ phoneBackground: 'images/process-4-phone.svg'
 align: left
 ---
 
-We monitor results, refine what's working and add new tools as technology evolves, so your business keeps growing.
+Once it's in use, the results show what to do next. We keep what works, adjust what doesn't, and suggest a new tool when it would help.

@@ -5,7 +5,7 @@ description: 'An example of the business check-up report included in every GloWI
 date: 2026-11-01
 ---
 
-**This is an example.** "Maple Street Bakery" is made up. Your check-up looks at your own business the same way and comes back in the same plain format.
+**This is an example.** "Maple Street Bakery" is made up. The problems are the kind a check-up looks for, and your own report would be laid out like this one.
 
 ## What we checked
 
@@ -37,4 +37,4 @@ date: 2026-11-01
 
 ## What happens next
 
-This report is part of every project except single repairs. Sergei goes through it with you on a call, answers your questions and explains which fixes you can do yourself and which ones we can do for you.
+Sergei goes through the report with you on a call. Some fixes you can do yourself, and he'll tell you which; we can do the others for you. A check-up like this is part of every project except single repairs.

@@ -10,16 +10,16 @@ buttonLink: 'contact/'
 
 ### Is the check-up a separate charge?
 
-No. It's included in every project except single repairs, and the list of findings is yours to keep.
+No. It's part of every project except single repairs. You keep the list of findings.
 
 ### Who will I work with?
 
-Sergei Dubovik, the founder, from the first call. He does the research, explains things in plain English and stays on after launch to keep things working.
+Sergei Dubovik, the founder. He takes the first call, does the research and is still there after launch.
 
 ### Do I have to do everything at once?
 
-No. You can start with one fix from the check-up and add more later. You can also start with a setup, add ongoing management later, or stop it any time.
+No. Fix one thing from the check-up and see how it goes. The rest of the list can wait, and monthly management is optional.
 
 ### Who owns what you build?
 
-You do. Your website, accounts and data are set up in your name, not ours.
+You do. It's all set up in your name.

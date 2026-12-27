@@ -14,43 +14,37 @@ phoneBackground: 'images/work-professional-care-phone.svg'
 align: right
 ---
 
-People choose a lawyer, counselor or care provider on trust, and they check you online before they ever call. Meanwhile your team loses hours to intake calls, scheduling and reminders. We make you easy to trust and take the front-office load off, so your day goes to clients instead of the phone.
+Choosing a lawyer, counselor or care provider is personal. People read about you before they call, and they expect care with what they tell you. We help you make a good first impression and set clear limits on what any automated tool may do.
 
 <!--more-->
 
-## Get found: [Websites & Google Profiles]({{< relref "/services/digital-entity" >}})
+## What the assistant will and won't do
 
-- A clear, professional website: your practice areas or services, your team and how to get started
-- Accurate profiles on Google and the directories your clients use, so chat assistants describe you correctly
+| It can | It never will |
+|---|---|
+| Answer general questions: hours, location, services, insurance or fee basics | Give legal, medical or counseling advice |
+| Book consultations | Ask for intake details you haven't chosen |
 
-## Answer first: [Smart Assistants]({{< relref "/services/ai-integration" >}})
+You can read more about our [smart assistants]({{< relref "/services/ai-integration" >}}) and [how we handle your data](/your-data/).
 
-- A smart assistant that answers general questions (hours, location, services, insurance or fee basics) and books consultations
-- Set up to collect only the intake details you choose, and never to give legal, medical or counseling advice
+## What clients see first
 
-## Less admin: [Admin Automation]({{< relref "/services/operations-automation" >}})
+A [clear, professional website]({{< relref "/services/digital-entity" >}}) with your practice areas or services, your team and how to get started. Your profiles on Google and the directories your clients use say the same, which helps chat assistants describe you correctly.
 
-- Appointment reminders and follow-ups that cut no-shows
-- Intake forms and paperwork that land organized, ready for your team
+## What your front office gets back
 
-## Keep growing: [Reviews & Growth]({{< relref "/services/development-management" >}})
-
-- Review requests and reputation monitoring, within your profession's rules on testimonials
+[Appointment reminders and follow-ups]({{< relref "/services/operations-automation" >}}) go out without anyone dialing, and cut no-shows. Intake forms and paperwork arrive organized.
 
 ## Common questions
 
 ### Will the assistant give advice to my clients?
 
-No. It answers general questions such as hours, location, services and how to get started, and books consultations. It never gives legal, medical or counseling advice.
+No. When someone needs advice, they need you. It sticks to general questions and booking.
 
 ### What client information does it collect?
 
-Only the intake details you choose. Your data stays yours, and we use it only for your work. See [Your Data](/your-data/).
+Only the intake details you pick. The data belongs to you, and we use it only for your work.
 
 ### Can you help with reviews in a regulated profession?
 
-Yes, within your profession's rules on testimonials. You decide whether and how clients are asked for reviews.
-
-## The goal
-
-More of the right clients booking with you, fewer no-shows, and a front office that doesn't follow you home.
+Yes, within your profession's rules on testimonials. You decide whether and how clients are asked. [Reviews & Growth]({{< relref "/services/development-management" >}}) covers review requests and keeping an eye on your reputation online.

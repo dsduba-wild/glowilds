@@ -1,7 +1,7 @@
-{{/* One full-width section (About and How It Works steps, Who We Help industries). Takes: p (the page), i (its index, for the WILD color), body, button, link */}}
+{{/* One full-width section (About and How It Works steps, Who We Help industries). Takes: p (the page), i (its index, for the WILD color), body, button, link, light (optional: white background with dark text; only for strips without a picture) */}}
 {{ $p := .p }}
 {{ $phone := $p.Params.phoneBackground }}
-<div class="strip bg-cover bg-position-top bg-overlay wild-{{ mod .i 4 }} align-{{ $p.Params.align | default "left" }}"{{ with $p.Params.background }} style="background-image: url('{{ . | relURL }}');{{ with $phone }} --bg-phone: url('{{ . | relURL }}');{{ end }}"{{ end }}>
+<div class="strip {{ if .light }}strip-white strip-light{{ else }}bg-cover bg-position-top bg-overlay{{ end }} wild-{{ mod .i 4 }} align-{{ $p.Params.align | default "left" }}"{{ with $p.Params.background }} style="background-image: url('{{ . | relURL }}');{{ with $phone }} --bg-phone: url('{{ . | relURL }}');{{ end }}"{{ end }}>
   {{/* Tall padding only where a background picture needs the room; text-only strips sit closer together */}}
   <div class="container {{ if $p.Params.background }}pt-17 pb-17{{ else }}pt-6 pb-6{{ end }}">
     <div class="row">

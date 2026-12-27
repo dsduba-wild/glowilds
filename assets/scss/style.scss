@@ -231,6 +231,15 @@ h1, h2, h3, h4 { font-family: $font-family-base; font-weight: 500; letter-spacin
   &.active > a, &.active > a:hover { background: none; color: $primary; text-decoration: underline; text-underline-offset: 6px; text-decoration-thickness: 2px; }
 }
 
+// White sections (About): dark text, headings in the deeper WILD colors so they read on white
+.strip-light {
+  h2 { font-size: clamp(2rem, 4.5vw, 3.5rem); letter-spacing: -0.035em; }
+  p, li { color: $ink; }
+}
+@each $i, $c in (0: $wild-green-deep, 1: $wild-pink-deep, 2: $wild-blue-deep, 3: $wild-purple-deep) {
+  .strip-light.wild-#{$i} h2 { color: $c !important; }
+}
+
 // Dark sections: big white headline
 .strip h2.display { color: #fff; }
 

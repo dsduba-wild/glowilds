@@ -1,0 +1,20 @@
+{{/* The four How It Works steps in brief, from the same files as /process/ (the fifth file there is its FAQ). On the homepage and About. Takes: true to link to the full page */}}
+{{ $link := . }}
+{{ with site.GetPage "/pages/process" }}
+<div id="how-it-works" class="steps-band">
+  <div class="container section">
+    <p class="kicker">How it works</p>
+    <h2 class="display">From check-up <span class="display-accent">to growth.</span></h2>
+    <div class="steps">
+      {{ range first 4 (sort (.Resources.ByType "page") ".Weight") }}
+      <div class="step">
+        <span class="service-row-num">0{{ .Weight }}</span>
+        <h3>{{ replaceRE `^\d+\.\s*` "" .Title }}</h3>
+        <p>{{ .RawSummary }}</p>
+      </div>
+      {{ end }}
+    </div>
+    {{ if $link }}<a class="link-arrow" href="{{ .RelPermalink }}">See how it works →</a>{{ end }}
+  </div>
+</div>
+{{ end }}

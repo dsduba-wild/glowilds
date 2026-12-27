@@ -36,11 +36,6 @@ theme = "hugo-hero-theme"
   weight = 1
 
 [[menu.main]]
-  name = "How It Works"
-  url = "/process/"
-  weight = 3
-
-[[menu.main]]
   name = "About"
   url = "/about/"
   weight = 4

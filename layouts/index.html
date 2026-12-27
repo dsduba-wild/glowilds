@@ -46,25 +46,7 @@
 </div>
 {{ end }}
 
-{{/* The four How It Works steps in brief, from the same files as /process/ (the fifth file there is its FAQ) */}}
-{{ with site.GetPage "/pages/process" }}
-<div class="steps-band">
-  <div class="container section">
-    <p class="kicker">How it works</p>
-    <h2 class="display">From check-up <span class="display-accent">to growth.</span></h2>
-    <div class="steps">
-      {{ range first 4 (sort (.Resources.ByType "page") ".Weight") }}
-      <div class="step">
-        <span class="service-row-num">0{{ .Weight }}</span>
-        <h3>{{ replaceRE `^\d+\.\s*` "" .Title }}</h3>
-        <p>{{ .RawSummary }}</p>
-      </div>
-      {{ end }}
-    </div>
-    <a class="link-arrow" href="{{ .RelPermalink }}">See how it works →</a>
-  </div>
-</div>
-{{ end }}
+{{ partial "steps.html" true }}
 
 {{ with hugo.Data.testimonials }}
 <div class="container pb-8 pb-md-14">

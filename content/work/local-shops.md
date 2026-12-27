@@ -34,6 +34,10 @@ Log cash and card sales [by photo or text]({{< relref "/services/operations-auto
 
 [Posts about events and new arrivals]({{< relref "/services/development-management" >}}) give regulars a reason to come back, and review requests keep fresh reviews coming in.
 
+## Behind the counter
+
+We also look after the equipment: [computer repair, Wi-Fi and security camera setup]({{< relref "/services/computers-systems" >}}) for shops in and around Parker.
+
 ## Common questions
 
 ### I already post on Facebook. What would change?

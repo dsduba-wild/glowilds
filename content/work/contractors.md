@@ -29,6 +29,8 @@ You're on a roof, the phone rings, and you can't pick up. The caller may simply 
 
 You don't need all five. Pick the step where you lose the most work and start there.
 
+Office computer, printer or Wi-Fi giving you trouble? We do [computer repair and setup]({{< relref "/services/computers-systems" >}}) too.
+
 ## Common questions
 
 ### Do I need a new website to start?

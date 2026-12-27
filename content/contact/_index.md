@@ -1,6 +1,6 @@
 ---
 title: 'Contact'
-seoTitle: 'Contact Us: Websites & Smart Tools in Parker, CO'
+seoTitle: 'Contact Us: Web Design & Tech Help, Parker, CO'
 description: 'Tell GloWILD in Parker, CO about your business. Sergei calls you back personally to talk through what you need.'
 date: 2026-10-21
 heroHeading: 'Let’s Build What’s Next'

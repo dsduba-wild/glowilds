@@ -36,6 +36,10 @@ Someone wants to know when the pantry opens. Someone else has a carload of donat
 - Simple numbers on reach, sign-ups and donations
 - [Event and campaign posts, reviews and member stories]({{< relref "/services/development-management" >}}) that show the community what you do
 
+## For the office
+
+When a computer, printer or the Wi-Fi acts up, we [fix that too]({{< relref "/services/computers-systems" >}}).
+
 ## Common questions
 
 ### We run mostly on volunteers. Who keeps it running?

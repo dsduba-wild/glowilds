@@ -17,6 +17,7 @@
       <div class="content">
         {{ .Content }}
       </div>
+      {{ if .Params.cta }}{{ partial "cta.html" "mt-4" }}{{ end }}
     </div>
   </div>
 </div>

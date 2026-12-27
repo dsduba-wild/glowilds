@@ -64,7 +64,7 @@
     background-image: var(--bg-phone) !important;
     background-size: 100% auto;
     background-position: left top;
-    > .container { padding-top: calc(50vw + 24px) !important; }
+    > .container { padding-top: calc(50vw + 24px) !important; padding-bottom: 48px !important; }
   }
 }
 // Contact form, testimonials, hours table

@@ -32,7 +32,7 @@
       <div class="service-row wild-{{ mod (sub .Weight 1) 4 }}">
         <span class="service-row-num">0{{ add $i 1 }}</span>
         <div class="service-row-title">{{ with .Params.pillar }}<p class="service-pillar">{{ . }}</p>{{ end }}<h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3></div>
-        <div class="service-row-text"><p>{{ .Params.heroSubHeading }}</p></div>
+        <div class="service-row-text"><p>{{ partial "wifi.html" (.Params.heroSubHeading | htmlEscape) }}</p></div>
       </div>
       {{ end }}
     </div>

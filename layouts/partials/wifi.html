@@ -1,0 +1,2 @@
+{{- /* Keeps "Wi-Fi" on one line. Takes HTML (escape plain text first) */ -}}
+{{- return (replace . "Wi-Fi" `<span class="nowrap">Wi-Fi</span>` | safeHTML) -}}

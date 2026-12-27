@@ -6,7 +6,7 @@ draft: false
 weight: 3
 description: 'Websites, Google profiles, smart intake and appointment reminders for law firms, clinics, counselors and care providers in Parker, CO. More time for clients.'
 linkTitle: 'Professional & Care' # short name for the footer
-heroHeading: 'Professional & Care Services'
+heroHeading: 'Websites & Smart Tools for Clinics & Firms in Parker, CO'
 heroSubHeading: 'Law firms, counseling and therapy, health and wellness clinics, home and senior care, accountants and more.'
 heroBackground: 'work/professional-care.webp'
 background: 'images/work-professional-care.svg'

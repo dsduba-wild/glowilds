@@ -1,13 +1,13 @@
 ---
 title: 'Websites & Google Profiles'
-seoTitle: 'Websites & Google Business Profiles, Parker, CO'
+seoTitle: 'Web Design & Google Business Profiles, Parker, CO'
 date: 2026-10-26
 featured: true
 pillar: 'Visibility' # its step in the homepage's "One Connected System"
 draft: false
 weight: 1
-description: 'Custom websites, Google Business Profiles, directory listings and social accounts for Parker, CO businesses, built as one clear presence that you own.'
-heroHeading: 'Websites & Google Business Profiles in Parker, CO'
+description: 'Small business web design, Google Business Profile setup and local SEO in Parker, CO. Custom websites and matching listings, all in your name.'
+heroHeading: 'Web Design & Google Business Profiles in Parker, CO'
 heroSubHeading: 'Be easy to find: a fast website, a complete Google profile and the same details everywhere people look.'
 heroBackground: 'services/digital-entity.webp'
 aliases: ['/services/websites/', '/services/local-search/', '/services/ai-visibility/']
@@ -15,18 +15,20 @@ aliases: ['/services/websites/', '/services/local-search/', '/services/ai-visibi
 
 Search for your own business on your phone. Is the number right? Are the hours? Does the website open quickly, and does it say what you do and where? That's what a new customer sees before they ever talk to you, and it's what we put in order.
 
-## Your website
+## Small business web design
 
 - Designed around your business instead of a stock template, and built for phones first
 - Your services, service area, photos and reviews, each easy to find
 - Clear pages and headings, plus behind-the-scenes business data (schema) that search engines and chat assistants can read
 - Page titles, descriptions, a sitemap, a secure connection and fast loading, all included
 
-## Your Google profile
+## Google Business Profile setup
 
 We create or claim your Google Business Profile, get it verified and fill it in properly.
 
-## Everywhere else you're listed
+## Local SEO and directory listings
+
+Local SEO is the work that helps you show up when someone nearby searches for what you do. Besides your website and Google profile, it covers every other place you're listed:
 
 - The same name, address and phone on Apple Maps, Bing, Yelp and other directories
 - Business accounts on Instagram, TikTok, Facebook and other platforms, created or cleaned up, with one name, logo and look, and linked to your website

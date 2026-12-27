@@ -1,13 +1,13 @@
 ---
 title: 'Computers & Systems'
-seoTitle: 'Computer, Wi-Fi & Camera Setup and Repair, Parker, CO'
+seoTitle: 'Computer Repair, Wi-Fi & Camera Setup, Parker, CO'
 date: 2026-12-24
 featured: true
 pillar: 'Support' # its step in the homepage's "One Connected System"
 draft: false
 weight: 5
-description: 'Computers, Wi-Fi, printers and security cameras set up and fixed for local businesses in Parker, CO, by the same person who builds your website.'
-heroHeading: 'Computer, Wi-Fi & Camera Help in Parker, CO'
+description: 'Computer and laptop repair, Wi-Fi setup, printer help and security camera setup for small businesses in Parker, CO. One local person who comes to you.'
+heroHeading: 'Computer Repair, Wi-Fi & Camera Setup in Parker, CO'
 heroSubHeading: 'Hands-on help with the equipment your business runs on: computers, Wi-Fi, printers and security cameras.'
 heroBackground: 'services/operations-automation.webp'
 ---
@@ -16,8 +16,8 @@ The office computer won't start. The Wi-Fi drops in the back room. The printer w
 
 ## What we work on
 
-- **Computers and laptops:** new ones set up, problems found and fixed on the ones you have
-- **Wi-Fi:** new setups, weak spots and dropped connections
+- **Computer and laptop repair:** new ones set up, problems found and fixed on the ones you have
+- **Business Wi-Fi:** new setups, weak spots and dropped connections
 - **Printers:** setup, connecting them to your computers, and getting them to respond again
 - **Security cameras:** setup, and getting them working on your network
 

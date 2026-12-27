@@ -1,13 +1,13 @@
 ---
 title: 'What We Do'
-seoTitle: 'What We Do & Who We Help, Parker, CO'
+seoTitle: 'Small Business Web Design & Tech Help, Parker, CO'
 # The single pages share layouts/_default/section-single.html; this list page keeps its own layout
 cascade:
   - layout: section-single
     target:
       kind: page
 date: 2026-10-21
-description: 'Websites, smart assistants, automation, monthly growth and computer help for contractors, shops, professionals and nonprofits in Parker, CO.'
+description: 'Web design, local SEO, smart assistants, automation and computer repair for contractors, shops, professionals and nonprofits in Parker, CO.'
 heroHeading: 'What We Do & Who We Help'
 aliases: ['/work/'] # the old Who We Help page, now a part of this one
 heroSubHeading: 'All your business tech in one place, from the website to the computers in your office.'

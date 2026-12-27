@@ -6,7 +6,7 @@ draft: false
 weight: 4
 description: 'Websites, smart answers, volunteer sign-ups and event reminders for nonprofits, chambers and community groups in Parker, CO. More time for the mission.'
 linkTitle: 'Nonprofits' # short name for the footer
-heroHeading: 'Nonprofits & Community Organizations'
+heroHeading: 'Websites & Smart Tools for Nonprofits in Parker, CO'
 heroSubHeading: 'Chambers of commerce, food banks, charities, community centers, faith groups and associations.'
 heroBackground: 'work/nonprofits.webp'
 background: 'images/work-nonprofits.svg'

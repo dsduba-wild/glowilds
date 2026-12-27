@@ -6,7 +6,7 @@ draft: false
 weight: 2
 description: 'Websites, Google and Apple Maps listings, smart answers and simple sales tracking for shops, salons and studios in Parker, CO, so more neighbors walk in.'
 linkTitle: 'Local Shops' # short name for the footer
-heroHeading: 'Local Shops & Studios'
+heroHeading: 'Websites & Smart Tools for Local Shops in Parker, CO'
 heroSubHeading: 'Retail shops, salons, hobby stores, studios and neighborhood favorites.'
 heroBackground: 'work/local-shops.webp'
 background: 'images/work-local-shops.svg'

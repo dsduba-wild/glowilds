@@ -181,6 +181,40 @@ h1, h2, h3, h4 { font-family: $font-family-base; font-weight: 500; letter-spacin
 .service-pillar { text-transform: uppercase; letter-spacing: .12em; font-size: .72rem !important; font-weight: 600; margin-bottom: 0; }
 .link-arrow { color: $ink; text-decoration: none; border-bottom: 1px solid $ink; padding-bottom: 2px; &:hover { color: $primary; border-color: $primary; text-decoration: none; } }
 
+// Homepage solar system: every orbit takes the same 90s, so the planets keep their spacing and the labels never collide.
+// The negative delay sets each planet's starting angle (144deg apart), which also holds while paused.
+// shortcut: orbit sizes fit five featured services, change the 54% and 10% when adding a sixth
+.solar {
+  max-width: 760px; margin: 0 auto 56px; padding: 12px 12px 20px; border-radius: 4px; overflow: hidden; color: #fff;
+  background: radial-gradient(circle at 50% 46%, rgba($wild-blue, .22), transparent 60%), $night;
+  ul { list-style: none; margin: 0; padding: 0; }
+  li {
+    position: absolute; inset: calc((54% - var(--i) * 10%) / 2); margin: 0;
+    border: 1px solid rgba(255, 255, 255, .18); border-radius: 50%; pointer-events: none;
+  }
+  li, a { animation: solar-orbit 90s linear infinite; animation-delay: calc(var(--i) * -36s); }
+  // 44px to tap; turns backwards so the label stays upright
+  a {
+    position: absolute; left: 50%; top: 0; width: 44px; height: 44px; translate: -50% -50%; pointer-events: auto;
+    animation-direction: reverse; color: #fff; border-radius: 50%;
+    &::before { content: ""; position: absolute; inset: 12px; border-radius: 50%; background: radial-gradient(circle at 35% 30%, #fff, var(--planet) 45%); box-shadow: 0 0 16px var(--planet); }
+    &:focus-visible { outline: 2px solid #fff; }
+  }
+  li:nth-child(even) a::before { inset: 8px; }
+  @each $i, $c in (0: $wild-green, 1: $wild-pink, 2: $wild-blue, 3: $wild-purple) { .wild-#{$i} { --planet: #{$c}; } }
+  &:has(:checked), .solar-map:hover, .solar-map:focus-within { li, a { animation-play-state: paused; } }
+  @media (prefers-reduced-motion: reduce) { li, a { animation-play-state: paused; } .solar-pause { display: none; } }
+}
+.solar-map { position: relative; aspect-ratio: 1; }
+.solar-sun {
+  position: absolute; inset: 41%; margin: 0; display: grid; place-items: center; border-radius: 50%; color: $ink;
+  font-size: clamp(.7rem, 2vw, 1rem); font-weight: 600; line-height: 1.1;
+  background: radial-gradient(circle at 40% 35%, #fff6c9, #ffd54a 60%, #ffb020); box-shadow: 0 0 48px rgba(#ffc940, .6);
+}
+.solar-label { position: absolute; left: 50%; top: 36px; translate: -50% 0; font-size: .75rem; font-weight: 500; line-height: 1.2; white-space: nowrap; @include media-breakpoint-up(md) { font-size: .95rem; } }
+.solar-pause { position: relative; margin-top: 12px; display: inline-flex; align-items: center; gap: 8px; min-height: 44px; cursor: pointer; font-size: .9rem; }
+@keyframes solar-orbit { to { rotate: 360deg; } }
+
 // Homepage services: one numbered row each, hairline between; title in its WILD color
 .service-row {
   display: grid; grid-template-columns: 40px 1fr; gap: 6px 16px; padding: 32px 0; border-top: 1px solid $line; text-align: left;

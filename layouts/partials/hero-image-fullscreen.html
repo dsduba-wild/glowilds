@@ -1,4 +1,6 @@
 <div class="hero-image hero-image-fullscreen" style="background-image: url('{{ .background | relURL }}');">
+  {{/* Electron cloud animation, drawn by assets/js/scripts.js; decorative only */}}
+  <canvas class="hero-cloud" aria-hidden="true"></canvas>
   <div class="container ">
     <div class="hero-text">
       {{ with .content.Params.heroKicker }}<p class="kicker">{{ . }}</p>{{ end }}

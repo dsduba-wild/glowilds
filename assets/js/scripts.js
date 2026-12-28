@@ -92,7 +92,7 @@ if (contactForm && window.fetch) {
         var cs = Math.cos(spin), sn = Math.sin(spin), ct = Math.cos(0.35), st = Math.sin(0.35)
         var a = p[0] * cs + p[2] * sn, c = -p[0] * sn + p[2] * cs, b = p[1] * ct - c * st, z = p[1] * st + c * ct
         var k = 1 / (1 + z * 0.35), al = Math.sin(Math.PI * age) * (0.55 + 0.45 * k)
-        x.fillStyle = pink ? 'rgba(255,26,168,' + al + ')' : 'rgba(184,245,208,' + al + ')'
+        x.fillStyle = pink ? 'rgba(78,131,254,' + al + ')' : 'rgba(184,245,208,' + al + ')'
         x.beginPath(); x.arc(cx + a * R * k, cy - b * R * k, (pink ? 3.4 : 2.6) * k, 0, 7); x.fill()
     }
     function nucleus() {

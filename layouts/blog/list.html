@@ -1,0 +1,18 @@
+{{/* /blog/ (every section with its posts) and each section's own page */}}
+{{ define "main" }}
+<div class="intro intro-small">
+  <div class="container">
+    <h1>{{ .Title }}</h1>
+    <p>{{ .Description }}</p>
+  </div>
+</div>
+<div class="container pb-6">
+  {{ range .Sections }}
+  <h2 class="mt-6"><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
+  {{ partial "blog-rows.html" (dict "pages" .RegularPages "tag" "h3") }}
+  {{ else }}
+  {{ partial "blog-rows.html" (dict "pages" .RegularPages "tag" "h2") }}
+  <p class="mt-4"><a href="{{ "blog/" | relURL }}">All posts</a></p>
+  {{ end }}
+</div>
+{{ end }}

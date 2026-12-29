@@ -221,7 +221,7 @@ h1, h2, h3, h4 { font-family: $font-family-base; font-weight: 500; letter-spacin
   display: grid; grid-template-columns: 40px 1fr; gap: 6px 16px; padding: 32px 0; border-top: 1px solid $line; text-align: left;
   &:last-child { border-bottom: 1px solid $line; }
   @include media-breakpoint-up(md) { grid-template-columns: 64px 5fr 6fr; gap: 24px; padding: 40px 0; }
-  h3 { font-size: clamp(1.6rem, 3.2vw, 2.4rem); margin: 4px 0 0; a { color: inherit; text-decoration: none; &:hover { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 6px; } } }
+  h2, h3 { font-size: clamp(1.6rem, 3.2vw, 2.4rem); margin: 4px 0 0; a { color: inherit; text-decoration: none; &:hover { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 6px; } } }
   .service-row-text { grid-column: 2; @include media-breakpoint-up(md) { grid-column: 3; } p { color: $muted; margin-bottom: 10px; } }
 }
 .service-row-num { font-size: .8rem; color: $muted; padding-top: 6px; font-variant-numeric: tabular-nums; }
@@ -318,3 +318,21 @@ h1, h2, h3, h4 { font-family: $font-family-base; font-weight: 500; letter-spacin
 // Homepage hero: electron cloud animation (assets/js/scripts.js) over the photo, behind the text
 .hero-cloud { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 0; }
 .hero-image-fullscreen .container { position: relative; z-index: 1; }
+
+// Blog posts: the fact list ("Made by" / "IBM"), sample messages, and the ThinkPad 701 keyboard drawing
+.content {
+  dl { display: grid; grid-template-columns: auto 1fr; margin: 0 0 28px; border-bottom: 1px solid $line; }
+  dt, dd { margin: 0; padding: 10px 0; border-top: 1px solid $line; }
+  dt { padding-right: 32px; font-weight: 400; color: $muted; }
+  dd { font-weight: 700; }
+  blockquote { margin: 0 0 20px; padding: 16px 20px; border-left: 4px solid $primary; background: #fff; p { margin: 0; color: $ink; } }
+  pre { padding: 14px 18px; border: 1px solid $line; border-radius: 4px; background: #fff; }
+}
+.butterfly {
+  margin: 24px 0; padding: 20px; border-radius: 4px; background: $primary; color: #fff;
+  svg { display: block; width: 100%; height: auto; }
+  .case { fill: #2b2827; } .tray { fill: #121111; } .key { fill: #2f2c2b; } .cap { fill: #474341; } .key.enter + .cap { fill: #3d6a92; } .point { fill: #e63a28; }
+  label { display: block; margin-top: 14px; font-weight: 700; }
+  input { display: block; width: 100%; height: 44px; accent-color: #fff; }
+}
+.butterfly-ends { display: flex; justify-content: space-between; font-size: .95rem; }

@@ -30,7 +30,7 @@ Every new client starts with a conversation{{ with $c.owner }}: {{ . }} calls yo
 
 ## More
 
-{{ range slice "/pages/process" "/pages/about" "/sample-check-up" "/faq" "/contact" "/your-data" "/privacy" "/terms" -}}
+{{ range slice "/pages/process" "/pages/about" "/sample-check-up" "/faq" "/blog" "/contact" "/your-data" "/privacy" "/terms" -}}
 {{ with site.GetPage . -}}
 - [{{ .Title }}]({{ .Permalink }}){{ with .Description | default .Params.heroSubHeading }}: {{ . }}{{ end }}
 {{ end -}}

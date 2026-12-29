@@ -1,0 +1,26 @@
+{{ define "main" }}
+<div class="intro intro-small">
+  <div class="container">
+    <h1>{{ .Title }}</h1>
+    <p>{{ .ReadingTime }} min read</p>
+  </div>
+</div>
+<div class="container pb-6">
+  <div class="row">
+    <div class="col-12 col-md-9">
+      <div class="content">
+        {{ .Content }}
+      </div>
+      {{ if .Params.cta }}
+      {{ partial "cta.html" "mt-4" }}
+      {{ end }}
+      <div class="page-more">
+        {{ if not .Params.cta }}
+        <p>Need a hand with a computer at your business? Sergei sets up and fixes computers, Wi-Fi and printers in and around Parker, CO. <a href="{{ "services/computers-systems/" | relURL }}">See Computers &amp; Systems</a>.</p>
+        {{ end }}
+        <p>More posts: <a href="{{ .CurrentSection.RelPermalink }}">{{ .CurrentSection.Title }}</a> or <a href="{{ "blog/" | relURL }}">the whole blog</a>.</p>
+      </div>
+    </div>
+  </div>
+</div>
+{{ end }}

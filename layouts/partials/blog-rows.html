@@ -1,0 +1,11 @@
+{{/* Blog posts as the homepage's numbered rows. Takes: pages, tag (heading level) */}}
+<div>
+  {{ $tag := .tag }}
+  {{ range $i, $p := .pages }}
+  <div class="service-row">
+    <span class="service-row-num">{{ printf "%02d" (add $i 1) }}</span>
+    <div class="service-row-title">{{ printf "<%s>" $tag | safeHTML }}<a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ printf "</%s>" $tag | safeHTML }}</div>
+    <div class="service-row-text"><p>{{ .Description }}</p></div>
+  </div>
+  {{ end }}
+</div>

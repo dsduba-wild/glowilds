@@ -5,7 +5,7 @@
 {{ $jpg := printf "%s.jpg" (strings.TrimSuffix (path.Ext $img) $img) }}{{ if fileExists (path.Join "static" $jpg) }}{{ $img = $jpg }}{{ end }}
 <meta name="description" content="{{ $desc }}">
 <meta property="og:title" content="{{ .Params.seoTitle | default .Title }} - {{ .Site.Title }}">
-<meta property="og:type" content="website">
+<meta property="og:type" content="{{ cond (and .IsPage (eq .Section "blog")) "article" "website" }}">
 <meta property="og:url" content="{{ .Permalink }}">
 <meta property="og:image" content="{{ $img | absURL }}">
 <meta property="og:description" content="{{ $desc }}">

@@ -47,6 +47,9 @@ jobs:
         with:
           submodules: recursive
           fetch-depth: 0 # full history, so enableGitInfo gives each page its real last-changed date
+      # A new blog build wipes the links design/blog_links.py adds; if this fails, run that script and commit the result
+      - name: Check the blog links
+        run: python3 design/blog_links.py && git diff --exit-code static/blog
       - name: Setup Pages
         uses: actions/configure-pages@v6
       - name: Build with Hugo

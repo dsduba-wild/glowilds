@@ -38,7 +38,10 @@ if (contactForm && window.fetch) {
         var button = contactForm.querySelector('[type=submit]')
         button.disabled = true
         contactForm.querySelector('.contact-status').textContent = 'Sending…'
-        fetch(contactForm.action, { method: 'POST', body: new FormData(contactForm), headers: { Accept: 'application/json' } })
+        // No answer after 20 seconds counts as a dropped connection, so the button never stays stuck on "Sending…"
+        var limit = new AbortController()
+        setTimeout(function() { limit.abort() }, 20000)
+        fetch(contactForm.action, { method: 'POST', body: new FormData(contactForm), headers: { Accept: 'application/json' }, signal: limit.signal })
             .then(function(r) {
                 if (!r.ok) throw r
                 contactForm.reset()

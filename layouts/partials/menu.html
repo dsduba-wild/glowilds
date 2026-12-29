@@ -1,0 +1,13 @@
+{{/* The menu, used twice: across the header, and full-screen on phones. Takes: page, id (also its class), label */}}
+<nav id="{{ .id }}" class="{{ .id }}" aria-label="{{ .label }}">
+  <ul>
+    {{ $currentPage := .page }}
+    {{ range site.Menus.main }}
+    <li{{ if eq $currentPage.RelPermalink .URL }} class="active"{{ end }}>
+      <a href="{{.URL}}">
+        <span>{{ .Name }}</span>
+      </a>
+    </li>
+    {{end}}
+  </ul>
+</nav>

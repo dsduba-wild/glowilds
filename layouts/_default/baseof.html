@@ -21,8 +21,6 @@
   {{ else }}
   <style>{{ ($style | minify).Content | safeCSS }}</style>
   {{ end }}
-
-  {{ block "header_css" . }}{{ end }}
 </head>
 
 <body class='page {{ block "body_classes" . }}{{ end }}'>
@@ -30,7 +28,7 @@
   <div id="wrapper" class="wrapper">
     {{ partial "header.html" . }}
     {{/* After the header so Tab goes from the menu button into the menu */}}
-    {{ partial "main-menu-mobile.html" . }}
+    {{ partial "menu.html" (dict "page" . "id" "main-menu-mobile" "label" "Mobile menu") }}
     <main id="main" tabindex="-1">
     {{ block "main" . }}
     {{ end }}
@@ -44,15 +42,10 @@
 
   {{ $scripts := resources.Get "js/scripts.js" }}
 
-  {{ block "footer_js" . }}
-  {{ end }}
-
   {{ if hugo.IsServer }}
   <script src="{{ $scripts.RelPermalink }}" defer></script>
   {{ else }}
   <script src="{{ ($scripts | minify | fingerprint).RelPermalink }}" defer></script>
   {{ end }}
-
-  {{ partial "google-analytics.html" . }}
 </body>
 </html>

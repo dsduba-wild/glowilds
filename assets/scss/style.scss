@@ -112,6 +112,8 @@
   &:focus { top: 0; color: #fff; }
 }
 #main:focus { outline: none; }
+// The theme hides the menu button's focus ring; keyboard users need it
+.hamburger:focus-visible { outline: 3px solid $primary; outline-offset: 3px; }
 // FAQ: room between question-and-answer pairs
 .faq h2 { font-size: 1.5rem; margin-top: 36px; margin-bottom: 10px; }
 .faq h2:first-child { margin-top: 0; }
@@ -126,7 +128,6 @@
 @media (min-width: 992px) and (max-width: 1199.98px) { .hero-image[style*=".svg"] .hero-text { h1, p { width: 46%; } } }
 // Logo: the "GloWILD" sign at its full drawn size (theme had 120px); phones show the whole sign too, not just the mark
 .logo { display: block; width: 170px; @include media-breakpoint-up(sm) { width: 210px; } }
-.logo-mobile { display: none; }
 .visually-hidden { @include visually-hidden(); }
 .nowrap { white-space: nowrap; }
 // Services page: one numbered row per service, hairline between
@@ -264,6 +265,9 @@ h1, h2, h3, h4 { font-family: $font-family-base; font-weight: 500; letter-spacin
   > a { color: $ink; text-transform: none; padding: 10px 12px; &:hover { background: none; color: $ink; text-decoration: underline; text-underline-offset: 6px; } }
   &.active > a, &.active > a:hover { background: none; color: $primary; text-decoration: underline; text-underline-offset: 6px; text-decoration-thickness: 2px; }
 }
+
+// Phone menu: the current page keeps the underline the theme shows on hover
+.main-menu-mobile li.active a::after { width: 100%; }
 
 // White sections (About): dark text, headings in the deeper WILD colors so they read on white
 .strip-light {

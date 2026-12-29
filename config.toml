@@ -17,13 +17,7 @@ theme = "hugo-hero-theme"
     min = "0.169.0"
 
 [params]
-  # setting this adds Google Analytics cookies: update content/privacy.md first
-  google_analytics_id = ""
-
   [params.logo]
-    mobile = "images/logo.svg" # hidden by CSS (phones show the full sign); same file as desktop so nothing extra downloads
-    mobile_height = "36px"
-    mobile_width = "45px"
     desktop = "images/logo.svg"
     desktop_height = "36px"
     desktop_width = "210px"

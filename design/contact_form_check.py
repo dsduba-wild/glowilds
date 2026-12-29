@@ -2,8 +2,9 @@
 
 Usage: hugo server, then  python3 design/contact_form_check.py [contact page URL]   (needs: pip install playwright)
 A fake Formspree first accepts (the page must say it is sending, then thank the visitor and clear the form), then refuses
-(the form must fall back to a normal post, so the request still goes through). Last, the connection fails, both with the
-browser offline and while it still says it is online (the page must stay put, keep the answers and say so).
+(the form must fall back to a normal post, so the request still goes through). Last, the connection fails: with the
+browser offline, while it still says it is online, and with no answer at all for 20 seconds (the page must stay put, keep
+the answers and say so).
 """
 import shutil
 import sys
@@ -45,14 +46,19 @@ with sync_playwright() as pw:
         print(f"Formspree {status}: ok")
 
     # No connection: stay on the page, keep what was typed, say so
-    for case in ("Offline", "Dropped connection"):
+    for case in ("Offline", "Dropped connection", "No answer"):
         page = browser.new_page()
-        page.route("https://formspree.io/**", lambda route: route.abort("connectionreset"))
+        page.clock.install()  # lets the "No answer" case skip the 20-second wait
+        page.route("https://formspree.io/**", lambda route: None if case == "No answer" else route.abort("connectionreset"))
         page.goto(URL)
         for field, value in FIELDS.items():
             page.fill(field, value)
         page.context.set_offline(case == "Offline")
         page.click(".contact-submit")
+        if case == "No answer":
+            page.wait_for_timeout(500)
+            assert "Sending" in page.inner_text(".contact-status"), "gave up too early"
+            page.clock.fast_forward(20000)
         page.wait_for_timeout(1500)
         assert page.url == URL, page.url
         assert "try again" in page.inner_text(".contact-status"), "no try-again line"

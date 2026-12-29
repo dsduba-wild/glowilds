@@ -51,6 +51,7 @@
     <div class="col-12 text-center mt-6">
       <p>Every business is different, so Sergei goes over pricing with you personally.</p>
       {{ partial "cta.html" "mt-2" }}
+      <p class="service-area">Questions first? <a href="{{ "faq/" | relURL }}">Read the FAQ</a>.</p>
       {{ with site.GetPage "/work" }}<p class="service-area">Who we help: {{ range $i, $w := .Pages.ByWeight }}{{ if $i }}, {{ end }}<a href="{{ $w.RelPermalink }}">{{ $w.LinkTitle }}</a>{{ end }}.</p>{{ end }}
       {{ with hugo.Data.contact.areaServed }}<p class="service-area">Serving {{ delimit . ", " " and " }}.</p>{{ end }}
     </div>

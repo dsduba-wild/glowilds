@@ -62,7 +62,7 @@ if (contactForm && window.fetch) {
 
 // Homepage hero: an electron cloud. Dots flash in and out where an electron of a hydrogen atom
 // is likely to be found, building the orbital's shape; it changes shape every 12 seconds.
-// Pauses when the hero is off screen or the tab is hidden; a still picture under reduced motion.
+// Pauses when the hero is off screen, the tab is hidden or "Pause motion" (under the solar system) is ticked; a still picture under reduced motion.
 ;(function() {
     var cv = document.querySelector('.hero-cloud')
     if (!cv || !cv.getContext) return
@@ -77,7 +77,7 @@ if (contactForm && window.fetch) {
         // phones: below the text, so it never sits behind the words
         cx = wide ? W * 0.74 : W * 0.5; cy = wide ? H * 0.5 : H * 0.85
         R = wide ? Math.min(W * 0.5, H) * 0.42 : Math.min(W, H) * 0.26
-        if (calm) still()
+        if (calm || !run) still() // resizing clears the canvas
     }
     function gam(k) { var t = 0; for (var i = 0; i < k; i++) t -= Math.log(1 - Math.random()); return t }
     function dir(f) {
@@ -129,8 +129,10 @@ if (contactForm && window.fetch) {
     new ResizeObserver(size).observe(cv)
     size()
     if (calm) return
-    var seen = true
-    new IntersectionObserver(function(e) { seen = e[0].isIntersecting; run = seen && !document.hidden; go() }).observe(cv)
-    document.addEventListener('visibilitychange', function() { run = seen && !document.hidden; go() })
-    go()
+    var seen = true, pause = document.querySelector('.solar-pause input')
+    function update() { run = seen && !document.hidden && !(pause && pause.checked); go() }
+    new IntersectionObserver(function(e) { seen = e[0].isIntersecting; update() }).observe(cv)
+    document.addEventListener('visibilitychange', update)
+    if (pause) pause.addEventListener('change', update)
+    update()
 })()

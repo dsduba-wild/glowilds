@@ -23,7 +23,7 @@ Your customer gets a text before the appointment, so fewer people forget and few
 
 - You photograph a receipt or text "sold $240 cash", and it's logged as income or expense
 - Once a week you get a cash-flow summary: money in, money out, what's left
-- Appointments are scheduled, and reminders and follow-up texts go out on time
+- Appointments are scheduled without phone tag
 - Job details become a quote or an invoice, ready for you to check
 - At tax time, your bookkeeper or accountant gets clean records
 

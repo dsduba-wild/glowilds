@@ -1,5 +1,8 @@
 {{- /* Markdown links. A link whose text is a service's name gets that service's WILD color class (from its weight), like the service cards.
        shortcut: matched by link text, because relref addresses are still placeholders when this runs; a link worded differently stays uncolored. */ -}}
+{{- /* A link to an address with no page or file stops the build (relref links are already checked by Hugo) */ -}}
+{{- $path := index (split .Destination "#") 0 -}}
+{{- if and (hasPrefix $path "/") (not (where site.Pages "RelPermalink" $path)) (not (fileExists (path.Join "static" $path))) -}}{{- errorf "Broken link %s in %s" .Destination .Page.Path -}}{{- end -}}
 {{- $class := "" -}}
 {{- range where site.RegularPages "Section" "services" -}}
   {{- if eq .Title ($.Text | plainify | htmlUnescape) -}}{{- $class = printf "wild-%d" (mod (sub .Weight 1) 4) -}}{{- end -}}

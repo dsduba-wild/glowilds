@@ -216,7 +216,7 @@ h1, h2, h3, h4 { font-family: $font-family-base; font-weight: 500; letter-spacin
 }
 .solar-label { position: absolute; left: 50%; top: 36px; translate: -50% 0; font-size: .75rem; font-weight: 500; line-height: 1.2; white-space: nowrap; padding: 0 5px; border-radius: 4px; background: rgba(#141b38, .8); /* the lines pass behind the words, not through them */ @include media-breakpoint-up(md) { font-size: .95rem; } }
 @media (max-width: 359.98px) { .solar-label { top: 33px; padding: 0 2px; font-size: .68rem; } } // smallest phones: keeps the inner label off the sun
-.solar-pause { position: relative; margin-top: min(300px, 57%); /* room for the mountains */ display: inline-flex; align-items: center; gap: 8px; min-height: 44px; cursor: pointer; font-size: .9rem; }
+.solar-pause { position: relative; margin-bottom: min(300px, 57%); /* room for the mountains, below the box so it stays on screen with the planets on short laptops */ display: inline-flex; align-items: center; gap: 8px; min-height: 44px; cursor: pointer; font-size: .9rem; }
 @keyframes solar-orbit { to { rotate: 360deg; } }
 
 // Homepage services: one numbered row each, hairline between; title in its WILD color

@@ -23,6 +23,11 @@ document.addEventListener('keydown', function(e) {
     }
 })
 
+// Close the menu when leaving: the Back button restores the page as it was left, with the menu still covering it
+addEventListener('pagehide', function() {
+    if (menuContainer.classList.contains('open')) menuTrigger.click()
+})
+
 // Contact form: send to Formspree in the background and say so on this page.
 // If Formspree refuses it (spam check, any error), post the form the normal way so the request is never lost. If the connection drops, stay here and say so.
 // After changing this, run `python3 design/contact_form_check.py` (needs Playwright) against `hugo server`.

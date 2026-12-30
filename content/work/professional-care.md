@@ -33,7 +33,7 @@ A [clear, professional website]({{< relref "/services/digital-entity" >}}) with 
 
 ## What your front office gets back
 
-[Appointment reminders and follow-ups]({{< relref "/services/operations-automation" >}}) go out without anyone dialing, and cut no-shows. Intake forms and paperwork arrive organized.
+[Appointment reminders and follow-ups]({{< relref "/services/operations-automation#appointment-reminders" >}}) go out without anyone dialing, and cut no-shows. Intake forms and paperwork arrive organized.
 
 The equipment counts too: we do [computer repair, Wi-Fi and printer setup]({{< relref "/services/computers-systems" >}}) for offices in and around Parker.
 

@@ -28,7 +28,7 @@ Someone wants to know when the pantry opens. Someone else has a carload of donat
 
 - Donate, volunteer and join buttons that are easy to spot
 - Sign-ups collected and sent to the right person
-- [Volunteer scheduling, event registration and reminders]({{< relref "/services/operations-automation" >}}) that take care of themselves
+- [Volunteer scheduling, event registration and reminders]({{< relref "/services/operations-automation#appointment-reminders" >}}) that take care of themselves
 
 ## For your board
 

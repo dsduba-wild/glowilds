@@ -15,6 +15,10 @@ aliases: ['/services/ai-bookkeeping/']
 
 A receipt in the truck, a cash sale nobody wrote down, a reminder you meant to send. Each one takes a minute, and together they take hours every week. We set up automations that catch these small jobs as they happen.
 
+## Appointment reminders
+
+Your customer gets a text before the appointment, so fewer people forget and fewer trips are wasted. You approve the wording once and set the schedule. After that, reminders and follow-ups go out on their own.
+
 ## What it looks like in use
 
 - You photograph a receipt or text "sold $240 cash", and it's logged as income or expense

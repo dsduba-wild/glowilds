@@ -24,7 +24,7 @@ You're on a roof, the phone rings, and you can't pick up. The caller may simply 
 1. **They find you.** Your [Google profile and website]({{< relref "/services/digital-entity" >}}) show your trade, your service area and a gallery of your projects.
 2. **They call, and you're busy.** A [smart assistant]({{< relref "/services/ai-integration" >}}) texts back right away. It answers questions like "Do you bring supplies?" or "Can you come out today?" and books the estimate or pickup.
 3. **They ask for a price.** They send photos of the job and get a price range, based on your prices, once you've approved it.
-4. **You do the work.** [Automatic reminders]({{< relref "/services/operations-automation" >}}) cut no-shows, and you log receipts and payments by photo or text.
+4. **You do the work.** [Automatic reminders]({{< relref "/services/operations-automation#appointment-reminders" >}}) cut no-shows, and you log receipts and payments by photo or text.
 5. **You wrap up.** The customer gets a [review request]({{< relref "/services/development-management" >}}). Cleaning and maintenance clients also get a reminder when it's time to book again.
 
 You don't need all five. Pick the step where you lose the most work and start there.

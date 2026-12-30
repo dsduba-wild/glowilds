@@ -187,11 +187,11 @@ h1, h2, h3, h4 { font-family: $font-family-base; font-weight: 500; letter-spacin
 // shortcut: orbit sizes fit five featured services, change the 54% and 10% when adding a sixth
 .solar {
   max-width: 760px; margin: 0 auto 56px; padding: 12px 12px 20px; border-radius: 4px; overflow: hidden; color: #fff;
-  background: radial-gradient(circle at 50% 46%, rgba($wild-blue, .22), transparent 60%), $night;
+  background: radial-gradient(circle at 50% 46%, #5a34b8, #2f1a78 55%, #22115c); // deep violet: the sun and all four planet colors stand out on it
   ul { list-style: none; margin: 0; padding: 0; }
   li {
     position: absolute; inset: calc((54% - var(--i) * 10%) / 2); margin: 0;
-    border: 1px solid rgba(255, 255, 255, .18); border-radius: 50%; pointer-events: none;
+    border: 1px solid rgba(255, 255, 255, .28); border-radius: 50%; pointer-events: none;
   }
   li, a { animation: solar-orbit 90s linear infinite; animation-delay: calc(var(--i) * -36s); }
   // 44px to tap; turns backwards so the label stays upright

@@ -63,4 +63,4 @@ If we change this policy, we will post the new version on this page and update t
 WILD LLC (GloWILD)\
 Parker, Colorado\
 Email: {{< contact "email" >}}\
-Phone: {{< contact "phone" >}}
+{{< contact "phone" >}}

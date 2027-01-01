@@ -2,12 +2,12 @@
 
 This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
 
-Marketing site for GloWILD (glowilds.com), built with Hugo on the vendored Hugo Hero theme (`themes/hugo-hero-theme`). There is no JS build or package manager; the only test is the contact form check.
+Marketing site for GloWILD (glowilds.com), built with Hugo on the vendored Hugo Hero theme (`themes/hugo-hero-theme`). There is no JS build or package manager; the only tests are the contact form check and the link check.
 
 ## Commands
 
 - `hugo server`: local dev at http://localhost:1313. In server mode the CSS is linked with source maps; in production builds it's inlined.
-- `hugo --minify`: production build, the same command CI runs. CI then runs `design/contact_form_check.py` against the built site; a failure in either stops the deploy.
+- `hugo --minify`: production build, the same command CI runs. CI then runs `design/link_check.py` (every internal link, picture and #heading) and `design/contact_form_check.py` against the built site; a failure in any of them stops the deploy.
 - `hugo --minify -d <tmpdir>`: build somewhere else for inspection. `public/` is gitignored and often stale; old dev builds there contain `localhost` URLs.
 - Requires Hugo **extended**, 0.169 or newer, and Dart Sass (`sass` on PATH). CI pins `HUGO_VERSION` and `DART_SASS_VERSION` in `.github/workflows/hugo.yml`. Hugo caches compiled CSS in `resources/_gen`, so set `HUGO_RESOURCEDIR=<empty tmpdir>` when you need to prove the Sass step really runs.
 

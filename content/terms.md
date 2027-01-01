@@ -52,4 +52,4 @@ We may update these terms from time to time. The new version applies once it is 
 WILD LLC (GloWILD)\
 Parker, Colorado\
 Email: {{< contact "email" >}}\
-Phone: {{< contact "phone" >}}
+{{< contact "phone" >}}

@@ -4,7 +4,7 @@ Usage: hugo server, then  python3 design/contact_form_check.py [contact page URL
 A fake Formspree first accepts (the page must say it is sending, then thank the visitor and clear the form), then refuses
 (the form must fall back to a normal post, so the request still goes through). Last, the connection fails: with the
 browser offline, while it still says it is online, and with no answer at all for 20 seconds (the page must stay put, keep
-the answers and say so).
+the answers and say so). Also: sending while the page is still loading must not bring the button back early.
 """
 import shutil
 import sys
@@ -44,6 +44,23 @@ with sync_playwright() as pw:
             assert seen == ["fetch", "document"], seen
             assert page.url.startswith("https://formspree.io/"), page.url
         print(f"Formspree {status}: ok")
+
+    # Sent before the page has finished loading (slow banner): the button stays off, so the request can't go out twice
+    page = browser.new_page()
+    banner = []
+    page.route("**/hero-contact.svg", lambda route: banner.append(route))
+    page.route("https://formspree.io/**", lambda route: None)
+    page.goto(URL, wait_until="domcontentloaded")
+    for field, value in FIELDS.items():
+        page.fill(field, value)
+    page.click(".contact-submit", no_wait_after=True)
+    assert banner, "the banner was not held back, so this checks nothing"
+    banner[0].abort()
+    page.wait_for_load_state("load")
+    page.wait_for_timeout(300)
+    assert page.is_disabled(".contact-submit"), "button back on while sending"
+    assert "Sending" in page.inner_text(".contact-status"), "sending line gone"
+    print("Sent while loading: ok")
 
     # No connection: stay on the page, keep what was typed, say so
     for case in ("Offline", "Dropped connection", "No answer"):

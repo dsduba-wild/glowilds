@@ -45,7 +45,6 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v7
         with:
-          submodules: recursive
           fetch-depth: 0 # full history, so enableGitInfo gives each page its real last-changed date
       - name: Setup Pages
         uses: actions/configure-pages@v6
@@ -55,6 +54,8 @@ jobs:
           HUGO_ENVIRONMENT: production
         run: |
           hugo --minify
+      - name: Check the links
+        run: python3 design/link_check.py
       # Tests the built site; a failure stops the deploy. Uses a fake Formspree, so nothing is sent
       - name: Check the contact form
         run: |

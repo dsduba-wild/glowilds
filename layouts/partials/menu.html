@@ -4,7 +4,7 @@
     {{ $currentPage := .page }}
     {{ range site.Menus.main }}
     <li{{ if eq $currentPage.RelPermalink .URL }} class="active"{{ end }}>
-      <a href="{{.URL}}">
+      <a href="{{.URL}}"{{ if eq $currentPage.RelPermalink .URL }} aria-current="page"{{ end }}>
         <span>{{ .Name }}</span>
       </a>
     </li>

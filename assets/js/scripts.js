@@ -33,8 +33,8 @@ addEventListener('pagehide', function() {
 // After changing this, run `python3 design/contact_form_check.py` (needs Playwright) against `hugo server`.
 var contactForm = document.querySelector('.contact-form')
 if (contactForm && window.fetch) {
-    // Back from Formspree's page restores this page as it was: let the visitor send again
-    addEventListener('pageshow', function() {
+    // Back from Formspree's page restores this page as it was left: reset it on the way out, so the visitor can send again
+    addEventListener('pagehide', function() {
         contactForm.querySelector('[type=submit]').disabled = false
         contactForm.querySelector('.contact-status').textContent = ''
     })

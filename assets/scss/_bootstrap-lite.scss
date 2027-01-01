@@ -14,8 +14,8 @@ $utilities: map-get-multiple($utilities, (
   "justify-content", "margin-top", "margin-bottom",
   "padding-top", "padding-bottom", "text-align", "text-transform", "color", "background-color"
 ));
-// Margins are only used without breakpoints (mb-2, mt-4...), so skip the -sm/-md/-lg/-xl copies.
-@each $u in ("margin-top", "margin-bottom") {
+// These are only used without breakpoints (mb-2, text-center...), so skip the -sm/-md/-lg/-xl copies.
+@each $u in ("margin-top", "margin-bottom", "justify-content", "text-align") {
   $utilities: map-merge($utilities, ($u: map-merge(map-get($utilities, $u), ("responsive": false))));
 }
 

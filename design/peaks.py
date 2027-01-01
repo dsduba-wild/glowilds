@@ -121,11 +121,7 @@ def main():
     with ProcessPoolExecutor(4) as pool:
         for cols, (land, hit) in zip(strips, pool.map(mountains, [sx[c] for c in strips], [h] * len(strips))):
             sky[:, cols] = np.where(hit[..., None], land, sky[:, cols])
-    img = sky
-    # The bottom fades to the hero's near-black, for "Pause motion"
-    img = mix(img, rgb("060818"), np.clip((v - .84) / .13, 0, 1) * .88)
-
-    img = img.reshape(H, SS, W, SS, 3).mean((1, 3)) + rng.normal(0, .6, (H, W, 1))  # a little grain stops the sky showing bands
+    img = sky.reshape(H, SS, W, SS, 3).mean((1, 3)) + rng.normal(0, .6, (H, W, 1))  # a little grain stops the sky showing bands
     ppm = b"P6 %d %d 255\n" % (W, H) + np.clip(img, 0, 255).astype(np.uint8).tobytes()
     subprocess.run(["magick", "ppm:-", "-quality", "68", "-define", "webp:method=6", OUT], input=ppm, check=True)
 

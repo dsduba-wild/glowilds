@@ -25,7 +25,7 @@ def defs(w, h):
 <mask id="fadeMask"><rect width="{w}" height="{h}" fill="url(#fade)"/></mask>
 </defs>"""
 
-LABEL = 'font-family="Helvetica, Arial, sans-serif" font-size="21" letter-spacing="1.5"'
+LABEL = 'font-family="Helvetica, Arial, sans-serif" font-size="28" letter-spacing="1.5"'
 
 
 def label(x, y, text, color, anchor="middle"):
@@ -129,14 +129,14 @@ def step3():
              f'<path d="M-8 34 Q0 70 8 34" stroke="{P}"/><path d="M-3 36 Q0 52 3 36" stroke="{G}"/></g>')
     s.append(label(405, 365, "LIVE", G))
     # walkthrough card: three checked steps
-    s.append(f'<rect x="680" y="120" width="210" height="250" rx="14" fill="none" stroke="{G}" stroke-width="3"/>')
+    s.append(f'<rect x="660" y="120" width="250" height="250" rx="14" fill="none" stroke="{G}" stroke-width="3"/>')
     s.append(label(785, 155, "HOW IT WORKS", G))
     for i in range(3):
         y = 195 + i * 55
         s.append(f'<g transform="translate(712,{y}) scale(.75)" stroke="{G}" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round">{CHECK}</g>')
         s.append(f'<path d="M740 {y} H{860 - i * 25}" stroke="{FAINT}" stroke-width="5" stroke-linecap="round"/>')
     # quick call bubble
-    s.append(f'<path d="M610 240 C640 240 650 230 680 230" fill="none" stroke="{FAINT}" stroke-width="3"/>')
+    s.append(f'<path d="M610 240 C635 240 640 230 660 230" fill="none" stroke="{FAINT}" stroke-width="3"/>')
     s.append(tool(130, 260, P, PLAY, "QUICK CALL", 60))
     s.append(f'<path d="M164 260 H240" stroke="{P}" stroke-width="2" stroke-dasharray="4 5"/>')
     return "".join(s)
@@ -146,19 +146,19 @@ def step4():
     """Grow: calls, reviews and bookings rising over time, kept on track."""
     s = []
     # axes
-    s.append(f'<path d="M200 90 V410 H820" fill="none" stroke="{FAINT}" stroke-width="3"/>')
+    s.append(f'<path d="M200 90 V410 H890" fill="none" stroke="{FAINT}" stroke-width="3"/>')
     # rising bars in the four colors
     for i, (c, h) in enumerate(((G, 70), (P, 120), (B, 180), (U, 250))):
-        x = 245 + i * 145
+        x = 245 + i * 170
         s.append(f'<rect x="{x}" y="{410 - h}" width="70" height="{h}" rx="6" fill="none" stroke="{c}" stroke-width="3"/>')
     # trend arrow
-    s.append(f'<path d="M230 330 C380 300 480 240 560 200 S700 120 790 95" fill="none" stroke="{G}" stroke-width="3.5"/>')
-    s.append(f'<path d="M766 88 L792 94 L778 117" fill="none" stroke="{G}" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>')
+    s.append(f'<path d="M230 330 C400 300 520 240 620 200 S770 120 865 95" fill="none" stroke="{G}" stroke-width="3.5"/>')
+    s.append(f'<path d="M841 88 L867 94 L853 117" fill="none" stroke="{G}" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>')
     # stars over the tallest bar, a sprout at the base
     for dx in (-30, 0, 30):
-        s.append(f'<g transform="translate({715 + dx},{125 + abs(dx) // 3}) scale(.7)" stroke="{P}" stroke-width="3" fill="none" stroke-linejoin="round">{STAR}</g>')
+        s.append(f'<g transform="translate({790 + dx},{125 + abs(dx) // 3}) scale(.7)" stroke="{P}" stroke-width="3" fill="none" stroke-linejoin="round">{STAR}</g>')
     s.append(f'<path d="M180 410 V370 M180 385 C160 380 155 365 160 355 C175 360 180 372 180 385 M180 375 C195 365 205 350 200 340 C188 345 180 358 180 375" fill="none" stroke="{G}" stroke-width="3" stroke-linecap="round"/>')
-    for x, t, c in ((280, "CALLS", G), (425, "REVIEWS", P), (570, "BOOKINGS", B), (715, "TIME BACK", U)):
+    for x, t, c in ((280, "CALLS", G), (450, "REVIEWS", P), (620, "BOOKINGS", B), (790, "TIME BACK", U)):
         s.append(label(x, 440, t, c))
     return "".join(s)
 
@@ -273,7 +273,7 @@ def hero_how():
     a = f'<path d="M60 640 C220 640 200 520 330 500 S470 420 520 360 S640 250 760 230" stroke="{FAINT}" stroke-width="18"/>'
     a += f'<path d="M60 640 C220 640 200 520 330 500 S470 420 520 360 S640 250 760 230" stroke="{B}" stroke-width="3" stroke-dasharray="14 12"/>'
     for (x, y, c, n) in ((150, 628, G, 1), (330, 500, P, 2), (520, 360, B, 3), (690, 245, U, 4)):
-        a += f'<circle cx="{x}" cy="{y}" r="34" fill="#070a24" stroke="{c}"/>' + label(x, y + 13, str(n), c).replace('font-size="21"', 'font-size="36"').replace('<text', '<text stroke="none"')
+        a += f'<circle cx="{x}" cy="{y}" r="34" fill="#070a24" stroke="{c}"/>' + label(x, y + 13, str(n), c).replace('font-size="28"', 'font-size="36"').replace('<text', '<text stroke="none"')
     a += f'<path d="M770 230 V120" stroke="{G}"/><path d="M770 125 L840 148 L770 172" stroke="{G}" fill="none"/>'
     return hero_canvas(a, ((1650, 640, 360, G), (1950, 480, 300, P), (2250, 260, 380, U)))
 

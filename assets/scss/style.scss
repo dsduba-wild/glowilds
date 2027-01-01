@@ -34,7 +34,7 @@
 // ---- GloWILD overrides ----
 .bg-primary { background: $wild-stripe top / 100% 3px no-repeat, $deep !important; }
 // Buttons: solid WILD blue, crisp corners, sentence case; white on the dark sections
-.button { padding: 14px 24px; border: 0; border-radius: 2px; background: $primary; color: #fff; font-size: 15px; font-weight: 500; text-transform: none; letter-spacing: 0; }
+.button { padding: 14px 24px; border: 0; border-radius: 2px; background: $primary; color: #fff; font-size: 1.0625rem; font-weight: 500; text-transform: none; letter-spacing: 0; }
 .button:hover { background: darken($primary, 8%); }
 .button-white, .button-white:hover { background: #fff; color: $ink; }
 // A thin stripe of the four letter colors under the header and above the footer
@@ -60,7 +60,7 @@
   .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 0 20px; }
   .contact-field-wide { grid-column: 1 / -1; }
   @media (max-width: 575.98px) { .contact-grid { grid-template-columns: 1fr; } }
-  label { display: block; margin: 14px 0 6px; font-weight: 600; font-size: 0.9rem; }
+  label { display: block; margin: 14px 0 6px; font-weight: 600; font-size: 1.0625rem; }
   input, select, textarea {
     width: 100%; padding: 11px 14px; font: inherit; color: inherit; background: $fog;
     border: 1px solid $line; border-radius: 2px; transition: border-color 0.15s, box-shadow 0.15s, background 0.15s;
@@ -80,7 +80,7 @@
   a { color: #fff; text-decoration: underline; }
   .contact-list { list-style: none; padding: 0; margin: 0; }
   .contact-list li { padding: 10px 0; border-bottom: 1px solid rgba(255, 255, 255, 0.18); }
-  .contact-list-label { display: block; font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.08em; opacity: 0.75; }
+  .contact-list-label { display: block; font-size: .875rem; text-transform: uppercase; letter-spacing: 0.08em; opacity: 0.75; }
   .opening-hours-table { color: #fff; --bs-table-color: #fff; --bs-table-bg: transparent; margin-bottom: 0; }
   .opening-hours-table th, .opening-hours-table td { border-color: rgba(255, 255, 255, 0.18); }
 }
@@ -137,7 +137,6 @@ body { font-size: 1.125rem; }
 .footer ul li, .sub-footer .sub-footer-inner ul li { font-size: 1rem; }
 // Phones: links at least 44px tall to tap
 @media (max-width: 767.98px) {
-  .button { font-size: 16px; }
   .footer-menu a, .sub-footer a, .service-row a, .service-detail > a, .contact-list a { display: inline-block; padding: 11px 0; }
 }
 .contact-status:empty { display: none; }
@@ -157,7 +156,7 @@ h1, h2, h3, h4 { font-family: $font-family-base; font-weight: 500; letter-spacin
 .section { padding-top: 96px; padding-bottom: 96px; @include media-breakpoint-up(md) { padding-top: 140px; padding-bottom: 140px; } }
 // Small label above a section: a square, then the words
 .kicker {
-  font-size: .8rem; font-weight: 500; letter-spacing: .02em; color: $ink; margin-bottom: 20px;
+  font-size: .875rem; font-weight: 500; letter-spacing: .02em; color: $ink; margin-bottom: 20px;
   &::before { content: ""; display: inline-block; width: 7px; height: 7px; margin-right: 10px; background: currentColor; vertical-align: 1px; }
 }
 // Display headline: very large, tight, the last word in WILD blue
@@ -166,19 +165,19 @@ h1, h2, h3, h4 { font-family: $font-family-base; font-weight: 500; letter-spacin
 .section-lead { font-size: 1.25rem; color: $muted; max-width: 620px; margin: 0 auto 32px; }
 // "Start here" label on the check-up row, and the homepage line joining the services
 .system-flow { font-size: 1.1rem; font-weight: 500; margin-bottom: 12px; }
-.service-pillar { text-transform: uppercase; letter-spacing: .12em; font-size: .72rem !important; font-weight: 600; margin-bottom: 0; }
+.service-pillar { text-transform: uppercase; letter-spacing: .12em; font-size: .875rem !important; font-weight: 600; margin-bottom: 0; }
 .link-arrow { color: $ink; text-decoration: none; border-bottom: 1px solid $ink; padding-bottom: 2px; &:hover { color: $primary; border-color: $primary; text-decoration: none; } }
 
 // Homepage constellation: every orbit takes the same 90s, so the stars keep their spacing, the lines stay joined and the labels never collide.
 // The negative delay sets each planet's starting angle (144deg apart), which also holds while paused.
-// shortcut: orbit sizes fit five featured services, change the 48% and 8.5% here and the lines in index.html when adding a sixth
+// shortcut: orbit sizes fit five featured services, change the 46% and 8% here and the lines in index.html when adding a sixth
 .solar {
   margin: 0 auto 32px; padding: 12px; border-radius: 4px; overflow: hidden; color: #fff;
   // the picture (set in index.html, drawn by design/peaks.py) has its peaks in the bottom 40%: zoomed and shifted so only their tops show, in the bottom fifth, below the lowest star's label
   background: $night 50% 29% / auto 165%;
   ul { list-style: none; margin: 0; padding: 0; }
   li {
-    position: absolute; inset: calc((48% - var(--i) * 8.5%) / 2); margin: 0; pointer-events: none;
+    position: absolute; inset: calc((46% - var(--i) * 8%) / 2); margin: 0; pointer-events: none;
   }
   li, a, .solar-lines { animation: solar-orbit 90s linear infinite; }
   li, a { animation-delay: calc(var(--i) * -36s); }
@@ -201,7 +200,7 @@ h1, h2, h3, h4 { font-family: $font-family-base; font-weight: 500; letter-spacin
   font-size: clamp(.7rem, 2vw, 1rem); font-weight: 600; line-height: 1.1;
   background: radial-gradient(circle at 40% 35%, #fff6c9, #ffd54a 60%, #ffb020); box-shadow: 0 0 48px rgba(#ffc940, .6);
 }
-.solar-label { position: absolute; left: 50%; top: 36px; translate: -50% 0; font-size: .68rem; font-weight: 500; line-height: 1.2; white-space: nowrap; text-align: center; padding: 0 2px; border-radius: 4px; background: rgba(#141b38, .8); /* the lines pass behind the words, not through them */ @include media-breakpoint-up(md) { font-size: .85rem; padding: 0 5px; } }
+.solar-label { position: absolute; left: 50%; top: 36px; translate: -50% 0; font-size: .68rem; font-weight: 500; line-height: 1.2; white-space: nowrap; text-align: center; padding: 0 2px; border-radius: 4px; background: rgba(#141b38, .8); /* the lines pass behind the words, not through them */ @include media-breakpoint-up(md) { font-size: .95rem; padding: 0 5px; } }
 @media (max-width: 374.98px) { .solar-label { top: 33px; font-size: .62rem; } } // smallest phones: keeps the inner label off the sun
 .solar-pause { position: relative; margin-bottom: 64px; /* room for the mountain tops */ display: inline-flex; align-items: center; gap: 8px; min-height: 44px; cursor: pointer; font-size: .9rem; }
 @keyframes solar-orbit { to { rotate: 360deg; } }
@@ -214,7 +213,7 @@ h1, h2, h3, h4 { font-family: $font-family-base; font-weight: 500; letter-spacin
   h2, h3 { font-size: clamp(1.6rem, 3.2vw, 2.4rem); margin: 4px 0 0; a { color: inherit; text-decoration: none; &:hover { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 6px; } } }
   .service-row-text { grid-column: 2; @include media-breakpoint-up(md) { grid-column: 3; } p { color: $muted; margin-bottom: 10px; } }
 }
-.service-row-num { font-size: .8rem; color: $muted; padding-top: 6px; font-variant-numeric: tabular-nums; }
+.service-row-num { font-size: .875rem; color: $muted; padding-top: 6px; font-variant-numeric: tabular-nums; }
 .service-row-start { .service-pillar, h3 { color: $primary; } }
 // Each service, and links to it, take a WILD letter color by weight: 1 green, 2 pink, 3 blue, 4 purple
 @each $i, $c in (0: $wild-green-deep, 1: $wild-pink-deep, 2: $wild-blue-deep, 3: $wild-purple-deep) {
@@ -236,7 +235,7 @@ h1, h2, h3, h4 { font-family: $font-family-base; font-weight: 500; letter-spacin
 
 // Hero over the mountain photo: label, then a very large headline
 .hero-image .hero-text {
-  .kicker { color: #fff; opacity: .9; font-size: .85rem; line-height: 1.4; width: auto; }
+  .kicker { color: #fff; opacity: .9; font-size: .875rem; text-wrap: balance; line-height: 1.4; width: auto; }
   h1 { font-size: clamp(2.6rem, 7vw, 5.75rem); line-height: .98; letter-spacing: -0.045em; @include media-breakpoint-up(md) { width: 85%; } }
   p:not(.kicker) { font-size: clamp(1.1rem, 1.6vw, 1.35rem); line-height: 1.45; }
 }

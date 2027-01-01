@@ -3,17 +3,17 @@ title: 'Reviews & Growth'
 seoTitle: 'Google Reviews & Local SEO, Parker, CO'
 date: 2026-10-26
 featured: true
-pillar: 'Improvement' # its step in the homepage's "One Connected System"
+pillar: 'More reviews' # its step in the homepage's services line, and the label on its own page
 draft: false
 weight: 4
 description: 'Monthly local SEO for Parker, CO small businesses: Google review requests, drafted replies, social media posts and simple reports, managed for you.'
 heroHeading: 'Google Reviews & Local SEO in Parker, CO'
-heroSubHeading: 'Ongoing growth: more reviews, active social media, better numbers and a plan for what comes next.'
+heroSubHeading: 'Every month: reviews asked for and answered, posts kept up, and a short report on what changed.'
 heroBackground: 'services/development-management.webp'
 aliases: ['/services/reviews/']
 ---
 
-A new website or Google profile is at its best the day it launches. Then the newest review gets older, the posts stop and nobody checks the numbers. This service is the monthly local SEO work that keeps that from happening.
+A new website or Google profile is at its best the day it launches. Then the newest review gets older, the posts stop and nobody checks the numbers. Every month we ask for reviews, keep your posts going and check the numbers, so that doesn’t happen.
 
 ## What we do each month
 

@@ -3,7 +3,7 @@ title: 'Websites & Google Profiles'
 seoTitle: 'Web Design & Google Business Profiles, Parker, CO'
 date: 2026-10-26
 featured: true
-pillar: 'Visibility' # its step in the homepage's "One Connected System"
+pillar: 'Found online' # its step in the homepage's services line, and the label on its own page
 draft: false
 weight: 1
 description: 'Small business web design, Google Business Profile setup and local SEO in Parker, CO. Custom websites and matching listings, all in your name.'

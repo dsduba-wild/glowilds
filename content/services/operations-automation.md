@@ -3,12 +3,12 @@ title: 'Admin Automation'
 seoTitle: 'Booking, Reminder & Receipt Automation, Parker'
 date: 2026-10-26
 featured: true
-pillar: 'Automation' # its step in the homepage's "One Connected System"
+pillar: 'Paperwork handled' # its step in the homepage's services line, and the label on its own page
 draft: false
 weight: 3
 description: 'Booking, reminder, quote and receipt automation for Parker, CO businesses: the everyday admin runs itself, and you approve what matters.'
 heroHeading: 'Booking, Reminder & Receipt Automation in Parker, CO'
-heroSubHeading: 'Less paperwork: the everyday admin runs itself.'
+heroSubHeading: 'Receipts and reminders handled as they happen, and invoices ready for your OK, so your evenings aren’t spent on paperwork.'
 heroBackground: 'services/operations-automation.webp'
 aliases: ['/services/ai-bookkeeping/']
 ---

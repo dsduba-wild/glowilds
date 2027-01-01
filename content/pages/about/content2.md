@@ -16,4 +16,4 @@ We do the setup and train you and your team. There’s no complicated software t
 
 GloWILD was founded by Sergei Dubovik, who works with you directly from the first call.
 
-**Practical solutions, no unnecessary complexity, and one accountable person behind the work.**
+**If something he set up stops working, you call Sergei, not a help desk.**

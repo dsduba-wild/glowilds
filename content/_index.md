@@ -5,6 +5,6 @@ description: 'One person for all your business tech in Parker, CO: web design, l
 date: 2026-10-21
 heroKicker: 'Web design, smart tools & computer help · Parker, CO'
 heroHeading: 'One person for all your business tech.'
-heroSubHeading: 'From your website to your Wi-Fi, Sergei builds it, sets it up, fixes it and explains it in plain English.'
+heroSubHeading: 'From your website to your Wi-Fi, Sergei builds it, sets it up, fixes it and shows you how it works.'
 heroBackground: 'images/hero.webp'
 ---

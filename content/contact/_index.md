@@ -3,7 +3,7 @@ title: 'Contact'
 seoTitle: 'Contact Us: Web Design & Tech Help, Parker, CO'
 description: 'Tell GloWILD in Parker, CO about your business. Sergei calls you back personally to talk through what you need.'
 date: 2026-10-21
-heroHeading: 'Let’s Build What’s Next'
+heroHeading: 'Tell Sergei what you need'
 heroSubHeading: 'A problem to fix, a project to plan or an idea to try: this is the place to start.'
 heroBackground: 'images/hero-contact.svg'
 ---

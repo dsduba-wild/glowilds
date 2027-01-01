@@ -3,7 +3,7 @@ title: 'Computers & Systems'
 seoTitle: 'Computer Repair, Wi-Fi & Camera Setup, Parker, CO'
 date: 2026-12-24
 featured: true
-pillar: 'Support' # its step in the homepage's "One Connected System"
+pillar: 'Computers working' # its step in the homepage's services line, and the label on its own page
 draft: false
 weight: 5
 description: 'Computer and laptop repair, Wi-Fi setup, printer help and security camera setup for small businesses in Parker, CO. One local person who comes to you.'

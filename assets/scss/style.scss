@@ -177,21 +177,21 @@ h1, h2, h3, h4 { font-family: $font-family-base; font-weight: 500; letter-spacin
 .display { font-size: clamp(2.75rem, 8vw, 6.5rem); line-height: .95; letter-spacing: -0.045em; margin-bottom: 28px; }
 .display-accent { color: $primary; }
 .section-lead { font-size: 1.15rem; color: $muted; max-width: 620px; margin: 0 auto 56px; }
-// Service step label ("Visibility", ...) and the homepage line joining them
+// "Start here" label on the check-up row, and the homepage line joining the services
 .system-flow { font-size: 1.1rem; font-weight: 500; margin-bottom: 12px; }
 .service-pillar { text-transform: uppercase; letter-spacing: .12em; font-size: .72rem !important; font-weight: 600; margin-bottom: 0; }
 .link-arrow { color: $ink; text-decoration: none; border-bottom: 1px solid $ink; padding-bottom: 2px; &:hover { color: $primary; border-color: $primary; text-decoration: none; } }
 
 // Homepage constellation: every orbit takes the same 90s, so the stars keep their spacing, the lines stay joined and the labels never collide.
 // The negative delay sets each planet's starting angle (144deg apart), which also holds while paused.
-// shortcut: orbit sizes fit five featured services, change the 54% and 10% here and the lines in index.html when adding a sixth
+// shortcut: orbit sizes fit five featured services, change the 48% and 8.5% here and the lines in index.html when adding a sixth
 .solar {
   margin: 0 auto 56px; padding: 12px 12px 20px; border-radius: 4px; overflow: hidden; color: #fff;
   // the picture (set in index.html, drawn by design/peaks.py) keeps its peaks in the bottom 40%, below the lowest star's label
   background: $night bottom center / cover;
   ul { list-style: none; margin: 0; padding: 0; }
   li {
-    position: absolute; inset: calc((54% - var(--i) * 10%) / 2); margin: 0; pointer-events: none;
+    position: absolute; inset: calc((48% - var(--i) * 8.5%) / 2); margin: 0; pointer-events: none;
   }
   li, a, .solar-lines { animation: solar-orbit 90s linear infinite; }
   li, a { animation-delay: calc(var(--i) * -36s); }
@@ -214,8 +214,8 @@ h1, h2, h3, h4 { font-family: $font-family-base; font-weight: 500; letter-spacin
   font-size: clamp(.7rem, 2vw, 1rem); font-weight: 600; line-height: 1.1;
   background: radial-gradient(circle at 40% 35%, #fff6c9, #ffd54a 60%, #ffb020); box-shadow: 0 0 48px rgba(#ffc940, .6);
 }
-.solar-label { position: absolute; left: 50%; top: 36px; translate: -50% 0; font-size: .75rem; font-weight: 500; line-height: 1.2; white-space: nowrap; padding: 0 5px; border-radius: 4px; background: rgba(#141b38, .8); /* the lines pass behind the words, not through them */ @include media-breakpoint-up(md) { font-size: .95rem; } }
-@media (max-width: 359.98px) { .solar-label { top: 33px; padding: 0 2px; font-size: .68rem; } } // smallest phones: keeps the inner label off the sun
+.solar-label { position: absolute; left: 50%; top: 36px; translate: -50% 0; font-size: .68rem; font-weight: 500; line-height: 1.2; white-space: nowrap; text-align: center; padding: 0 2px; border-radius: 4px; background: rgba(#141b38, .8); /* the lines pass behind the words, not through them */ @include media-breakpoint-up(md) { font-size: .95rem; padding: 0 5px; } }
+@media (max-width: 374.98px) { .solar-label { top: 33px; font-size: .62rem; } } // smallest phones: keeps the inner label off the sun
 .solar-pause { position: relative; margin-bottom: min(300px, 57%); /* room for the mountains, below the box so it stays on screen with the planets on short laptops */ display: inline-flex; align-items: center; gap: 8px; min-height: 44px; cursor: pointer; font-size: .9rem; }
 @keyframes solar-orbit { to { rotate: 360deg; } }
 
@@ -232,9 +232,9 @@ h1, h2, h3, h4 { font-family: $font-family-base; font-weight: 500; letter-spacin
 // Each service, and links to it, take a WILD letter color by weight: 1 green, 2 pink, 3 blue, 4 purple
 @each $i, $c in (0: $wild-green-deep, 1: $wild-pink-deep, 2: $wild-blue-deep, 3: $wild-purple-deep) {
   .content a.wild-#{$i} { color: $c; }
-  .service-row.wild-#{$i} { h3, .service-pillar { color: $c; } }
+  .service-row.wild-#{$i} { h3 { color: $c; } }
   .system-flow .wild-#{$i} { color: $c !important; }
-  .service-detail.wild-#{$i} { .service-pillar, h2 a { color: $c !important; } }
+  .service-detail.wild-#{$i} { h2 a { color: $c !important; } }
 }
 
 // Page text: headings and numbers take the WILD colors in turn; bullet points become tinted cards

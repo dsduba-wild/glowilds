@@ -4,8 +4,8 @@ weight: 4
 date: 2026-10-21
 background: ''
 align: left
-button: 'Build What’s Next'
+button: 'Talk to Sergei'
 buttonLink: 'contact/'
 ---
 
-Tell us where you want your business to go. Sergei will call you back personally to talk through what to build first and how it can save you time and win more customers.
+Tell Sergei what’s slowing your business down. Sergei will call you back himself to go over what to fix first.

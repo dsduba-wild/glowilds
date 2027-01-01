@@ -15,7 +15,7 @@ Push to `main`. GitHub Actions (`.github/workflows/hugo.yml`) builds the site an
 | What | File |
 |---|---|
 | Home hero headline and subline | `content/_index.md` |
-| Home "One Connected System" labels | `pillar` in each `content/services/*.md` |
+| Home services line ("Found online → …") | `pillar` in each `content/services/*.md` |
 | Home closing section | `content/homepage/about.md` |
 | Sample check-up report | `content/sample-check-up.md` |
 | How We Handle Your Data | `content/your-data.md` |

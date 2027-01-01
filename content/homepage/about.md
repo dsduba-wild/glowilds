@@ -1,9 +1,9 @@
 ---
-title: 'Local. Plain English. Yours to keep.'
+title: 'Based in Parker. No long-term contracts. Everything in your name.'
 weight: 2
 background: ''
 button: 'About Us'
 buttonLink: 'about/'
 ---
 
-We're based in Parker. We do the work for you and explain it in plain English. There's no complicated software to learn and no long-term contract, and you own your website, accounts and data. We set everything up, train you and your team, and stay involved as your business grows. You work directly with Sergei Dubovik, the founder, from the first call.
+We're based in Parker. We do the work, then sit down with you and show you how to use it. There's no complicated software to learn and no long-term contract, and you own your website, accounts and data. We set everything up, train you and your team, and a year later you can still call the same person.

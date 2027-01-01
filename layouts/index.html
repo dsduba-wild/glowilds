@@ -14,18 +14,18 @@
   <div class="row">
     <div class="col-12 text-center">
       <p class="kicker">What we do</p>
-      <h2 class="display">One connected <span class="display-accent">system.</span></h2>
+      <h2 class="display">From the first Google search to the printer <span class="display-accent">in the back room.</span></h2>
       <p class="system-flow">{{ range $i, $s := . }}{{ if $i }}<span aria-hidden="true"> → </span>{{ end }}<span class="wild-{{ mod (sub $s.Weight 1) 4 }}">{{ $s.Params.pillar }}</span>{{ end }}</p>
       <p class="section-lead">Customers find you, smart tools answer them, the admin runs itself, and the computers behind it all keep working.</p>
       {{/* A constellation over drawn mountains (design/peaks.py): the customer's business is the brightest star, each featured service a star linking to its page */}}
       <div class="solar" style="background-image: url('{{ "images/constellation.webp" | relURL }}');">
         <div class="solar-map">
           {{/* The lines join the five stars at their starting places (orbit sizes and angles in style.scss) and turn with them */}}
-          <svg class="solar-lines" viewBox="0 0 100 100" aria-hidden="true"><path d="M50 27 86.1 38.3 66.5 72.7 24.7 84.8 18.6 39.8ZM50 50V27M50 50 86.1 38.3M50 50 66.5 72.7M50 50 24.7 84.8M50 50 18.6 39.8"/></svg>
+          <svg class="solar-lines" viewBox="0 0 100 100" aria-hidden="true"><path d="M50 24 86.9 38 67.8 74.5 24.7 84.8 17.2 39.3ZM50 50L50 24M50 50 86.9 38M50 50 67.8 74.5M50 50 24.7 84.8M50 50 17.2 39.3"/></svg>
           <p class="solar-sun">Your business</p>
           <ul>
             {{ range $i, $s := . }}
-            <li class="wild-{{ mod (sub $s.Weight 1) 4 }}" style="--i: {{ $i }}"><a href="{{ $s.RelPermalink }}"><span class="solar-label">{{ $s.Params.pillar }}<span class="visually-hidden">: {{ $s.Title }}</span></span></a></li>
+            <li class="wild-{{ mod (sub $s.Weight 1) 4 }}" style="--i: {{ $i }}"><a href="{{ $s.RelPermalink }}"><span class="solar-label">{{ replace ($s.Title | htmlEscape) " &amp; " " &amp;<br>" | safeHTML }}</span></a></li>
             {{ end }}
           </ul>
         </div>
@@ -38,14 +38,14 @@
         <div class="service-row-title"><p class="service-pillar">Start here</p><h3>Business Check-Up</h3></div>
         <div class="service-row-text">
           <p class="price">Included in every project except single repairs</p>
-          <p>Your website, Google listing, reviews and daily work, checked, with a plain-English list of what to fix, in order.</p>
+          <p>Your website, Google listing, reviews and daily work, checked, with a written list of what to fix, most important first.</p>
           <a class="link-arrow" href="{{ "sample-check-up/" | relURL }}">See a sample report →</a>
         </div>
       </div>
       {{ range $i, $s := . }}
       <div class="service-row wild-{{ mod (sub .Weight 1) 4 }}">
         <span class="service-row-num">0{{ add $i 1 }}</span>
-        <div class="service-row-title">{{ with .Params.pillar }}<p class="service-pillar">{{ . }}</p>{{ end }}<h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3></div>
+        <div class="service-row-title"><h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3></div>
         <div class="service-row-text"><p>{{ partial "wifi.html" (.Params.heroSubHeading | htmlEscape) }}</p></div>
       </div>
       {{ end }}

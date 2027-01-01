@@ -4,7 +4,7 @@ date: 2026-11-02
 weight: 5
 background: ''
 align: left
-button: 'Build What’s Next'
+button: 'Talk to Sergei'
 buttonLink: 'contact/'
 ---
 

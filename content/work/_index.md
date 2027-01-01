@@ -11,6 +11,6 @@ cascade:
       kind: page
 date: 2026-10-21
 heroHeading: 'Who We Help'
-heroSubHeading: 'Local businesses, practices and nonprofits that are great at the work — and short on time for everything else.'
+heroSubHeading: 'Local businesses, practices and nonprofits where the owner is busy doing the actual work.'
 description: 'Websites, smart assistants and automation for contractors, local shops and studios, professional and care services, and nonprofits in Parker, CO and nearby towns.'
 ---

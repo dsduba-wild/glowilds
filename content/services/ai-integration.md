@@ -3,7 +3,7 @@ title: 'Smart Assistants'
 seoTitle: 'Smart Assistants & Call Answering, Parker, CO'
 date: 2026-10-26
 featured: true
-pillar: 'Intelligence' # its step in the homepage's "One Connected System"
+pillar: 'Calls answered' # its step in the homepage's services line, and the label on its own page
 draft: false
 weight: 2
 description: 'Automated assistants for Parker, CO businesses that answer calls and texts, book appointments, draft replies and know your prices. You set the rules.'

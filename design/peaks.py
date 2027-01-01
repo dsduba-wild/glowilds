@@ -1,7 +1,7 @@
 # /// script
 # dependencies = ["numpy"]
 # ///
-"""Draws static/images/constellation.webp: made-up snowy peaks at dusk, in the colors of the homepage hero photo, behind "One connected system".
+"""Draws static/images/constellation.webp: made-up snowy peaks at dusk, in the colors of the homepage hero photo, behind the homepage services diagram.
 
 The peaks stay in the bottom 40% so the constellation above never touches them, and the sky there stays dark enough for the star colors.
 Run from the repo root (needs ImageMagick): uv run design/peaks.py

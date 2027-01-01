@@ -7,7 +7,7 @@ Marketing site for GloWILD (glowilds.com), built with Hugo on the vendored Hugo 
 ## Commands
 
 - `hugo server`: local dev at http://localhost:1313. In server mode the CSS is linked with source maps; in production builds it's inlined.
-- `hugo --minify`: production build, the same command CI runs. CI then runs `design/link_check.py` (every internal link, picture and #heading) and `design/contact_form_check.py` against the built site; a failure in any of them stops the deploy.
+- `hugo --minify`: production build, the same command CI runs. CI then runs `design/link_check.py` (every internal link, picture and #heading) and `design/contact_form_check.py` against the built site; a failure in any of them stops the deploy. To run the link check yourself, build with `hugo --minify --cleanDestinationDir` first: otherwise renamed or deleted pages stay in `public/` and hide broken links.
 - `hugo --minify -d <tmpdir>`: build somewhere else for inspection. `public/` is gitignored and often stale; old dev builds there contain `localhost` URLs.
 - Requires Hugo **extended**, 0.169 or newer, and Dart Sass (`sass` on PATH). CI pins `HUGO_VERSION` and `DART_SASS_VERSION` in `.github/workflows/hugo.yml`. Hugo caches compiled CSS in `resources/_gen`, so set `HUGO_RESOURCEDIR=<empty tmpdir>` when you need to prove the Sass step really runs.
 

@@ -4,7 +4,6 @@ date: 2026-10-21
 weight: 1
 summary: 'A look at your website, listings, reviews and daily admin, with a written list of what to fix first and why.' # the homepage's How It Works band
 background: 'images/process-1.svg'
-phoneBackground: 'images/process-1-phone.svg'
 align: right
 ---
 

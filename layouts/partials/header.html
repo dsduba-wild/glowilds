@@ -4,6 +4,8 @@
       <a href="{{ .Site.BaseURL }}"><img height={{ .Site.Params.logo.desktop_height }} width={{ .Site.Params.logo.desktop_width }} alt="{{ .Site.Params.logo.alt }}" src="{{ .Site.Params.logo.desktop | relURL }}" /></a>
     </div>
     {{ partial "menu.html" (dict "page" . "id" "main-menu" "label" "Main menu") }}
+    {{/* Many local owners would rather call than fill in a form. Phones show just "Call" */}}
+    {{ with hugo.Data.contact.phone }}<a class="button header-call" href="tel:{{ replaceRE `[^0-9+]` "" . }}" aria-label="Call {{ . }}">Call<span class="header-call-number"> {{ . }}</span></a>{{ end }}
     {{ partial "hamburger.html" . }}
   </div>
 </header>

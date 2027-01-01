@@ -10,7 +10,7 @@
 {{ range $i, $_ := $subpages }}
 {{/* About: the four steps in brief, just above the closing "Let’s Talk" */}}
 {{ if and (eq $headless.RelPermalink "/about/") (eq (add $i 1) (len $subpages)) }}{{ partial "steps.html" false }}{{ end }}
-{{ partial "strip.html" (dict "p" . "i" $i "body" .Content "button" .Params.button "link" .Params.buttonLink "light" (eq $headless.RelPermalink "/about/")) }}
+{{ partial "strip.html" (dict "p" . "i" $i "body" .Content "button" .Params.button "link" .Params.buttonLink) }}
 {{ end }}
 
 {{ .Content }}

@@ -10,7 +10,6 @@ heroHeading: 'Websites & Smart Tools for Local Shops in Parker, CO'
 heroSubHeading: 'Retail shops, salons, hobby stores, studios and neighborhood favorites.'
 heroBackground: 'work/local-shops.webp'
 background: 'images/work-local-shops.svg'
-phoneBackground: 'images/work-local-shops-phone.svg'
 align: left
 ---
 

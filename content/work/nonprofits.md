@@ -10,7 +10,6 @@ heroHeading: 'Websites & Smart Tools for Nonprofits in Parker, CO'
 heroSubHeading: 'Chambers of commerce, food banks, charities, community centers, faith groups and associations.'
 heroBackground: 'work/nonprofits.webp'
 background: 'images/work-nonprofits.svg'
-phoneBackground: 'images/work-nonprofits-phone.svg'
 align: left
 ---
 

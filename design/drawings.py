@@ -1,15 +1,12 @@
 #!/usr/bin/env python3
 """Draws the site's neon line-art pictures in the WILD colors.
 
-How It Works: each step's drawing lives in a 1000x500 box, written twice:
-  static/images/process-N.svg        wide (2000x714): drawing filling the half opposite the text, for desktop
-  static/images/process-N-phone.svg  2:1 (1000x500): drawing alone, shown above the text on phones
-Who We Help: one drawing per industry, written the same two ways as static/images/work-<page>.svg and work-<page>-phone.svg
+How It Works: one 1000x500 drawing per step, static/images/process-N.svg
+Who We Help: the same, one per industry, static/images/work-<page>.svg
 Page banners: 2400x800, art on the right so the heading on the left stays readable:
   static/images/hero-<page>.svg, plus hero-<page>.jpg for link previews (social apps do not show SVG; needs ImageMagick)
 Run from the repo root: python3 design/drawings.py
 """
-import re
 import shutil
 import subprocess
 from pathlib import Path
@@ -295,27 +292,16 @@ def hero_contact():
 
 HEROES = {"services": hero_services, "how-it-works": hero_how, "contact": hero_contact}
 
-# picture name -> (drawing, content file whose `align:` decides the side)
-SCENES = {f"process-{n}": (f, f"content/pages/process/content{n}.md") for n, f in ((1, step1), (2, step2), (3, step3), (4, step4))}
-SCENES |= {f"work-{f.__name__.replace('_', '-')}": (f, f"content/work/{f.__name__.replace('_', '-')}.md")
-           for f in (contractors, local_shops, professional_care, nonprofits)}
+# picture name -> drawing
+SCENES = {f"process-{n}": f for n, f in ((1, step1), (2, step2), (3, step3), (4, step4))}
+SCENES |= {f"work-{f.__name__.replace('_', '-')}": f for f in (contractors, local_shops, professional_care, nonprofits)}
 
-
-def picture_side(path):
-    """The drawing goes opposite the page's text, so read `align:` from its content file (text is left unless it says right)."""
-    m = re.search(r"^align:\s*['\"]?(\w+)", Path(path).read_text(), re.M)
-    return "left" if m and m.group(1) == "right" else "right"
 
 if __name__ == "__main__":
     out = Path("static/images")
-    for name, (draw, page) in SCENES.items():
-        side = picture_side(page)
-        d = drawing(draw())
-        (out / f"{name}-phone.svg").write_text(svg(1000, 500, d))
-        # wide version: the drawing fills one half; the picture is scaled to the section's height on desktop
-        x = 0 if side == "left" else 1000
-        (out / f"{name}.svg").write_text(svg(2000, 714, f'<g transform="translate({x},107)">{d}</g>'))
-        print(f"{name}.svg, {name}-phone.svg (drawing on the {side})")
+    for name, draw in SCENES.items():
+        (out / f"{name}.svg").write_text(svg(1000, 500, drawing(draw())))
+        print(f"{name}.svg")
     for name, draw in HEROES.items():
         out_svg = Path("static/images") / f"hero-{name}.svg"
         out_svg.write_text(svg(2400, 800, draw(), fade=(850, 800)))

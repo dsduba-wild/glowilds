@@ -10,7 +10,6 @@ heroHeading: 'Websites & Smart Tools for Clinics & Firms in Parker, CO'
 heroSubHeading: 'Law firms, counseling and therapy, health and wellness clinics, home and senior care, accountants and more.'
 heroBackground: 'work/professional-care.webp'
 background: 'images/work-professional-care.svg'
-phoneBackground: 'images/work-professional-care-phone.svg'
 align: right
 ---
 

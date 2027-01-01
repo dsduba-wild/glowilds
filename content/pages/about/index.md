@@ -4,7 +4,7 @@ seoTitle: 'About GloWILD: Web Design & Tech Help, Parker, CO'
 date: 2026-10-21
 layout: 'about'
 aliases: ['/blog/about/'] # the old blog's own About page
-description: 'GloWILD is based in Parker, CO: web design, smart assistants, automation and computer repair for local businesses, explained in plain English.'
+description: 'GloWILD is based in Parker, CO: web design, smart assistants, automation and computer repair for local businesses, all from one person.'
 heroHeading: 'About GloWILD'
 heroSubHeading: 'Websites, smart tools and hands-on computer help for shops, contractors, clinics and nonprofits around Parker.'
 heroBackground: 'images/hero.webp' # the homepage mountain photo

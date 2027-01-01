@@ -8,7 +8,7 @@ align: left
 
 GloWILD helps local businesses in and around Parker, Colorado, put websites, smart assistants and automation to practical use: getting found online, answering every call and spending less time on admin.
 
-Every project starts with your business, not the technology. We learn how you operate, explain the options in plain English, build what fits and stay involved to make sure it keeps working. **Thorough research comes before any recommendation.**
+Every project starts with your business, not the technology. We learn how you operate, go over the options with you, build what fits and stay involved to make sure it keeps working. **Thorough research comes before any recommendation.**
 
 We work on the hardware too: computers, Wi-Fi, printers and security cameras. So you have one person to call, whether the problem is online or in the office.
 

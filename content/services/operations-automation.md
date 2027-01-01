@@ -6,7 +6,7 @@ featured: true
 pillar: 'Paperwork handled' # its step in the homepage's services line, and the label on its own page
 draft: false
 weight: 3
-description: 'Booking, reminder, quote and receipt automation for Parker, CO businesses: the everyday admin runs itself, and you approve what matters.'
+description: 'Booking, reminder, quote and receipt automation for Parker, CO businesses: less time on paperwork, and you approve what matters.'
 heroHeading: 'Booking, Reminder & Receipt Automation in Parker, CO'
 heroSubHeading: 'Receipts and reminders handled as they happen, and invoices ready for your OK, so your evenings aren’t spent on paperwork.'
 heroBackground: 'services/operations-automation.webp'

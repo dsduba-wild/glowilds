@@ -1,9 +1,9 @@
 ---
 title: 'How We Handle Your Data'
 seoTitle: 'How We Handle Your Business Data'
-description: 'In plain English: what business data GloWILD uses when we work for you, and what stays yours.'
+description: 'What business data GloWILD uses when we work for you, and what stays yours.'
 date: 2026-11-01
-lastmod: 2026-12-25 # shown as "Last updated": change it when the wording changes
+lastmod: 2027-01-01 # shown as "Last updated": change it when the wording changes
 ---
 
 When we set up a website, a smart assistant or an automation for you, we work with your business information: customer messages, bookings, receipts and account logins. Here's how we treat it.

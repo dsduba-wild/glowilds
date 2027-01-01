@@ -16,7 +16,7 @@
       <p class="kicker">What we do</p>
       <h2 class="display">From the first Google search to the printer <span class="display-accent">in the back room.</span></h2>
       <p class="system-flow">{{ range $i, $s := . }}{{ if $i }}<span aria-hidden="true"> → </span>{{ end }}<span class="wild-{{ mod (sub $s.Weight 1) 4 }}">{{ $s.Params.pillar }}</span>{{ end }}</p>
-      <p class="section-lead">Customers find you, smart tools answer them, the admin runs itself, and the computers behind it all keep working.</p>
+      <p class="section-lead">Customers find you, smart tools answer them, the paperwork gets handled, and the computers behind it all keep working.</p>
       {{/* A constellation over drawn mountains (design/peaks.py): the customer's business is the brightest star, each featured service a star linking to its page */}}
       <div class="solar" style="background-image: url('{{ "images/constellation.webp" | relURL }}');">
         <div class="solar-map">
